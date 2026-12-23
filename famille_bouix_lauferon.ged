@@ -1644,17 +1644,17 @@
 1 NAME Maurice Joseph /BOQUILLON/
 1 SEX M
 1 BIRT
-2 DATE ABT 1775
+2 DATE BEF 1772
 2 PLAC Bruille-Saint-Amand (59)
 1 OCCU Journalier à Notre-Dame-au-Bois
 1 FAMC @F118@
 1 FAMS @F25@
 1 NOTE Journalier à Bruille-Saint-Amand (Notre-Dame-au-Bois), fils de feus Michel Boquillon (S896) et Jeanne Joseph Camberlin (S897). Signe « maurice joseph Bocquillion » comme frère témoin au mariage de Paul Joseph (06/01/1797, vue 32), déclarant
 0 @I154@ INDI
-1 NAME Jeanne Joseph /DUBOIS/
+1 NAME Jeanne (dite Anne) Joseph /DUBOIS/
 1 SEX F
 1 BIRT
-2 DATE ABT 1775
+2 DATE BEF 1772
 2 PLAC Bruille-Saint-Amand (59)
 1 FAMS @F25@
 1 NOTE Épouse de Maurice Joseph Boquillon, domiciliée à Notre-Dame-au-Bois (Bruille-Saint-Amand), mère de Désiré Boquillon (1803).
@@ -2252,6 +2252,8 @@
 2 DATE ABT 1730
 2 PLAC Sérandon (19)
 1 OCCU Maître menuisier, laboureur
+1 FAMC @F193@
+1 FAMS @F194@
 1 FAMS @F10@
 1 NOTE Veuf en 1res noces de Marguerite Bordes (†21/08/1756 à la Janssonnie, 23 ans). Remarié le 27/02/1758 à Sérandon (dispense du 4e degré d'affinité, CM Me Rigal) avec Élisabeth dite Louise Boy.
 0 @I212@ INDI
@@ -3351,7 +3353,10 @@
 1 NAME Paul François /DESPINOY/
 1 SEX M
 1 BIRT
-2 DATE ABT 1741
+2 DATE 9 DEC 1740
+2 PLAC Flines-lez-Raches (59)
+1 BAPM
+2 DATE 10 DEC 1740
 2 PLAC Flines-lez-Raches (59)
 1 OCCU Marchand de lin, journalier
 1 FAMS @F24@
@@ -4502,6 +4507,9 @@
 1 MARR
 2 PLAC Bruille-Saint-Amand (59)
 1 CHIL @I80@
+1 CHIL @I424@
+1 CHIL @I425@
+1 CHIL @I426@
 0 @F26@ FAM
 1 HUSB @I187@
 1 WIFE @I188@
@@ -5465,4 +5473,80 @@
 1 MARR
 2 DATE BEF 1740
 2 PLAC Flines-lez-Raches (59)
+0 @I421@ INDI
+1 NAME François /BARRIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE BEF 5 FEB 1754
+2 PLAC Sérandon (19)
+1 OCCU Laboureur
+1 FAMS @F193@
+1 NOTE 11e génération prouvée (S1184). Laboureur à Clémensac, père de Michel Barrier (S592) : AD19 Sérandon GG/4 vue 22 (05/02/1754).
+0 @I422@ INDI
+1 NAME Anne /CUISINIER/
+1 SEX F
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE AFT 5 FEB 1754
+1 FAMS @F193@
+1 NOTE 11e génération prouvée (S1185). Épouse de feu François Barrier à Clémensac, mère de Michel Barrier (S592) : AD19 Sérandon GG/4 vue 22 (05/02/1754).
+0 @I423@ INDI
+1 NAME Marguerite /BORDES/
+1 SEX F
+1 BIRT
+2 DATE ABT 1733
+2 PLAC Sérandon, La Jansonie (19)
+1 DEAT
+2 DATE 21 AUG 1756
+2 PLAC Sérandon, La Jansonie (19)
+1 FAMS @F194@
+1 NOTE 1re épouse de Michel Barrier (S592), fille de Martin Bordes et feue Magdeleine Estiorg. Mariée le 05/02/1754, décédée enceinte à 23 ans le 21/08/1756 (AD19 Sérandon GG/4 vues 22 et 72).
+0 @I424@ INDI
+1 NAME Maurice Joseph /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE 24 MAY 1792
+2 PLAC Bruille-Saint-Amand (59)
+1 BAPM
+2 DATE 25 MAY 1792
+2 PLAC Bruille-Saint-Amand (59)
+1 FAMC @F25@
+1 NOTE Frère aîné prouvé HD de Désiré Boquillon (S224). Parrain Paul Boquillion oncle. AD59 Bruille-Saint-Amand BMS 1790-1792 vue 20.
+0 @I425@ INDI
+1 NAME Désiré /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1797
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE 30 JUL 1802
+2 PLAC Bruille-Saint-Amand (59)
+1 FAMC @F25@
+1 NOTE Frère aîné de Désiré Boquillon (S224), décédé à 5 ans le 11 thermidor an X (AD59 Bruille-Saint-Amand NMD vue 293).
+0 @I426@ INDI
+1 NAME Louis Joseph /BOCQUILLION/
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1800
+2 PLAC Bruille-Saint-Amand, Notre-Dame-au-Bois (59)
+1 FAMC @F25@
+1 NOTE Frère aîné de Désiré Boquillon (S224), né le 24 ventôse an VIII à Notre-Dame-au-Bois (AD59 Bruille-Saint-Amand NMD vues 126-127).
+0 @F193@ FAM
+1 HUSB @I421@
+1 WIFE @I422@
+1 CHIL @I211@
+1 MARR
+2 DATE BEF 1730
+2 PLAC Sérandon (19)
+0 @F194@ FAM
+1 HUSB @I211@
+1 WIFE @I423@
+1 MARR
+2 DATE 5 FEB 1754
+2 PLAC Sérandon (19)
 0 TRLR
