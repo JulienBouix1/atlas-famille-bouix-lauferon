@@ -2633,6 +2633,7 @@
 2 PLAC Neuvic (19)
 1 DEAT
 2 DATE BEF 23 JUN 1828
+1 OCCU Meunier au moulin de Libersat
 1 FAMS @F38@
 1 NOTE Père défunt de Jean Sanderre (acte de décès du 23/06/1828 à Neuvic).
 0 @I252@ INDI
@@ -3350,19 +3351,21 @@
 1 NAME Paul François /DESPINOY/
 1 SEX M
 1 BIRT
-2 DATE ABT 1742
+2 DATE ABT 1741
 2 PLAC Flines-lez-Raches (59)
 1 OCCU Marchand de lin, journalier
 1 FAMS @F24@
+1 FAMC @F191@
 1 NOTE Marchand de lin à Flines-lez-Raches (baptêmes 1773/1774), père de Bernardine Despinoy.
 0 @I324@ INDI
 1 NAME Marie Agnès /DEROUSSELLE/
 1 SEX F
 1 BIRT
-2 DATE ABT 1745
+2 DATE ABT 1740
 2 PLAC Flines-lez-Raches (59)
 1 OCCU Journalière
 1 FAMS @F24@
+1 FAMC @F192@
 1 NOTE Épouse de Paul François Despinoy, mère de Bernardine Despinoy.
 0 @I325@ INDI
 1 NAME Jean Baptiste /DUBUS/
@@ -4285,6 +4288,68 @@
 1 OCCU Journalier
 1 FAMC @F118@
 1 NOTE Frère prouvé de Maurice Joseph Bocquillion (Sosa 448), fils de feus Michel Boquillon (S896) et Jeanne Joseph Camberlin (S897). Marié le 06/01/1797 (17 nivôse an V, vue 32 gauche, témoin son frère Maurice Joseph) avec Marie Élisabeth Cambier
+0 @I415@ INDI
+1 NAME Jean Louis /DESPINOY/
+1 SEX M
+1 BIRT
+2 DATE ABT 1712
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE AFT 30 MAY 1769
+1 OCCU Marchand de lin
+1 FAMS @F191@
+1 NOTE 12e génération prouvée (S3668). AD59 Flines-lez-Raches M 15/10/1765 & 30/05/1769.
+0 @I416@ INDI
+1 NAME Marie Polexine /D'ATTICHES/
+1 SEX F
+1 BIRT
+2 DATE ABT 1714
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE BEF 15 OCT 1765
+2 PLAC Flines-lez-Raches (59)
+1 FAMS @F191@
+1 NOTE 12e génération prouvée (S3669). Écrite Marie Polexine d'Attiches (1765) et Marie Datiches (1769).
+0 @I417@ INDI
+1 NAME Pierre Joseph /DEROUSSELLE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1712
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE AFT 30 MAY 1769
+1 OCCU Marchand de lin
+1 FAMS @F192@
+1 NOTE 12e génération prouvée (S3670). AD59 Flines-lez-Raches M 30/05/1769 (fol. 19).
+0 @I418@ INDI
+1 NAME Marie Thérèse /BRISAQ/
+1 SEX F
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE AFT 30 MAY 1769
+1 OCCU Marchande de lin
+1 FAMS @F192@
+1 NOTE 12e génération prouvée (S3671). Graphie manuscrite brisaq (Brisacq), AD59 Flines-lez-Raches M 30/05/1769.
+0 @I419@ INDI
+1 NAME Pierre Joseph /DESPINOY/
+1 SEX M
+1 BIRT
+2 DATE ABT 1739
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE AFT 30 MAY 1769
+1 FAMC @F191@
+1 NOTE Frère aîné de Paul François Despinoy (S1834), marié le 15/10/1765 à Marie Anne Josephe Favier.
+0 @I420@ INDI
+1 NAME Laurens /SANDERRE/
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1770
+2 PLAC Neuvic, moulin de Libersat (19)
+1 FAMC @F38@
+1 NOTE Frère de Jean Sanderre (S160), baptisé le 29/10/1770 à Neuvic (fol. 288, vue 289).
 0 @F1@ FAM
 1 HUSB @I72@
 1 WIFE @I73@
@@ -4428,6 +4493,9 @@
 1 HUSB @I323@
 1 WIFE @I324@
 1 CHIL @I320@
+1 MARR
+2 DATE 30 MAY 1769
+2 PLAC Flines-lez-Raches (59)
 0 @F25@ FAM
 1 HUSB @I153@
 1 WIFE @I154@
@@ -4505,6 +4573,9 @@
 1 HUSB @I251@
 1 WIFE @I252@
 1 CHIL @I249@
+1 CHIL @I420@
+1 MARR
+2 DATE BEF 28 OCT 1770
 0 @F39@ FAM
 1 HUSB @I353@
 1 WIFE @I354@
@@ -5379,4 +5450,19 @@
 1 MARR
 2 DATE BEF 1712
 2 PLAC Sérandon (19)
+0 @F191@ FAM
+1 HUSB @I415@
+1 WIFE @I416@
+1 CHIL @I323@
+1 CHIL @I419@
+1 MARR
+2 DATE BEF 1739
+2 PLAC Flines-lez-Raches (59)
+0 @F192@ FAM
+1 HUSB @I417@
+1 WIFE @I418@
+1 CHIL @I324@
+1 MARR
+2 DATE BEF 1740
+2 PLAC Flines-lez-Raches (59)
 0 TRLR
