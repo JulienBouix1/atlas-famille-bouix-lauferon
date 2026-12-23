@@ -2276,7 +2276,7 @@
 1 FAMS @F31@
 1 NOTE Père d'Élisabeth/Louise Boy (mariage 27/02/1758) et de Jeanne Boy (mariage 07/07/1750). Inhumé le 21/10/1764 à Sérandon à environ 55 ans (11e génération prouvée).
 0 @I214@ INDI
-1 NAME Marie /NOUELES/
+1 NAME Marie /NAUDEZ (NOUELES)/
 1 SEX F
 1 BIRT
 2 DATE ABT 1710
@@ -2286,6 +2286,7 @@
 2 PLAC Sérandon, La Moransane (19)
 1 FAMS @F31@
 1 NOTE Mère d'Élisabeth/Louise Boy (mariage 27/02/1758) ; déjà défunte au mariage de sa fille Jeanne Boy le 07/07/1750 (11e génération prouvée).
+1 FAMC @F190@
 0 @I215@ INDI
 1 NAME François /VERDIER/
 1 SEX M
@@ -4461,7 +4462,7 @@
 1 HUSB @I213@
 1 WIFE @I214@
 1 MARR
-2 DATE BEF 15 DEC 1734
+2 DATE 7 FEB 1730
 2 PLAC Sérandon (19)
 1 CHIL @I212@
 0 @F32@ FAM
@@ -5352,4 +5353,30 @@
 0 @F189@ FAM
 1 HUSB @I287@
 1 CHIL @I286@
+0 @I413@ INDI
+1 NAME Antoine /NAUDEZ/
+1 SEX M
+1 BIRT
+2 DATE ABT 1680
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE BEF 7 FEB 1730
+2 PLAC Sérandon, Aumèges (19)
+1 FAMS @F190@
+1 NOTE Sosa 2374 (PROUVE HD) - AD19 Sérandon EDEP/256/GG/2 vue 271 (07/02/1730)
+0 @I414@ INDI
+1 NAME Jeanne /PAJOT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1682
+2 PLAC Sérandon (19)
+1 FAMS @F190@
+1 NOTE Sosa 2375 (PROUVE HD) - AD19 Sérandon EDEP/256/GG/2 vue 271 (07/02/1730, écrit Paiot)
+0 @F190@ FAM
+1 HUSB @I413@
+1 WIFE @I414@
+1 CHIL @I214@
+1 MARR
+2 DATE BEF 1712
+2 PLAC Sérandon (19)
 0 TRLR
