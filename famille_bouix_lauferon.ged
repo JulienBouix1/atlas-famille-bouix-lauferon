@@ -1,0 +1,5349 @@
+0 HEAD
+1 SOUR HERMES_GENEALOGY
+2 NAME Famille Bouix - Lauferon
+2 VERS 10.0
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG French
+0 @I1@ INDI
+1 NAME Julien /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1997
+2 PLAC France
+1 FAMC @F171@
+1 NOTE Proband (G0), ancre familiale.
+0 @I2@ INDI
+1 NAME Laurent /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 26 NOV 1963
+2 PLAC France
+1 FAMC @F88@
+1 FAMS @F171@
+1 NOTE Pere du proband (G1).
+0 @I3@ INDI
+1 NAME Coralie /LAUFÉRON/
+1 SEX F
+1 BIRT
+2 DATE 9 NOV 1966
+2 PLAC France
+1 OCCU Gérante de 2CJL (Colombes, 92700)
+1 FAMC @F67@
+1 FAMS @F171@
+1 NOTE Mère de Julien. Gérante de 2CJL (Colombes, 92).
+0 @I4@ INDI
+1 NAME Guy /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1938
+2 PLAC Paris 20e (75)
+1 DEAT
+2 DATE 21 APR 2025
+2 PLAC Tonnerre (89) ; domicile à Lézinnes (89)
+1 FAMC @F80@
+1 FAMS @F88@
+1 NOTE Grand-père paternel. Né le 24/12/1938 à Paris 20e (POPP / table V12E). Décédé le 21/04/2025 à Tonnerre (acte n° 72 ; résidait à Lézinnes, Yonne). Époux de Denise Sanderre ; père de Laurent, Marc et Philippe Bouix ; frère aîné d'Alain Bouix.
+0 @I5@ INDI
+1 NAME Denise /SANDERRE/
+1 SEX F
+1 BIRT
+2 DATE 1938
+2 PLAC Neuvic, hameau d'Antiges (19)
+1 FAMC @F15@
+1 FAMS @F88@
+1 NOTE Grand-mère paternelle. Prouvée sur le feuillet manuscrit du recensement 1946 de Neuvic (hameau d'Antiges, folio 390, page 42) : née en 1938, petite-fille de Georges Sanderre (1878-1958) et Rosa Léonie Valibus (1882-1912), fille d'Adolphe Sa
+0 @I6@ INDI
+1 NAME Jean-Louis /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1939
+2 PLAC Oudry (71)
+1 OCCU Riverain a La Chapelle-d'Aligné (72300)
+1 FAMC @F81@
+1 FAMS @F67@
+1 NOTE Grand-père maternel (Sosa 6). Né vers 1939 (Oudry, 71), fils de Louis Marie Eugène Lauféron et Marie Josèphe Denise Bernardet. Fratrie : sœur Bernadette Lauféron (ép. Pailharey) et plusieurs frères (prénoms non encore recensés). Époux d'Yve
+0 @I7@ INDI
+1 NAME Yveline /BOQUILLION/
+1 SEX F
+1 BIRT
+2 DATE 18 DEC 1943
+2 PLAC Flers-en-Escrebieux (59)
+1 OCCU Responsable au Sablé Bridge Club, 72300 Sablé-sur-Sarthe
+1 FAMC @F124@
+1 FAMS @F67@
+1 NOTE Grand-mère maternelle. Née le 18 décembre 1943 à Flers-en-Escrebieux (Nord), près d'un an après le mariage de ses parents Alfred Émile Boquillion et Marie Louise Augustine Descamps (24 décembre 1942 à Flers-en-Escrebieux). Responsable assoc
+0 @I8@ INDI
+1 NAME Louis Marie Eugène /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1910
+2 PLAC Oudry (71)
+1 DEAT
+2 DATE 16 OCT 1976
+2 PLAC Oudry (71)
+1 OCCU Agriculteur et propriétaire du Château du Montot
+1 FAMC @F34@
+1 FAMS @F81@
+1 NOTE Arrière-grand-père maternel. Agriculteur à Oudry (recensement 1936), prisonnier évadé envoyé au camp disciplinaire de Rawa-Ruska (SHD Caen AC 21 P 586972). En 1956, il acquiert avec son épouse Denise Bernardet l'ancienne maison forte médiév
+0 @I9@ INDI
+1 NAME Marie Josèphe Denise /BERNARDET/
+1 SEX F
+1 BIRT
+2 DATE 4 JUL 1917
+2 PLAC Toulon-sur-Arroux (71)
+1 DEAT
+2 DATE 20 FEB 2017
+2 PLAC Paray-le-Monial (71)
+1 OCCU Co-propriétaire du Château du Montot (1956)
+1 FAMC @F35@
+1 FAMS @F81@
+1 NOTE Née le 04/07/1917 à Toulon-sur-Arroux (71), décédée le 20/02/2017 à Paray-le-Monial (71, INSEE acte n° 67, 99 ans). Fille du Dr Clément Auguste Bernardet et de Louise Cimetière (recensement SocFace ; actes originaux AD71 bloqués par pare-fe
+0 @I10@ INDI
+1 NAME Jean Antonin /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 1882
+2 PLAC Bourbon-Lancy (71)
+1 OCCU Cultivateur (1891), agent de fermier (1926), agriculteur chef de ménage (1936)
+1 FAMC @F145@
+1 FAMS @F34@
+1 NOTE NOUVELLE DÉCOUVERTE WAVE 2 (SocFace). Recensé à Oudry en 1891 (9 ans), 1926 (né 1882 Bourbon-Lancy, OCR Bourbon Loiret) et 1936 (né 1882 Bourbon-Lancy, OCR Bourbou Lasy), chef de ménage, père de Louis Marie Eugène (né 1910).
+0 @I11@ INDI
+1 NAME Marie Jeanne /LAUFÉRON/
+1 SEX F
+1 FAMS @F34@
+1 NOTE NOUVELLE DÉCOUVERTE WAVE 2 (SocFace). Épouse de Jean Antonin LAUFÉRON (citée Marie en 1926 et Marie Jeanne en 1936). Nom de jeune fille à lever dans l acte de naissance de Louis (21/11/1910 Oudry) ou leur acte de mariage.
+0 @I12@ INDI
+1 NAME Claudie Marie /GUEUGNON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1858
+2 PLAC Bourbon-Lancy (71)
+1 OCCU Fermiere (1881)
+1 FAMS @F145@
+1 NOTE Sosa 49 PROUVE par SocFace Bourbon-Lancy 1881 et Oudry 1926.
+0 @I13@ INDI
+1 NAME Pierre Eugène /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1917
+2 PLAC Oudry (71)
+1 DEAT
+2 DATE 4 APR 2009
+2 PLAC Paris 16e (75)
+1 FAMC @F34@
+1 NOTE MatchID ypDF0qZPpRKG. Identifié en 1926 à Oudry comme fils (Pierre) d Antonin et Marie Lauféron, donc frère de Louis Marie Eugène (1910).
+0 @I14@ INDI
+1 NAME Louis /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1848
+2 PLAC Uxeau (71)
+1 OCCU Fermier (1881)
+1 FAMC @F98@
+1 FAMS @F145@
+1 NOTE Sosa 48 PROUVE par SocFace Bourbon-Lancy 1881. Jonction PROBABLE avec Louis 1848 Uxeau (waldac).
+0 @I15@ INDI
+1 NAME Marie /LAUFÉRON/
+1 SEX F
+1 BIRT
+2 DATE BEF 1881
+2 PLAC Bourbon-Lancy (71)
+1 FAMC @F145@
+0 @I16@ INDI
+1 NAME Claude Marie /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 29 NOV 1818
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 3 MAY 1881
+2 PLAC Uxeau (71)
+1 OCCU Cultivateur
+1 FAMC @F165@
+1 FAMS @F98@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I17@ INDI
+1 NAME Jeanne /LEMAITRE/
+1 SEX F
+1 BIRT
+2 DATE 1 NOV 1824
+2 PLAC La Chapelle-au-Mans (71)
+1 DEAT
+2 DATE 1894
+2 PLAC Uxeau (71)
+1 FAMS @F98@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I18@ INDI
+1 NAME Jean Louis /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 15 FEB 1794
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 3 FEB 1869
+2 PLAC Uxeau (71)
+1 OCCU Chef de Bassenier
+1 FAMC @F64@
+1 FAMS @F165@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I19@ INDI
+1 NAME Jeanne /CAULIN/
+1 SEX F
+1 BIRT
+2 PLAC Uxeau (71)
+1 FAMS @F165@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I20@ INDI
+1 NAME Étienne /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 7 NOV 1766
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 1835
+2 PLAC Uxeau (71)
+1 OCCU Bassenier
+1 FAMC @F131@
+1 FAMS @F64@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I21@ INDI
+1 NAME Philiberte /SOMMANT/
+1 SEX F
+1 BIRT
+2 DATE 6 MAR 1774
+2 PLAC Uxeau (71)
+1 FAMC @F138@
+1 FAMS @F64@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I22@ INDI
+1 NAME Jean /SOMMANT/
+1 SEX M
+1 BIRT
+2 DATE 5 DEC 1740
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 1 JUN 1784
+1 FAMS @F138@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I23@ INDI
+1 NAME Catherine /RENARD/
+1 SEX F
+1 BIRT
+2 DATE 26 MAR 1738
+2 PLAC La Chapelle-au-Mans (71)
+1 FAMC @F170@
+1 FAMS @F138@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I24@ INDI
+1 NAME Marie /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1726
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 8 MAR 1792
+2 PLAC Uxeau (71)
+1 OCCU Grand Dardon
+1 FAMC @F65@
+1 FAMS @F131@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I25@ INDI
+1 NAME Marie /SOTTY/
+1 SEX F
+1 BIRT
+2 DATE 12 SEP 1733
+2 PLAC La Chapelle-au-Mans (71)
+1 DEAT
+2 DATE 13 JAN 1781
+2 PLAC Uxeau (71)
+1 FAMC @F69@
+1 FAMS @F131@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I26@ INDI
+1 NAME Benoît /SOTTY/
+1 SEX M
+1 BIRT
+2 PLAC La Chapelle-au-Mans (71)
+1 FAMS @F69@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I27@ INDI
+1 NAME Jeanne /DEBRION/
+1 SEX F
+1 BIRT
+2 PLAC La Chapelle-au-Mans (71)
+1 FAMS @F69@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I28@ INDI
+1 NAME Emiland /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1703
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 15 FEB 1730
+2 PLAC Uxeau (71)
+1 OCCU Grand Dardon
+1 FAMC @F2@
+1 FAMS @F65@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I29@ INDI
+1 NAME Benoîte /RICHARD/
+1 SEX F
+1 BIRT
+2 DATE ABT 1709
+2 PLAC Uxeau (71)
+1 DEAT
+2 PLAC Uxeau (71)
+1 FAMC @F128@
+1 FAMS @F65@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I30@ INDI
+1 NAME Noël /RICHARD/
+1 SEX M
+1 BIRT
+2 PLAC Uxeau (71)
+1 FAMS @F128@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I31@ INDI
+1 NAME Dominique /LANOISELEE/
+1 SEX F
+1 BIRT
+2 PLAC Uxeau (71)
+1 FAMS @F128@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I32@ INDI
+1 NAME Jean /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1673
+2 PLAC Vendenesse-sur-Arroux (71)
+1 DEAT
+2 PLAC Uxeau (71)
+1 OCCU Laboureur
+1 FAMC @F91@
+1 FAMS @F2@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I33@ INDI
+1 NAME Dominique /LECHALLIER/
+1 SEX F
+1 BIRT
+2 DATE 4 APR 1677
+2 PLAC Uxeau (71)
+1 FAMC @F132@
+1 FAMS @F2@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I34@ INDI
+1 NAME Pierre /LECHALLIER/
+1 SEX M
+1 BIRT
+2 PLAC Uxeau (71)
+1 FAMS @F132@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I35@ INDI
+1 NAME Marie /GANEAU/
+1 SEX F
+1 BIRT
+2 PLAC Uxeau (71)
+1 DEAT
+2 DATE 14 NOV 1729
+2 PLAC Uxeau (71)
+1 FAMC @F186@
+1 FAMS @F132@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I36@ INDI
+1 NAME Hugues /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE 3 OCT 1625
+2 PLAC Gueugnon (71)
+1 DEAT
+2 DATE 10 NOV 1694
+2 PLAC Vendenesse-sur-Arroux (71)
+1 OCCU Laboureur
+1 FAMC @F54@
+1 FAMS @F91@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I37@ INDI
+1 NAME Pierrette /BIJON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1644
+2 PLAC Vendenesse-sur-Arroux (71)
+1 DEAT
+2 DATE 8 DEC 1694
+2 PLAC Vendenesse-sur-Arroux (71)
+1 FAMC @F183@
+1 FAMS @F91@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I38@ INDI
+1 NAME Dimanche /BIJON/
+1 SEX M
+1 BIRT
+2 PLAC Vendenesse-sur-Arroux (71)
+1 FAMS @F183@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I39@ INDI
+1 NAME Martin /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1579
+2 PLAC Gueugnon (71)
+1 DEAT
+2 DATE 20 JUN 1662
+2 PLAC Gueugnon (71)
+1 OCCU Meunier a la Villeneuve
+1 FAMC @F184@
+1 FAMS @F54@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I40@ INDI
+1 NAME Lazare /BIJON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1577
+2 PLAC Gueugnon (71)
+1 DEAT
+2 DATE 7 APR 1657
+2 PLAC Gueugnon (71)
+1 FAMC @F185@
+1 FAMS @F54@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I41@ INDI
+1 NAME N. /LOFFÉRON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1550
+2 PLAC Gueugnon (71)
+1 FAMS @F184@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I42@ INDI
+1 NAME N. /BIJON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1550
+2 PLAC Gueugnon (71)
+1 FAMS @F185@
+1 NOTE Jonction probable (90%+) via waldac.free.fr, a confirmer par acte de mariage Louis x Cladie (~1878-1880, AD71).
+0 @I43@ INDI
+1 NAME Yves François /SANDERRE/
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1943
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 26 JAN 2022
+2 PLAC Ussel (19)
+1 FAMC @F15@
+1 FAMS @F17@
+1 NOTE Fils cadet d'Adolphe Sanderre et Marie Augusta Cuisinier, frère de Denise Sanderre (recensé à Antiges en 1946). Né le 01/06/1943 à Neuvic (19), décédé le 26/01/2022 à Ussel (19, INSEE acte n° 23 ; corrige Clermont-Ferrand en v8).
+0 @I44@ INDI
+1 NAME Rosa Noémie Jeanne « Janine » /SANDERRE/
+1 SEX F
+1 BIRT
+2 DATE 28 MAR 1934
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 11 JUL 2011
+2 PLAC Limoges (87)
+1 FAMC @F15@
+1 NOTE Fille aînée d'Adolphe Sanderre et Marie Augusta Cuisinier, sœur de Denise Sanderre (recensée à Antiges en 1936 et 1946 sous le prénom usuel « Janine »). Née le 28/03/1934 à Neuvic (19), décédée le 11/07/2011 à Limoges (87, INSEE acte n° 149
+0 @I45@ INDI
+1 NAME Simone /SANDERRE/
+1 SEX F
+1 BIRT
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Autres cultures non permanentes (SIREN 913494282)
+1 FAMS @F17@
+1 NOTE Domiciliee Le Bourg, 50 rue du Puy, 19160 Roche-le-Peyroux. Activite creee le 01/04/2022 (deux mois apres le décès d'Yves François SANDERRE) et fermee le 01/04/2023. Epouse ou proche parente probable d'Yves François SANDERRE.
+0 @I46@ INDI
+1 NAME Marie-Antoinette Noémie /SANDERRE/
+1 SEX F
+1 BIRT
+2 DATE 16 NOV 1904
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 2 MAR 1995
+2 PLAC Lamazière-Basse (19)
+1 FAMC @F13@
+1 NOTE Sœur aînée prouvée d'Adolphe Sanderre. Née le 16/11/1904 à Artiges, Neuvic (acte n° 48, 2E/148/21 vue 34), fille de Georges Sanderre et Rosa Léonie Valibus. Recensée à Antiges en 1921 avec ses grands-parents et son frère. Décédée le 02/03/1
+0 @I47@ INDI
+1 NAME Jeanne /MARTINERIE/
+1 SEX F
+1 BIRT
+2 DATE 20 JUN 1859
+2 PLAC Neuvic, Artiges (19)
+1 DEAT
+2 DATE AFT 1936
+1 FAMC @F95@
+1 FAMS @F141@
+1 NOTE Née le 20/06/1859 à Artiges (Neuvic), fille de Georges Martinerie et feue Antoinette Damien. Mariée le 12/04/1876 à Neuvic avec Jean Sandère (Sosa 40, †04/07/1921). Prouvée vivante aux recensements d'Antiges de 1926 (vue 96, 67 ans) et 1936
+0 @I48@ INDI
+1 NAME Jean /SANDÈRE/
+1 SEX M
+1 BIRT
+2 DATE 7 SEP 1851
+2 PLAC Neuvic, Libersac (19)
+1 DEAT
+2 DATE 4 JUL 1921
+2 PLAC Antiges, Neuvic (19)
+1 OCCU Cultivateur
+1 FAMC @F162@
+1 FAMS @F141@
+1 NOTE Né le 07/09/1851 à Libersac (Neuvic, acte n° 65), fils de François Sandère et Jeanne Vervialle. Marié le 12/04/1876 à Neuvic (acte n° 15, contrat Me Dellestable) avec Jeanne Martinerie (Sosa 41). Décédé le 04/07/1921 à 13 h à Antiges, Neuvi
+0 @I49@ INDI
+1 NAME Georges /SANDERRE/
+1 SEX M
+1 BIRT
+2 DATE 27 APR 1878
+2 PLAC Neuvic, Artiges (19)
+1 DEAT
+2 DATE 11 SEP 1958
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cultivateur
+1 FAMC @F141@
+1 FAMS @F13@
+1 NOTE Né le 27/04/1878 à Artiges (Neuvic, acte n° 28), fils de Jean Sanderre et Jeanne Martinerie. Marié le 11/02/1904 à Lamazière-Basse avec Rosa Léonie Valibus. Mention marginale de décès à Roche-le-Peyroux le 11/09/1958.
+0 @I50@ INDI
+1 NAME Adolphe /SANDERRE/
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1906
+2 PLAC Neuvic, hameau d'Antiges (19)
+1 DEAT
+2 DATE 3 FEB 1965
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cultivateur
+1 FAMC @F13@
+1 FAMS @F15@
+1 NOTE Arrière-grand-père paternel (Sosa 10). Né le 19/02/1906 à Antiges (Neuvic, acte n° 10), fils de Georges Sanderre (27 ans) et Rosa Léonie Valibus (23 ans), en présence de ses deux grands-pères Jean Sanderre (56 ans) et Jean Valibus (54 ans).
+0 @I51@ INDI
+1 NAME Renée /BOUIX/
+1 SEX F
+1 BIRT
+2 DATE 19 MAR 1919
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE 26 OCT 2004
+2 PLAC Neuvic (19)
+1 FAMC @F46@
+1 NOTE Sœur cadette prouvée de Marcel Bouix. Née le 19/03/1919 à 22 h au Four, Lamazière-Basse (acte n° 2, 2E/102/14 vue 41), fille d'Antoine Bouix (33 ans) et Marie-Louise Beaujean (26 ans), déclarée par son grand-père Jean Bouix (63 ans). Recens
+0 @I52@ INDI
+1 NAME Alain /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1940-1944
+2 PLAC Paris ou Corrèze
+1 FAMC @F80@
+1 NOTE Frère cadet de Guy Bouix (Sosa 4), fils de Marcel Bouix et Odette Françoise Aubessard. Prénom confirmé par Julien.
+0 @I53@ INDI
+1 NAME Marcel /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 16 NOV 1912
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 DEAT
+2 DATE ABT 1944-1945
+2 PLAC France (éboulement)
+1 FAMC @F46@
+1 FAMS @F80@
+1 NOTE Père probable de Guy Bouix (né 24/12/1938 Paris 20e). Acte de naissance n° 16 relevé aux AD Corrèze : né le 16 novembre 1912 au hameau du Four à Lamazière-Basse, fils d'Antoine Bouix (cultivateur, 27 ans) et Marie Louise Beaujan (24 ans). L
+0 @I54@ INDI
+1 NAME Antoine /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 25 SEP 1885
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 DEAT
+2 DATE 9 OCT 1961
+2 PLAC Neuvic (19)
+1 OCCU Cultivateur
+1 FAMC @F94@
+1 FAMS @F46@
+1 NOTE Acte de naissance n° 31 (AD19, 25/09/1885 à 15 h au Four, déclaré le 26/09 ; corrige la date du 21/09 portée sur la fiche matricule 897). Mention marginale de décès le 09/10/1961 à Neuvic. Fils de Jean Bouix et Marie Demathieu. Mobilisé au 
+0 @I55@ INDI
+1 NAME Marie-Louise /BEAUJEAN/
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1893
+2 PLAC Palisse, hameau d'Aumont (19)
+1 DEAT
+2 DATE AFT 1926
+1 OCCU Cultivatrice
+1 FAMC @F66@
+1 FAMS @F46@
+1 NOTE Née le 01/02/1893 à Aumont (Palisse, acte n° 3), fille de Thomas Beaujean et Antoinette Vincent. Mariée le 28/10/1911 à Palisse (acte n° 8) avec Antoine Bouix. Prouvée vivante au recensement de 1926 de Lamazière-Basse (hameau Le Four, maiso
+0 @I56@ INDI
+1 NAME Jean /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 31 JAN 1855
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE 21 MAR 1930
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur au Four
+1 FAMC @F107@
+1 FAMS @F94@
+1 NOTE Fils d'Antoine Boueix (†14/06/1873) et de Françoise Bourneix (du Four). Marié le 25/09/1880 à Lamazière-Basse avec Marie Demathieu (contrat du 22/09/1880 devant Me Dellestable à Neuvic), un mois après le jugement rectificatif du tribunal ci
+0 @I57@ INDI
+1 NAME Marie /DEMATHIEU/
+1 SEX F
+1 BIRT
+2 DATE 11 JAN 1857
+2 PLAC Lamazière-Basse, village de Bouix (19)
+1 DEAT
+2 DATE 9 FEB 1941
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivatrice
+1 FAMC @F177@
+1 FAMS @F94@
+1 NOTE Fille de Jean Demathieu (cultivateur au village de Bouix) et de feue Thérèse Rougerie (†12/04/1877 au village de Bouix). Mariée le 25/09/1880 à Lamazière-Basse. Candidat de décès relevé le 09/02/1941 en TD de Lamazière-Basse (2E/TD/148/9 vu
+0 @I58@ INDI
+1 NAME Antoine /BOUEIX/
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1825
+2 PLAC Saint-Hilaire-Luc, village de Luc (19)
+1 DEAT
+2 DATE 14 JUN 1873
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur au Four
+1 FAMC @F187@
+1 FAMS @F107@
+1 NOTE Né le 01/03/1825 à 21 h chez François Duvert au village de Luc (acte n° 3, Saint-Hilaire-Luc), fils naturel de Jeanne Bouix et de père inconnu. Sa mère épouse Léger Cuculon en 1837 sans le légitimer ; Antoine se marie pourtant sous le nom C
+0 @I59@ INDI
+1 NAME Françoise /BOURNEIX/
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1830
+2 PLAC Lamazière-Basse, village de Pomier (19)
+1 OCCU Cultivatrice au Four
+1 FAMC @F155@
+1 FAMS @F107@
+1 NOTE Fille d'Antoine Bournoix et de Catherine Mamie (cultivateurs à Pomier). Mariée le 19/02/1849 à Lamazière-Basse avec Antoine Boueix (acte n° 3) ; vivante et consentante au mariage de son fils Jean en sept. 1880.
+0 @I60@ INDI
+1 NAME Marie Augusta /CUISINIER/
+1 SEX F
+1 BIRT
+2 DATE 3 MAY 1911
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE 5 FEB 1998
+2 PLAC Bort-les-Orgues (19)
+1 OCCU Cultivatrice
+1 FAMC @F159@
+1 FAMS @F15@
+1 NOTE Arrière-grand-mère paternelle (Sosa 11). Née le 03/05/1911 au bourg de Roche-le-Peyroux (acte n° 2), fille d'Antoine Cuisinier (30 ans) et Jeanne Viéban (23 ans), déclarée par son grand-père François Viéban. Mention marginale croisée avec l
+0 @I61@ INDI
+1 NAME Jeanne /VIÉBAN/
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1887
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE 18 SEP 1941
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cultivatrice
+1 FAMC @F130@
+1 FAMS @F159@
+1 NOTE Née le 19/11/1887 au bourg de Roche-le-Peyroux (acte n° 12), fille de François-Martial Viéban (cordonnier, 29 ans) et Claire Chassagnoux (20 ans). Mariée le 17/03/1910 à Roche-le-Peyroux (acte n° 1, contrat Me Vallet à Liginiac) avec Antoin
+0 @I62@ INDI
+1 NAME Rosa Léonie /VALIBUS/
+1 SEX F
+1 BIRT
+2 DATE 16 JUL 1882
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 DEAT
+2 DATE 12 MAY 1912
+2 PLAC Antiges, Neuvic (19)
+1 OCCU Cultivatrice
+1 FAMC @F55@
+1 FAMS @F13@
+1 NOTE Née le 16/07/1882 au Bos (Lamazière-Basse, acte n° 28), fille de Jean Valibus et Marie dite Virginie Dubernard. Mariée le 11/02/1904 à Lamazière-Basse avec Georges Sanderre (Sosa 20). Décédée prématurément à 30 ans le 12/05/1912 à 3 h à Ant
+0 @I63@ INDI
+1 NAME Clément Auguste (Dr) /BERNARDET/
+1 SEX M
+1 BIRT
+2 DATE 1877
+2 PLAC Luneau (03)
+1 DEAT
+2 DATE FEB 1954
+2 PLAC Toulon-sur-Arroux (71)
+1 OCCU Docteur en médecine
+1 FAMS @F35@
+1 NOTE Médecin de campagne établi à Toulon-sur-Arroux (recensements 1921-1936), décédé à 76 ans début 1954 (bulletin périodique de février 1954, Archives de la Nièvre : « Clément Auguste Bernardet, époux de Louise Cimetière, 76 ans »). Cité au Jou
+0 @I64@ INDI
+1 NAME Louise /CIMETIÈRE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+2 PLAC Varennes (03 / 71)
+1 FAMS @F35@
+1 NOTE Épouse du Dr Clément Auguste Bernardet et mère de Denise, Marcelle, Marie Josèphe et probablement Paul Bernardet. Son nom de jeune fille Cimetière est prouvé par la notice de décès de son mari en février 1954 (Archives de la Nièvre).
+0 @I65@ INDI
+1 NAME Alfred Émile /BOQUILLION/
+1 SEX M
+1 BIRT
+2 DATE 14 JAN 1921
+2 PLAC Bruay-en-Artois (62)
+1 DEAT
+2 DATE 4 DEC 2009
+2 PLAC Le Bailleul (72, hôpital de Sablé-sur-Sarthe)
+1 OCCU Tourneur (1942)
+1 FAMC @F179@
+1 FAMS @F124@
+1 NOTE Arrière-grand-père maternel. Né le 14 janvier 1921 à Bruay-en-Artois (Pas-de-Calais) après l'évacuation de Nieppe (1918). Marié le 24 décembre 1942 à 11 h à Flers-en-Escrebieux (acte n° 40, AD Nord 3 E 19869, vue 398, sans contrat) avec Mar
+0 @I66@ INDI
+1 NAME Odette Françoise /AUBESSARD/
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1913
+2 PLAC Liginiac, Labissière (19)
+1 DEAT
+2 DATE 6 JAN 2008
+2 PLAC Antony (92)
+1 FAMC @F23@
+1 FAMS @F80@
+1 NOTE Identifiée par concordance prénom/dates/canton (acte de naissance n° 20 du 04/12/1913 à Labissière, Liginiac ; décès INSEE le 06/01/2008 à Antony). Filiation Aubessard/Beynette prouvée à 100 % ; le lien avec Marcel Bouix et Guy Bouix (1938)
+0 @I67@ INDI
+1 NAME François /SANDÈRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1806
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 24 NOV 1859
+2 PLAC Neuvic, Libersac (19)
+1 OCCU Cultivateur
+1 FAMC @F144@
+1 FAMS @F162@
+1 NOTE Fils de feus Jean Sanderre (†23/06/1828) et Jeanne Bouyge (†25/01/1833). Veuf de Marguerite Mauderie (†08/12/1844), remarié le 14/10/1845 à Neuvic (acte n° 18) avec Jeanne Vervialle. Décédé le 24/11/1859 à Libersac selon le mariage de son f
+0 @I68@ INDI
+1 NAME Jeanne /VERVIALLE/
+1 SEX F
+1 BIRT
+2 DATE 3 APR 1813
+2 PLAC Chirac-Bellevue (19)
+1 OCCU Cultivatrice
+1 FAMC @F117@
+1 FAMS @F162@
+1 NOTE Née le 03/04/1813 à Chirac-Bellevue (vue 7), fille de Jean Vervialle et Jeanne Lavaroche. Veuve de Michel Duvernay (†Bordeaux 09/05/1833), remariée le 14/10/1845 à Neuvic avec François Sanderre. Vivante en 1876.
+0 @I69@ INDI
+1 NAME Marie Louise Augustine /DESCAMPS/
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1922
+2 PLAC Wattrelos, 17 rue Thiers (59)
+1 DEAT
+2 DATE 14 JAN 2006
+2 PLAC Lallaing (59)
+1 FAMC @F1@
+1 FAMS @F124@
+1 NOTE Arrière-grand-mère maternelle (« Marie Louise Décan » dans la mémoire familiale). Née le 19 novembre 1922 à Wattrelos (acte n° 455, 17 rue Thiers), fille de Jules Arthur Descamps (receveur, ancien caporal du 165e RI blessé à Berry-au-Bac) e
+0 @I70@ INDI
+1 NAME Henri Edmond /BOQUILLION/
+1 SEX M
+1 BIRT
+2 DATE 13 MAR 1897
+2 PLAC Roost-Warendin, section de Warendin (59)
+1 DEAT
+2 DATE 12 AUG 1972
+2 PLAC Flers-en-Escrebieux (59)
+1 OCCU Mineur (Houillères de Douai, dossier n° 5006) puis ajusteur (1942)
+1 FAMC @F125@
+1 FAMS @F179@
+1 NOTE Né le 13 mars 1897 à Roost-Warendin (section de Warendin) sous le nom Deflandre, légitimé par le mariage de ses parents Alfred Boquillon et Apolline Clotilde Deflandre le 5 décembre 1899 (acte n° 148). Prénommé « Henri Édouard » dans l'acte
+0 @I71@ INDI
+1 NAME Léontine Julienne /WAMELLE/
+1 SEX F
+1 BIRT
+2 DATE 6 OCT 1898
+2 PLAC Nieppe, section du Pont, route nationale (59)
+1 DEAT
+2 DATE 23 NOV 1971
+2 PLAC Flers-en-Escrebieux (59)
+1 FAMC @F87@
+1 FAMS @F179@
+1 NOTE Née le 6 octobre 1898 à 21 h à Nieppe, section du Pont, route nationale (déclarée le 7 octobre à 8 h, acte n° 139, AD Nord 1 Mi EC 431 R 002, vue 815), fille des cabaretiers Jean Baptiste Édouard Joseph Wamelle et Hortense Clémence Muyllaer
+0 @I72@ INDI
+1 NAME Jules Arthur /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE 24 MAY 1885
+2 PLAC Wattrelos, hameau du Bas-Chemin (59)
+1 DEAT
+2 DATE 24 DEC 1957
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand (1905) puis receveur (1942)
+1 FAMC @F93@
+1 FAMS @F1@
+1 FAMS @F61@
+1 NOTE Né le 24/05/1885 à Wattrelos (Bas-Chemin, acte n° 230), magasinier, visiteur de pièces puis receveur, caporal au 165e RI décoré de la Croix de guerre et blessé à Berry-au-Bac le 13/06/1918 (matricule 4499). Marié en 1res noces le 24/04/1911
+0 @I73@ INDI
+1 NAME Hermance /POTTIER/
+1 SEX F
+1 BIRT
+2 DATE 30 MAR 1886
+2 PLAC Wattrelos, hameau de la Carluyère (59)
+1 DEAT
+2 DATE 7 DEC 1922
+2 PLAC Wattrelos, 17 rue Thiers (59)
+1 OCCU Piqurière
+1 FAMC @F73@
+1 FAMS @F1@
+1 NOTE Née le 30/03/1886 à 18 h à Wattrelos (la Carluyère, acte n° 153 déclaré le 31/03), piqurière, fille d'Émile Pottier et Sidonie Joseph Hubaut. Mariée le 24/04/1911 à Wattrelos (acte n° 77 ; témoin : son frère Émile Pottier, 28 ans, militaire
+0 @I74@ INDI
+1 NAME Alfred /BOQUILLION/
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1876
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE AFT 21 JUL 1923
+1 OCCU Forgeron
+1 FAMC @F4@
+1 FAMS @F11@
+1 FAMS @F78@
+1 FAMS @F125@
+1 NOTE Né le 9 mars 1876 à Roost-Warendin, forgeron puis maçon (1920). Trois unions toutes prouvées sur actes originaux HD à Roost-Warendin : 1° Apolline Clotilde Deflandre (05/12/1899, acte n° 148, légitimant Henri Edmond 1897 ; fille Suzanne 24/
+0 @I75@ INDI
+1 NAME Apolline Clotilde /DEFLANDRE/
+1 SEX F
+1 BIRT
+2 DATE 5 OCT 1877
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE 14 APR 1905
+2 PLAC Roost-Warendin, section de Warendin (59)
+1 OCCU Journalière (1897), couturière (1899), cabaretière (1905)
+1 FAMC @F82@
+1 FAMS @F125@
+1 NOTE Née le 5 octobre 1877 à Roost-Warendin, fille d'Edmond Louis Deflandre et de Marie Thérèse Cocu (orpheline de mère dès l'âge de 5 ans, décès le 7 décembre 1882). Mère d'Henri Edmond (1897), mariée le 5 décembre 1899 à Roost-Warendin avec Al
+0 @I76@ INDI
+1 NAME François /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE 19 JAN 1835
+2 PLAC Bruille-Saint-Amand (59)
+1 OCCU Mineur
+1 FAMC @F45@
+1 FAMS @F4@
+1 NOTE Né le 19 janvier 1835 à 3 h du matin à Bruille-Saint-Amand (acte n° 10, AD Nord 5 Mi 053 R 020, vue 774), fils de Désiré Bocquillon (30 ans, journalier) et Julie Bocquet (29 ans), en présence d'Hypolite Boiquet (26 ans) et Pierre Joseph Boc
+0 @I77@ INDI
+1 NAME Augustine Joseph /DOMISSE/
+1 SEX F
+1 BIRT
+2 DATE 25 MAY 1842
+2 PLAC Roost-Warendin (59)
+1 OCCU Journalière / Ménagère
+1 FAMC @F7@
+1 FAMS @F4@
+1 NOTE Née le 25 mai 1842 à 3 h du matin à Roost-Warendin (acte n° 25, AD Nord 5 Mi 021 R 018, vue 981), fille de Meurice Domisse (34 ans, journalier, ne sait signer) et de Séraphine Mauroi. Mariée le 7 octobre 1868 à Roost-Warendin (acte n° 70) a
+0 @I78@ INDI
+1 NAME Edmond Louis /DEFLANDRE/
+1 SEX M
+1 BIRT
+2 DATE 4 AUG 1854
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Domestique
+1 FAMC @F121@
+1 FAMS @F82@
+1 NOTE Né le 04/08/1854 à Flines-lez-Raches, fils de Philippe Joseph Deflandre et Clotilde Fichelle. Marié le 09/05/1877 à Roost-Warendin (acte n° 63, contrat Me Caron à Douai) avec Marie Thérèse Cocu.
+0 @I79@ INDI
+1 NAME Marie Thérèse /COCU/
+1 SEX F
+1 BIRT
+2 DATE 5 JUN 1854
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE 7 DEC 1882
+2 PLAC Roost-Warendin (59)
+1 OCCU Journalière
+1 FAMC @F167@
+1 FAMS @F82@
+1 NOTE Née le 05/06/1854 à Roost-Warendin, fille de Jean Baptiste Cocu (concierge) et Apolline Lamour. Mariée le 09/05/1877 avec Edmond Louis Deflandre. Décédée à 28 ans le 07/12/1882.
+0 @I80@ INDI
+1 NAME Désiré /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE 5 JAN 1803
+2 PLAC Bruille-Saint-Amand, Notre-Dame-au-Bois (59)
+1 OCCU Journalier
+1 FAMC @F25@
+1 FAMS @F45@
+1 NOTE Né le 15 nivôse an XI (05/01/1803 à 6 h, déclaré le 16 nivôse), fils de Maurice Joseph Boquillon et Jeanne Joseph Dubois (Notre-Dame-au-Bois).
+0 @I81@ INDI
+1 NAME Julie Joseph /BOCQUET/
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1805
+2 PLAC Bruille-Saint-Amand, Notre-Dame-au-Bois (59)
+1 OCCU Journalière
+1 FAMC @F70@
+1 FAMS @F45@
+1 NOTE Née le 24 messidor an XIII (13/07/1805 à 2 h), fille de Parfait Constant Bocquet (journalier à Notre-Dame-au-Bois) et de Marie Augustine Autem (orthographiée Valeur sur l'acte de 1805, confirmée Autem par la table des mariages an X et le ba
+0 @I82@ INDI
+1 NAME Jean Maurice /DOMISSE/
+1 SEX M
+1 BIRT
+2 DATE 17 NOV 1807
+2 PLAC Roost-Warendin (59)
+1 OCCU Journalier
+1 FAMC @F119@
+1 FAMS @F7@
+1 NOTE Né le 17/11/1807 à 21 h (déclaré le 18/11 à 8 h), fils de Charles Eugène Domise (journalier) et Philippine Joseph Potiez.
+0 @I83@ INDI
+1 NAME Séraphine /MAUROI/
+1 SEX F
+1 BIRT
+2 DATE ABT 1807
+2 PLAC Roost-Warendin (59)
+1 OCCU Cultivatrice
+1 FAMS @F7@
+1 NOTE Épouse de Meurice Domisse. L'acte de naissance original de sa fille Augustine (25 mai 1842, acte n° 25) l'orthographie clairement « Séraphine Mauroi » (et non Masson, variante apparue lors du mariage de 1868).
+0 @I84@ INDI
+1 NAME Philippe Joseph /DEFLANDRE/
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1824
+2 PLAC Coutiches (59)
+1 OCCU Domestique à gages puis journalier
+1 FAMC @F139@
+1 FAMS @F121@
+1 NOTE Né le 15/09/1824 à Coutiches (corrige la lecture « Philozophe » de v6). Fils de Louis Joseph Deflandre et feue Augustine Joseph Delemer. Marié le 22/01/1851 à Flines-lez-Raches (acte n° 6) avec Clotilde Fichelle.
+0 @I85@ INDI
+1 NAME Jean Baptiste /COCU/
+1 SEX M
+1 BIRT
+2 DATE BEF 1835
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE BEF 1882
+1 FAMS @F167@
+1 NOTE Défunt père de Marie Thérèse Cocu, cité sur l'acte de décès n° 116 de Roost-Warendin (08/12/1882).
+0 @I86@ INDI
+1 NAME Appoline /LAMOUR/
+1 SEX F
+1 BIRT
+2 DATE BEF 1835
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE BEF 1882
+1 FAMS @F167@
+1 NOTE Défunte mère de Marie Thérèse Cocu, citée sur l'acte de décès n° 116 de Roost-Warendin (08/12/1882).
+0 @I87@ INDI
+1 NAME Désiré /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1837
+2 PLAC Bruille-Saint-Amand (59)
+1 OCCU Ouvrier mineur
+1 FAMC @F45@
+1 NOTE Frère de François Boquillon, témoin (31 ans) à son mariage le 7 octobre 1868 à Roost-Warendin (acte n° 70). A signé l'acte.
+0 @I88@ INDI
+1 NAME Pierre Joseph /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1843
+2 PLAC Bruille-Saint-Amand (59)
+1 OCCU Ouvrier mineur
+1 FAMC @F45@
+1 NOTE Frère de François Boquillon, témoin (25 ans) à son mariage le 7 octobre 1868 à Roost-Warendin (acte n° 70).
+0 @I89@ INDI
+1 NAME François /DOMISSE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1840
+2 PLAC Roost-Warendin (59)
+1 OCCU Surveillant
+1 FAMC @F7@
+1 NOTE Frère d'Augustine Joseph Domisse, témoin (28 ans) à son mariage le 7 octobre 1868 à Roost-Warendin (acte n° 70). A signé l'acte.
+0 @I90@ INDI
+1 NAME Maurice /DOMISSE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1835
+2 PLAC Roost-Warendin (59)
+1 OCCU Journalier
+1 FAMC @F7@
+1 NOTE Frère d'Augustine Joseph Domisse, témoin (33 ans) à son mariage le 7 octobre 1868 à Roost-Warendin (acte n° 70). A signé l'acte.
+0 @I91@ INDI
+1 NAME Paul François Louis /BERNARDET/
+1 SEX M
+1 BIRT
+2 DATE 27 AUG 1907
+2 PLAC Toulon-sur-Arroux (71)
+1 DEAT
+2 DATE 27 SEP 1995
+2 PLAC Le Creusot (71)
+1 FAMC @F35@
+1 NOTE Frère aîné de Denise Bernardet. Né le 27/08/1907 à Toulon-sur-Arroux (71), décédé le 27/09/1995 au Creusot (71, INSEE / Geneafrance 17441727 ; corrige le lieu générique « France »). Acte original AD71 non consultable en ligne (WAF).
+0 @I92@ INDI
+1 NAME Marcelle Marie Philomène /BERNARDET/
+1 SEX F
+1 BIRT
+2 DATE 26 DEC 1908
+2 PLAC Toulon-sur-Arroux (71)
+1 DEAT
+2 DATE 25 APR 1975
+2 PLAC Dijon (21)
+1 OCCU Infirmière (1936)
+1 FAMC @F35@
+1 NOTE Sœur aînée de Denise Bernardet. Née le 26/12/1908 à Toulon-sur-Arroux (71), décédée le 25/04/1975 à Dijon (21, INSEE acte n° 767). Acte original AD71 non consultable en ligne (WAF).
+0 @I93@ INDI
+1 NAME Marie Josèphe Philiberte /BERNARDET/
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1922
+2 PLAC Toulon-sur-Arroux (71)
+1 DEAT
+2 DATE 8 APR 2000
+2 PLAC Chalon-sur-Saône (71)
+1 FAMC @F35@
+1 NOTE Sœur cadette de Denise Bernardet. Née le 24/02/1922 à Toulon-sur-Arroux (71), décédée le 08/04/2000 à Chalon-sur-Saône (71, INSEE / Geneafrance 22454150). Acte original AD71 non consultable en ligne (WAF).
+0 @I94@ INDI
+1 NAME Bernadette /LAUFÉRON/
+1 SEX F
+1 BIRT
+2 PLAC Oudry (71)
+1 FAMC @F81@
+1 NOTE Sœur de Jean-Louis Lauféron (l'un des 5 enfants de Louis et Denise Lauféron). Copropriétaire du Château du Montot à Oudry avec son époux Claude Pailharey (source : notice patrimoniale Château du Montot, 2011).
+0 @I95@ INDI
+1 NAME Philibert /RENARD/
+1 SEX M
+1 BIRT
+2 PLAC La Chapelle-au-Mans (71)
+1 FAMS @F170@
+1 NOTE Père de Catherine Renard (base Waldac LOFFERON-1).
+0 @I96@ INDI
+1 NAME Lazarine /SOTTY/
+1 SEX F
+1 BIRT
+2 PLAC La Chapelle-au-Mans (71)
+1 FAMS @F170@
+1 NOTE Mère de Catherine Renard (base Waldac LOFFERON-1).
+0 @I97@ INDI
+1 NAME Claude /GANEAU/
+1 SEX M
+1 BIRT
+2 PLAC Uxeau (71)
+1 FAMS @F186@
+1 NOTE Père de Marie Ganeau (base Waldac LOFFERON-1).
+0 @I98@ INDI
+1 NAME Jean Baptiste Édouard Joseph /WAMELLE/
+1 SEX M
+1 BIRT
+2 DATE 21 SEP 1861
+2 PLAC Erquinghem-sur-la-Lys (59)
+1 DEAT
+2 DATE 9 JUL 1929
+2 PLAC Roost-Warendin (59)
+1 OCCU Tisserand à Nieppe
+1 FAMC @F79@
+1 FAMS @F87@
+1 NOTE Fils d'Édouard Joseph Wamelle et Rosalie Joseph Delecour. Veuf en 1res noces de Marie Louise Vanhove (†13/03/1885 Nieppe), remarié le 19/11/1887 à Nieppe (acte n° 31) avec Hortense Clémence Muyllaert. Tisserand puis cabaretier à Nieppe, nég
+0 @I99@ INDI
+1 NAME Hortense Clémence /MUYLLAERT/
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1869
+2 PLAC Neuve-Église / Nieuwkerke (Belgique)
+1 DEAT
+2 DATE AFT 5 APR 1920
+1 OCCU Journalière à Nieppe
+1 FAMC @F68@
+1 FAMS @F87@
+1 NOTE Fille d'Henri Joseph Muyllaert et Catherine Rosalie Baelde (domiciliés à Nieppe). Mariée le 19/11/1887 à Nieppe (acte n° 31) avec Jean Baptiste Édouard Joseph Wamelle. Prouvée vivante et signataire au mariage de sa fille Léontine Julienne l
+0 @I100@ INDI
+1 NAME Léonie Hortense /WAMELLE/
+1 SEX F
+1 BIRT
+2 DATE 17 SEP 1893
+2 PLAC Nieppe (59)
+1 FAMC @F87@
+1 NOTE Née le 17 septembre 1893 à 10 h à Nieppe, section du Pont, route nationale (déclarée le 18/09, acte n° 143, 1 Mi EC 431 R 002 vue 555), fille de Jean Baptiste Édouard Joseph Wamelle et Hortense Clémence Muyllaert. Aucune mention marginale.
+0 @I101@ INDI
+1 NAME Léontine Eugénie /WAMELLE/
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1894
+2 PLAC Nieppe (59)
+1 FAMC @F87@
+1 NOTE Née le 24 septembre 1894 à 6 h à Nieppe, section du Pont, route nationale (acte n° 121, 1 Mi EC 431 R 002 vue 607), fille de Jean Baptiste Édouard Joseph Wamelle et Hortense Clémence Muyllaert. Aucune mention marginale (prénom Léontine repr
+0 @I102@ INDI
+1 NAME Marceau Henri /WAMELLE/
+1 SEX M
+1 BIRT
+2 DATE 15 MAY 1896
+2 PLAC Nieppe (59)
+1 DEAT
+2 DATE 31 MAY 1985
+2 PLAC Lens (62)
+1 FAMC @F87@
+1 NOTE Né le 15 mai 1896 à 22 h au Pont, Nieppe (déclaré le 16/05, acte n° 57, 1 Mi EC 431 R 002 vue 690), fils de Jean Baptiste Édouard Joseph Wamelle et Hortense Clémence Muyllaert. Mention marginale : décédé à Lens (62) le 31 mai 1985 (INSEE ac
+0 @I103@ INDI
+1 NAME Klébert Henri /WAMELLE/
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1900
+2 PLAC Nieppe (59)
+1 FAMC @F87@
+1 NOTE Né le 3 mars 1900 à Nieppe, section du Pont, rue de Gand (acte n° 36, 3 E 3998 vue 10), fils de Jean Baptiste Édouard Joseph Wamelle et Hortense Clémence Muyllaert. Commerçant à Flers-en-Escrebieux, témoin et signataire (« Kléber Wamelle »)
+0 @I104@ INDI
+1 NAME Henri Joseph /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE 28 MAR 1850
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE 27 FEB 1941
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand
+1 FAMC @F112@
+1 FAMS @F93@
+1 NOTE Fils de Charles Louis Joseph Descamps et Joséphine Ponthieu. Marié le 24/10/1881 à Wattrelos (acte n° 84) avec Marie Masquelier ; vivant au mariage de son fils Jules Arthur (1911) et au décès de son épouse (18/10/1929). Décès relevé le 27/0
+0 @I105@ INDI
+1 NAME Marie /MASQUELIER/
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1856
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE 18 OCT 1929
+2 PLAC Wattrelos (59)
+1 OCCU Tisserande / ménagère
+1 FAMC @F62@
+1 FAMS @F93@
+1 NOTE Née le 02/08/1856 à Wattrelos, fille de feu Jean Baptiste Joseph Masquelier (†24/07/1881) et feue Rosalie Joseph Dedeurwaerder (†17/11/1875). Mariée le 24/10/1881 à Wattrelos (acte n° 84) avec Henri Joseph Descamps. Décédée le 18/10/1929 à 
+0 @I106@ INDI
+1 NAME Émile /POTTIER/
+1 SEX M
+1 BIRT
+2 DATE 9 NOV 1857
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE 4 MAR 1930
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand
+1 FAMC @F9@
+1 FAMS @F73@
+1 NOTE Né le 09/11/1857 à Wattrelos, tisserand, fils de Bertin Joseph Pottier et feue Apoline Joseph Bonte (†21/05/1869). Marié le 20/01/1879 à Wattrelos (acte n° 5) avec Sidonie Joseph Hubaut. Décédé veuf le 04/03/1930 à Wattrelos (acte n° 93, 72
+0 @I107@ INDI
+1 NAME Sidonie Joseph /HUBAUT/
+1 SEX F
+1 BIRT
+2 DATE 14 OCT 1858
+2 PLAC Estaimpuis (Belgique)
+1 DEAT
+2 DATE 5 MAR 1923
+2 PLAC Wattrelos (59)
+1 OCCU Tisserande / ménagère
+1 FAMC @F148@
+1 FAMS @F73@
+1 NOTE Née le 14/10/1858 à Estaimpuis (Belgique), fille d'Herman Hubaut et Victorine Houtekint. Mariée le 20/01/1879 à Wattrelos (acte n° 5) avec Émile Pottier. Décédée le 05/03/1923 à Wattrelos (acte n° 74, 64 ans), trois mois après sa fille Herm
+0 @I108@ INDI
+1 NAME Bertin Joseph /POTTIER/
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1825
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand
+1 FAMC @F76@
+1 FAMS @F9@
+1 NOTE Fils de Louis Joseph Pottier et Marie Louise Joseph Noël. Marié le 21/05/1849 à Wattrelos (acte n° 12) avec Apoline Joseph Bonte.
+0 @I109@ INDI
+1 NAME Herman /HUBAUT/
+1 SEX M
+1 BIRT
+2 DATE ABT 1834
+2 PLAC Estaimpuis (Belgique)
+1 OCCU Tisserand
+1 FAMS @F148@
+1 NOTE Âgé de 45 ans au mariage de sa fille Sidonie Joseph le 20/01/1879 à Wattrelos, époux de Victorine Houtekint.
+0 @I110@ INDI
+1 NAME Jean Marie /AUBESSARD/
+1 SEX M
+1 BIRT
+2 DATE 7 DEC 1888
+2 PLAC Liginiac, La Chastre (19)
+1 DEAT
+2 DATE 13 APR 1947
+2 PLAC Saint-Étienne-la-Geneste (19)
+1 OCCU Marchand à Labissière
+1 FAMC @F123@
+1 FAMS @F23@
+1 NOTE Né le 07/12/1888 à 6 h à La Chastre (déclaré le 09/12, acte n° 29), fils de Jacques Aubessard et Marie Barrier (écrite « Barrin » sur la table). Marchand à Labissière (Liginiac) à la naissance de sa fille Odette en 1913. Marié le 01/03/1913
+0 @I111@ INDI
+1 NAME Marie Léontine /BEYNETTE/
+1 SEX F
+1 BIRT
+2 DATE 8 DEC 1894
+2 PLAC Liginiac, Plachamps (19)
+1 DEAT
+2 DATE 25 APR 1972
+2 PLAC Clermont-Ferrand (63)
+1 FAMC @F172@
+1 FAMS @F23@
+1 NOTE Née le 08/12/1894 à 2 h à Plachamps, Liginiac (déclarée le 10/12, acte n° 30), fille de Pierre Beynette et Françoise Peuch. Mariée le 01/03/1913 à Liginiac (acte n° 3, sans contrat) avec Jean Marie Aubessard. Mention marginale de décès le 2
+0 @I112@ INDI
+1 NAME Jacques /AUBESSARD/
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 1865
+2 PLAC Liginiac, La Chastre (19)
+1 DEAT
+2 DATE 31 MAY 1932
+2 PLAC Liginiac (19)
+1 OCCU Cultivateur
+1 FAMC @F149@
+1 FAMS @F123@
+1 NOTE Né le 13/07/1865 à Liginiac (acte n° 27), fils de Michel Aubessard et Françoise Jabiol. Marié le 14/01/1888 à Neuvic (acte n° 2) avec Marie Barrier. Présent au mariage de son fils le 01/03/1913. Décès relevé le 31/05/1932 en TD de Liginiac 
+0 @I113@ INDI
+1 NAME Marie /BARRIER/
+1 SEX F
+1 BIRT
+2 DATE 25 MAR 1864
+2 PLAC Neuvic, Libersac (19)
+1 DEAT
+2 DATE 23 JAN 1952
+2 PLAC Liginiac (19)
+1 OCCU Cultivatrice
+1 FAMC @F96@
+1 FAMS @F123@
+1 NOTE Née le 25/03/1864 à Libersac (Neuvic), fille de Pierre Barrier et Marie Loulier. Mariée le 14/01/1888 à Neuvic avec Jacques Aubessard (Sosa 36). Décès relevé en TD Décès Liginiac 1943-1952 (2E/TD/148/9 vue 2, n° 29) : 23/01/1952 (INDEXE, co
+0 @I114@ INDI
+1 NAME Pierre /BEYNETTE/
+1 SEX M
+1 BIRT
+2 DATE 12 APR 1852
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE AFT 28 MAY 1921
+1 OCCU Cultivateur à Plachamps (Liginiac)
+1 FAMC @F156@
+1 FAMS @F172@
+1 NOTE Fils de feu Jacques Beynette (†17/07/1862) et feue Anne Vincent (†27/11/1867). Marié le 09/02/1878 à Liginiac avec Françoise Peuch (acte n° 3, contrat du 07/02/1878 devant Me Beyney, notaire à Liginiac). Prouvé(e) vivant(e) et présent(e) au
+0 @I115@ INDI
+1 NAME Françoise /PEUCH/
+1 SEX F
+1 BIRT
+2 DATE 20 MAY 1851
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE 28 MAY 1921
+2 PLAC Plachamps, Liginiac (19)
+1 OCCU Cultivatrice à Plachamps (Liginiac)
+1 FAMC @F105@
+1 FAMS @F172@
+1 NOTE Née le 20/05/1851 à Sérandon, fille de feus Antoine Peuch et Marie Mourye/Monin/Moueix. Mariée le 09/02/1878 à Liginiac avec Pierre Beynette (Sosa 38). Décédée le 28/05/1921 à 2 h à Plachamps, Liginiac (acte n° 12, AD19 NMD 1913-1922 vue 70
+0 @I116@ INDI
+1 NAME Jacques /BEYNETTE/
+1 SEX M
+1 BIRT
+2 DATE 30 JUN 1821
+2 PLAC Saint-Étienne-la-Geneste (19)
+1 DEAT
+2 DATE 17 JUL 1862
+2 PLAC Roche-le-Peyroux, Rottebourg (19)
+1 OCCU Cultivateur, tisserand
+1 FAMC @F188@
+1 FAMS @F156@
+1 NOTE Né le 30/06/1821 à Saint-Étienne-la-Geneste, fils naturel de Jeanne Beynette. Marié le 08/01/1842 à Roche-le-Peyroux (acte n° 1) avec Marie dite Anne Vincent. Décédé le 17/07/1862 à Rottebourg.
+0 @I117@ INDI
+1 NAME Marie (dite Anne) /VINCENT/
+1 SEX F
+1 BIRT
+2 DATE 11 JUL 1811
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE 27 NOV 1867
+2 PLAC Roche-le-Peyroux (19)
+1 FAMC @F14@
+1 FAMS @F156@
+1 NOTE Née le 11/07/1811, fille de Jean Vincent et Marie Labéderie. Prénommée Marie à son mariage (08/01/1842) puis Anne à la naissance de son fils Pierre (1852) et à son décès (27/11/1867, 55 ans, veuve de Jacques Beynette).
+0 @I118@ INDI
+1 NAME Antoine /PEUCH/
+1 SEX M
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE BEF 28 MAY 1921
+1 OCCU Maçon
+1 FAMS @F105@
+1 NOTE Maçon, 26 ans en mai 1851 à la naissance de sa fille Françoise Peuch au village de Monange (Sérandon, acte n° 25).
+0 @I119@ INDI
+1 NAME Marie /MOURYE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1827
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE BEF 28 MAY 1921
+1 OCCU Cultivatrice
+1 FAMS @F105@
+1 NOTE 24 ans en mai 1851 à la naissance de sa fille Françoise Peuch (écrite Mourye/Mourze en 1851, Monin en 1878).
+0 @I120@ INDI
+1 NAME Jean /DEMATHIEU/
+1 SEX M
+1 BIRT
+2 DATE ABT 1825-1835
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur au village de Bouix
+1 FAMS @F177@
+1 NOTE Cultivateur au village de Bouix (Lamazière-Basse), présent et consentant au mariage de sa fille Marie le 25/09/1880.
+0 @I121@ INDI
+1 NAME Thérèse /ROUGERIE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1825-1835
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE 12 APR 1877
+2 PLAC Lamazière-Basse, village de Bouix (19)
+1 FAMS @F177@
+1 NOTE Épouse de Jean Demathieu, décédée le 12/04/1877 au village de Bouix (Lamazière-Basse), citée au mariage de sa fille Marie en 1880.
+0 @I122@ INDI
+1 NAME Jeanne /BOUEIX/
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1794
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE 17 APR 1848
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 OCCU Locataire / cultivatrice
+1 FAMC @F50@
+1 FAMS @F187@
+1 NOTE Née le 9 ventôse an II (27/02/1794), fille de Léger Bouix et Antoinette Mons. Mère naturelle d'Antoine Bouix (né 01/03/1825 à Saint-Hilaire-Luc de père inconnu). Épouse ensuite le 20/12/1837 à Lamazière-Basse (acte n° 18) Léger Cuculon (né 
+0 @I123@ INDI
+1 NAME Antoine /BOURNEIX/
+1 SEX M
+1 BIRT
+2 DATE 27 AUG 1795
+2 PLAC Lamazière-Basse, La Serre (19)
+1 OCCU Cultivateur
+1 FAMC @F151@
+1 FAMS @F155@
+1 NOTE Né le 10 fructidor an III (27/08/1795), fils de feus Antoine Bourneix et Marie Cauzot/Chassot. Marié le 27/02/1821 à Lamazière-Basse avec Catherine Mamea.
+0 @I124@ INDI
+1 NAME Catherine /MAMEA/
+1 SEX F
+1 BIRT
+2 DATE 7 JUN 1800
+2 PLAC Lamazière-Basse, Fraux (19)
+1 OCCU Cultivatrice à Pomier
+1 FAMC @F163@
+1 FAMS @F155@
+1 NOTE Née le 18 prairial an VIII (07/06/1800) à Fraux, fille de Jean Mamea et Léonarde Roussel. Mariée le 27/02/1821 à Lamazière-Basse avec Antoine Bourneix.
+0 @I125@ INDI
+1 NAME Léger /BOUIX/
+1 SEX M
+1 BIRT
+2 DATE 28 JAN 1755
+2 PLAC Lamazière-Basse, village du Bos (19)
+1 DEAT
+2 DATE 2 FEB 1833
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 OCCU Domestique puis cultivateur
+1 FAMC @F109@
+1 FAMS @F50@
+1 NOTE Né le 28/01/1755 et baptisé le 29/01/1755 au Bos (Lamazière-Basse, vue 342). Contrat de mariage original du 09/02/1784 devant Me Monanges (E/10135, dot de 850 livres : 400 livres de son travail + 450 livres de droits légitimaires traités av
+0 @I126@ INDI
+1 NAME Antoinette (Toinette) /MONS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 DEAT
+2 DATE 4 JUL 1827
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 FAMC @F173@
+1 FAMS @F50@
+1 NOTE Fille légitime de Léonard Mons (écrit « Donnart » en 1784) et Catherine Jourgeton (du Four). Mineure lors de son mariage le 10/02/1784 avec Léger Bouix ; décédée le 04/07/1827 au Four (acte n° 26, âgée de 60 ans).
+0 @I127@ INDI
+1 NAME Léger /BOIX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1720
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 9 FEB 1784
+2 PLAC Lamazière-Basse, village du Bos (19)
+1 FAMS @F109@
+1 NOTE Père de Jean (1749), François (1751), Marie (1752) et Léger Boix (1755), tous baptisés au village du Bos. Mort ab intestat avant le contrat de mariage du 09/02/1784. Prouvé au village du Bos dès 1749 (baptême de son fils Jean le 29/01/1749,
+0 @I128@ INDI
+1 NAME Catherine /FARNIEYRES/
+1 SEX F
+1 BIRT
+2 DATE ABT 1725
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 9 FEB 1784
+2 PLAC Lamazière-Basse, village du Bos (19)
+1 FAMS @F109@
+1 NOTE La minute notariale du 09/02/1784 (E/10135) et les 4 baptêmes de ses enfants (1749-1755) établissent définitivement son identité : Catherine Farnieyres / Farnier (et non « Marie Faurière » lu rapidement sur l'acte paroissial de 1784). Morte
+0 @I129@ INDI
+1 NAME Léonard /MONS/
+1 SEX M
+1 BIRT
+2 DATE 9 JAN 1739
+2 PLAC Darnets, Genestines (19)
+1 OCCU Journalier
+1 FAMC @F174@
+1 FAMS @F173@
+1 NOTE Baptisé le 09/01/1739 à Darnets (vue 310), fils de Pierre Monds et Marie Bourneix. Le contrat de mariage du 09/02/1784 et son propre mariage du 28/02/1764 (Lamazière-Basse, CM Me Laporte, dot 760 livres) corrigent la lecture « Donnart Mons 
+0 @I130@ INDI
+1 NAME Catherine /JOURGETON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 FAMC @F110@
+1 FAMS @F173@
+1 NOTE Fille de Jean Jourgetou et Jeanne Vergne. Mariée le 28/02/1764 à Lamazière-Basse avec Léonard Mons. En 1784, elle donne par donation entre vifs la moitié de ses biens à sa fille Antoinette Mons.
+0 @I131@ INDI
+1 NAME Édouard Joseph /WAMELLE/
+1 SEX M
+1 BIRT
+2 DATE 11 DEC 1827
+2 PLAC Cuinchy (62)
+1 OCCU Tisserand
+1 FAMC @F143@
+1 FAMS @F79@
+1 NOTE Né le 11/12/1827 à Cuinchy (Pas-de-Calais), fils de Jean Baptiste Wamelle (bûcheron à Cambrin) et feue Augustine Lenglen. Marié le 29/10/1860 à Erquinghem-sur-la-Lys (acte n° 10) avec Susanne Eulalie Joseph Delecour.
+0 @I132@ INDI
+1 NAME Susanne Eulalie Joseph (dite Rosalie) /DELECOUR/
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1838
+2 PLAC Erquinghem-sur-la-Lys (59)
+1 OCCU Journalière, ménagère, cabaretière
+1 FAMC @F40@
+1 FAMS @F79@
+1 NOTE Née le 18/11/1838 à Erquinghem-sur-la-Lys, fille de feu Cyr Louis Napoléon Delecour et Clémentine Joseph Marle. Prénommée Susanne Eulalie à son mariage (1860) et à la naissance de son fils (1861), dite Rosalie au mariage de 1887 à Nieppe.
+0 @I133@ INDI
+1 NAME Henri Joseph /MUYLLAERT/
+1 SEX M
+1 BIRT
+2 DATE ABT 1835
+2 PLAC Flandre (Belgique / Nord)
+1 FAMS @F68@
+1 NOTE Âgé de 52 ans, domicilié à Nieppe, présent et consentant au mariage de sa fille Hortense Clémence le 19/11/1887.
+0 @I134@ INDI
+1 NAME Catherine Rosalie /BAELDE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1836
+2 PLAC Flandre (Belgique / Nord)
+1 OCCU Journalière à Nieppe
+1 FAMS @F68@
+1 NOTE Âgée de 51 ans, journalière à Nieppe, présente et consentante au mariage de sa fille le 19/11/1887 (patronyme flamand Baelde vérifié lettre par lettre sur le scan HD).
+0 @I135@ INDI
+1 NAME Charles Louis Joseph /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE 31 MAY 1823
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand
+1 FAMC @F175@
+1 FAMS @F112@
+1 NOTE Fils de Pierre Joseph Descamps et feue Rosalie Joseph Nijs (†01/06/1839). Marié le 08/11/1847 à Wattrelos (acte n° 38) avec Joséphine Ponthieu ; vivant en 1881 (59 ans).
+0 @I136@ INDI
+1 NAME Joséphine /PONTHIEU/
+1 SEX F
+1 BIRT
+2 DATE 6 MAR 1822
+2 PLAC Évregnies (Belgique)
+1 OCCU Tisserande / ménagère
+1 FAMC @F36@
+1 FAMS @F112@
+1 NOTE Fille d'Henry Joseph Ponthieu et Adélaïde Joseph Bonnenfant. Mariée le 08/11/1847 à Wattrelos (acte n° 38) ; vivante en 1881 (59 ans).
+0 @I137@ INDI
+1 NAME Jean Baptiste Joseph /MASQUELIER/
+1 SEX M
+1 BIRT
+2 DATE 29 JAN 1824
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE 24 JUL 1881
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand
+1 FAMC @F157@
+1 FAMS @F62@
+1 NOTE Fils de Jean François Joseph Masquelier et Christine Joseph Lepers. Marié le 10/10/1848 à Wattrelos (acte n° 32) avec Rosalie Joseph Dedeurwaerder ; décédé 3 mois avant le mariage de sa fille Marie.
+0 @I138@ INDI
+1 NAME Rosalie Joseph /DEDEURWAERDER/
+1 SEX F
+1 BIRT
+2 DATE 25 JUN 1821
+2 PLAC Saint-Léger (Belgique)
+1 DEAT
+2 DATE 17 NOV 1875
+2 PLAC Wattrelos (59)
+1 OCCU Tisserande
+1 FAMC @F90@
+1 FAMS @F62@
+1 NOTE Fille de Pierre Joseph Dedeurwaerder et Marie Anne Joseph Dutrien. Mariée le 10/10/1848 à Wattrelos (acte n° 32).
+0 @I139@ INDI
+1 NAME Apoline Joseph /BONTE/
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1828
+2 PLAC Évregnies (Belgique)
+1 DEAT
+2 DATE 21 MAY 1869
+2 PLAC Wattrelos (59)
+1 OCCU Tisserande
+1 FAMC @F12@
+1 FAMS @F9@
+1 NOTE Fille de feu Jean François Bonte (†06/06/1847 à Wattrelos) et de Joséphine Lérique. Mariée le 21/05/1849 à Wattrelos (acte n° 12) avec Bertin Joseph Pottier.
+0 @I140@ INDI
+1 NAME Victorine /HOUTEKINT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1834
+2 PLAC Estaimpuis (Belgique)
+1 FAMS @F148@
+1 NOTE Épouse d'Herman Hubaut, âgée de 45 ans au mariage de sa fille Sidonie Joseph le 20/01/1879 à Wattrelos.
+0 @I141@ INDI
+1 NAME Pierre Joseph /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE 7 JUN 1794
+2 PLAC Moen (Belgique)
+1 OCCU Tisserand
+1 FAMC @F136@
+1 FAMS @F175@
+1 NOTE Fils de feu Alexandre Descamps (†31/10/1805 Dottignies) et feue Isabelle Mars (†02/02/1822 Wattrelos). Marié le 25/06/1822 à Wattrelos (acte n° 255) avec Rosalie Joseph Nijs.
+0 @I142@ INDI
+1 NAME Rosalie Joseph /NIJS/
+1 SEX F
+1 BIRT
+2 DATE 15 JUL 1795
+2 PLAC Herseaux (Belgique)
+1 DEAT
+2 DATE 1 JUN 1839
+2 PLAC Wattrelos (59)
+1 OCCU Tisserande
+1 FAMC @F115@
+1 FAMS @F175@
+1 NOTE Fille de Pierre Louis Joseph Nijs et Christine Françoise Crépin (domiciliés à Dottignies). Mariée le 25/06/1822 à Wattrelos (acte n° 255).
+0 @I143@ INDI
+1 NAME Henry Joseph /PONTHIEU/
+1 SEX M
+1 BIRT
+2 DATE ABT 1790-1800
+2 PLAC Évregnies (Belgique)
+1 FAMS @F36@
+1 NOTE Père de Joséphine Ponthieu (mariage du 08/11/1847 à Wattrelos).
+0 @I144@ INDI
+1 NAME Adélaïde Joseph /BONNENFANT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1790-1800
+2 PLAC Évregnies (Belgique)
+1 FAMS @F36@
+1 NOTE Épouse d'Henry Joseph Ponthieu, mère de Joséphine Ponthieu (mariage du 08/11/1847 à Wattrelos).
+0 @I145@ INDI
+1 NAME Jean François Joseph /MASQUELIER/
+1 SEX M
+1 BIRT
+2 DATE 27 NOV 1794
+2 PLAC Templeuve-en-Dossemer (Belgique)
+1 DEAT
+2 DATE 18 DEC 1865
+2 PLAC Wattrelos (59)
+1 OCCU Journalier puis tisserand
+1 FAMC @F140@
+1 FAMS @F157@
+1 NOTE Fils de Jean Baptiste Masquelier et Catherine Joseph Boulleau (Templeuve-en-Dossemer). Marié le 31/10/1821 à Wattrelos (acte n° 339) avec Christine Joseph Lepers.
+0 @I146@ INDI
+1 NAME Christine Joseph /LEPERS/
+1 SEX F
+1 BIRT
+2 DATE 26 JAN 1798
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE 30 MAR 1865
+2 PLAC Wattrelos (59)
+1 OCCU Tisserande
+1 FAMC @F60@
+1 FAMS @F157@
+1 NOTE Née le 7 pluviôse an VI (26/01/1798, déclarée le 8 pluviôse), fille de Jean Baptiste Lepers (né à Leers) et de Marie Anne Joseph Delatre. Mariée le 31/10/1821 à Wattrelos (acte n° 339).
+0 @I147@ INDI
+1 NAME Pierre Joseph /DEDEURWAERDER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1791
+2 PLAC Courtrai (Belgique)
+1 DEAT
+2 DATE 7 AUG 1849
+2 PLAC Wattrelos, hameau de la Plume (59)
+1 OCCU Journalier
+1 FAMC @F180@
+1 FAMS @F90@
+1 NOTE Né à Courtrai (Belgique) vers 1791, fils de feus Martin Joseph Dedeurwaerder et Anne Marie Vandeputte. Décédé le 07/08/1849 à Wattrelos à 58 ans (acte n° 155), cinq jours après son épouse.
+0 @I148@ INDI
+1 NAME Marie Anne Joseph /DUTRIEU/
+1 SEX F
+1 BIRT
+2 DATE ABT 1799
+2 PLAC Saint-Léger (Belgique)
+1 DEAT
+2 DATE 2 AUG 1849
+2 PLAC Wattrelos, hameau de la Plume (59)
+1 OCCU Journalière
+1 FAMC @F146@
+1 FAMS @F90@
+1 NOTE Née à Saint-Léger (Belgique) vers 1799, fille d'Antoine François Dutrieu et Rosalie Joseph Lezy. Décédée le 02/08/1849 à Wattrelos à 50 ans (acte n° 153).
+0 @I149@ INDI
+1 NAME Louis Joseph /POTTIER/
+1 SEX M
+1 BIRT
+2 DATE 21 JUN 1780
+2 PLAC Wattrelos (59)
+1 OCCU Tisserand
+1 FAMC @F106@
+1 FAMS @F76@
+1 NOTE Baptisé le 21/06/1780 à Wattrelos, fils de Jean Baptiste Joseph Poutié et Anne Antoinette Bourgeois. Marié le 02/05/1810 à Wattrelos avec Marie Louise Joseph Noël ; vivant et consentant en mai 1849.
+0 @I150@ INDI
+1 NAME Marie Louise Joseph /NOËL/
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1787
+2 PLAC Leers (59)
+1 OCCU Journalière puis tisserande
+1 FAMC @F158@
+1 FAMS @F76@
+1 NOTE Fille de Jean Baptiste Noël et Rosalie Delplanque. Mariée le 02/05/1810 à Wattrelos avec Louis Joseph Poutie ; vivante et consentante en mai 1849.
+0 @I151@ INDI
+1 NAME Jean François /BONTE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1795-1805
+2 PLAC Belgique / Nord
+1 DEAT
+2 DATE 6 JUN 1847
+2 PLAC Wattrelos (59)
+1 FAMS @F12@
+1 NOTE Époux de Joséphine Lérique, père d'Apoline Joseph Bonte ; décédé à Wattrelos le 06/06/1847.
+0 @I152@ INDI
+1 NAME Joséphine /LÉRIQUE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1795-1805
+2 PLAC Belgique / Nord
+1 OCCU Journalière à Wattrelos
+1 FAMS @F12@
+1 NOTE Veuve de Jean François Bonte, présente et consentante au mariage de sa fille Apoline le 21/05/1849 à Wattrelos (orthographe vérifiée sur le scan HD).
+0 @I153@ INDI
+1 NAME Maurice Joseph /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1775
+2 PLAC Bruille-Saint-Amand (59)
+1 OCCU Journalier à Notre-Dame-au-Bois
+1 FAMC @F118@
+1 FAMS @F25@
+1 NOTE Journalier à Bruille-Saint-Amand (Notre-Dame-au-Bois), fils de feus Michel Boquillon (S896) et Jeanne Joseph Camberlin (S897). Signe « maurice joseph Bocquillion » comme frère témoin au mariage de Paul Joseph (06/01/1797, vue 32), déclarant
+0 @I154@ INDI
+1 NAME Jeanne Joseph /DUBOIS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1775
+2 PLAC Bruille-Saint-Amand (59)
+1 FAMS @F25@
+1 NOTE Épouse de Maurice Joseph Boquillon, domiciliée à Notre-Dame-au-Bois (Bruille-Saint-Amand), mère de Désiré Boquillon (1803).
+0 @I155@ INDI
+1 NAME Parfait Constant /BOCQUET/
+1 SEX M
+1 BIRT
+2 DATE 29 AUG 1767
+2 PLAC Bruille-Saint-Amand, Notre-Dame-au-Bois (59)
+1 OCCU Journalier
+1 FAMC @F19@
+1 FAMS @F70@
+1 NOTE Né le 29/08/1767 à Notre-Dame-au-Bois, fils de feus Mathias Bocquet et Élisabeth Paul. Marié le 28 frimaire an X (19/12/1801) à Bruille-Saint-Amand avec Marie Augustine Autem.
+0 @I156@ INDI
+1 NAME Marie Augustine /AUTEM/
+1 SEX F
+1 BIRT
+2 DATE 12 FEB 1778
+2 PLAC Bruille-Saint-Amand, Notre-Dame-au-Bois (59)
+1 FAMC @F113@
+1 FAMS @F70@
+1 NOTE Née et baptisée le 12/02/1778 à Bruille-Saint-Amand, fille de Pierre Joseph Autem (garde des bois du Comte de Montboisier) et Marie Joseph Boruilliard. Mariée le 19/12/1801 avec Parfait Constant Bocquet.
+0 @I157@ INDI
+1 NAME Charles Eugène /DOMIS/
+1 SEX M
+1 BIRT
+2 DATE 17 JUN 1773
+2 PLAC Auberchicourt (59)
+1 OCCU Cultivateur puis journalier à Roost-Warendin
+1 FAMC @F51@
+1 FAMS @F119@
+1 NOTE Né et baptisé le 17/06/1773 à Auberchicourt, fils de Jean Pierre Domis et Marie Angélique Wagon. Marié le 3 brumaire an XII (26/10/1803) à Roost-Warendin avec Philippine Joseph Potier ; père de Jean Maurice Domisse (1807).
+0 @I158@ INDI
+1 NAME Philippine Joseph /POTIER/
+1 SEX F
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Roost-Warendin (59)
+1 OCCU Cultivatrice à Roost-Warendin
+1 FAMC @F52@
+1 FAMS @F119@
+1 NOTE Âgée de 33 ans lors de son mariage le 26/10/1803 à Roost-Warendin, fille de feu Jean Baptiste Potier et d'Élisabeth Willay.
+0 @I159@ INDI
+1 NAME Alexandre /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1760-1770
+2 PLAC Belgique (Hainaut / Flandre)
+1 DEAT
+2 DATE 31 OCT 1805
+2 PLAC Dottignies (Belgique)
+1 FAMS @F136@
+1 NOTE Père de Pierre Joseph Descamps ; décédé le 9 brumaire an XIV (31/10/1805) à Dottignies (acte de mariage 1822 de son fils à Wattrelos).
+0 @I160@ INDI
+1 NAME Isabelle /MARS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1760-1770
+2 PLAC Belgique / Nord
+1 DEAT
+2 DATE 2 FEB 1822
+2 PLAC Wattrelos (59)
+1 FAMS @F136@
+1 NOTE Épouse d'Alexandre Descamps, décédée le 02/02/1822 à Wattrelos (citée au mariage de son fils en juin 1822).
+0 @I161@ INDI
+1 NAME Pierre Louis Joseph /NIJS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1765-1772
+2 PLAC Dottignies / Herseaux (Belgique)
+1 OCCU Journalier à Dottignies
+1 FAMS @F115@
+1 NOTE Domicilié à Dottignies (Belgique), présent et consentant au mariage de sa fille Rosalie le 25/06/1822 à Wattrelos.
+0 @I162@ INDI
+1 NAME Christine Françoise /CRÉPIN/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765-1772
+2 PLAC Dottignies / Herseaux (Belgique)
+1 FAMS @F115@
+1 NOTE Épouse de Pierre Louis Joseph Nijs, domiciliée à Dottignies (Belgique), présente et consentante au mariage du 25/06/1822.
+0 @I163@ INDI
+1 NAME Jean Baptiste /MASQUELIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Templeuve-en-Dossemer (Belgique)
+1 FAMS @F140@
+1 NOTE Père de Jean François Joseph Masquelier (acte de mariage du 31/10/1821 à Wattrelos).
+0 @I164@ INDI
+1 NAME Catherine Joseph /BOULLEAU/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Templeuve-en-Dossemer (Belgique)
+1 OCCU Cultivatrice à Templeuve
+1 FAMS @F140@
+1 NOTE Épouse de Jean Baptiste Masquelier, cultivatrice à Templeuve-en-Dossemer, présente et consentante au mariage du 31/10/1821.
+0 @I165@ INDI
+1 NAME Jean Baptiste /LEPERS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1764
+2 PLAC Leers (59)
+1 DEAT
+2 DATE 2 AUG 1813
+2 PLAC Wattrelos, Bas-Chemin (59)
+1 OCCU Journalier
+1 FAMC @F104@
+1 FAMS @F60@
+1 NOTE Né vers 1764 à Leers (33 ans en janv. 1798, 49 ans au décès), fils de Jean Joseph Lepers et Marie Françoise Lepoutre (défunts). Décédé le 02/08/1813 au Bas-Chemin (Wattrelos).
+0 @I166@ INDI
+1 NAME Marie Anne Joseph /DELATRE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765-1775
+2 PLAC Wattrelos / Leers (59)
+1 OCCU Journalière à Wattrelos
+1 FAMS @F60@
+1 NOTE Épouse de Jean Baptiste Lepers, mère de Christine Joseph Lepers (confirmée « Marie Anne Joseph Delatre » sur la naissance 1798 et le décès 1813 ; écrite par erreur « Anne Joseph Delalleau » sur le mariage 1821).
+0 @I167@ INDI
+1 NAME Jean Baptiste Joseph /POUTIER/
+1 SEX M
+1 BIRT
+2 DATE 30 OCT 1730
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE 8 MAY 1808
+2 PLAC Wattrelos, Grimonpont (59)
+1 OCCU Laboureur, cultivateur
+1 FAMC @F22@
+1 FAMS @F106@
+1 NOTE Baptisé le 30/10/1730 à Wattrelos (vue 97), fils de Dominique Joseph Pontier et Marie Michelle Marescaux. Marié le 02/08/1765 à Leers (acte 3997) avec Antoinette Bourgois. Décédé le 08/05/1808 à Wattrelos à 78 ans.
+0 @I168@ INDI
+1 NAME Marie Antoinette /BOURGEOIS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1730
+2 PLAC Leers (59)
+1 DEAT
+2 DATE 7 DEC 1808
+2 PLAC Wattrelos, Grimonpont (59)
+1 OCCU Fileuse, journalière
+1 FAMC @F39@
+1 FAMS @F106@
+1 NOTE Native de Leers, fille de feus Antoine Joseph Bourgois et Antoinette Delbecque (Delbergue). Signe « a bourgois » à son mariage du 02/08/1765 à Leers. Décédée le 07/12/1808 à Wattrelos à 78 ans.
+0 @I169@ INDI
+1 NAME Jean Baptiste /NOËL/
+1 SEX M
+1 BIRT
+2 DATE ABT 1755-1765
+2 PLAC Leers (59)
+1 FAMS @F158@
+1 NOTE Père de Marie Louise Joseph Noël, présent et consentant au mariage de sa fille le 02/05/1810 à Wattrelos.
+0 @I170@ INDI
+1 NAME Rosalie /DELPLANQUE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1755-1765
+2 PLAC Leers (59)
+1 FAMS @F158@
+1 NOTE Épouse de Jean Baptiste Noël, présente et consentante au mariage de sa fille le 02/05/1810 à Wattrelos.
+0 @I171@ INDI
+1 NAME Pierre Joseph /AUTEM/
+1 SEX M
+1 BIRT
+2 DATE 7 JUL 1737
+2 PLAC Flines-lez-Mortagne, hameau de Roeux (59)
+1 DEAT
+2 DATE 3 NOV 1813
+2 PLAC Bruille-Saint-Amand (59)
+1 OCCU Garde des bois du Comte de Montboisier, cultivateur
+1 FAMC @F72@
+1 FAMS @F113@
+1 NOTE Né et baptisé le 07/07/1737 à Roeux (Flines-lez-Mortagne, vue 490), fils de Jean Baptiste Autem et Marie Jeanne Choquet. Garde des bois du Comte de Montboisier en 1778. Décédé le 03/11/1813 à Bruille-Saint-Amand à 77 ans (acte n° 101).
+0 @I172@ INDI
+1 NAME Marie Joseph /BROUILLARD/
+1 SEX F
+1 BIRT
+2 DATE ABT 1747
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE 11 AUG 1827
+2 PLAC Bruille-Saint-Amand, Notre-Dame-au-Bois (59)
+1 FAMC @F100@
+1 FAMS @F113@
+1 NOTE Décédée le 11/08/1827 à Notre-Dame-au-Bois à 80 ans (acte n° 83), veuve de Pierre Joseph Autem, fille de feus Antoine Joseph Brouilliard et Marie Florence Freneaux.
+0 @I173@ INDI
+1 NAME Jean Pierre /DOMIS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Auberchicourt (59)
+1 OCCU Ménager / cultivateur
+1 FAMS @F51@
+1 NOTE 10e génération prouvée : habitant d'Auberchicourt, père de Charles Eugène Domis (baptême du 17/06/1773 et mariage 26/10/1803).
+0 @I174@ INDI
+1 NAME Marie Angélique /WAGON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1745
+2 PLAC Auberchicourt (59)
+1 DEAT
+2 DATE BEF 26 OCT 1803
+2 PLAC Auberchicourt (59)
+1 FAMS @F51@
+1 NOTE 10e génération prouvée : épouse de Jean Pierre Domis à Auberchicourt (baptême 17/06/1773, où sa sœur Marie Barbe Josephe Wagon est marraine).
+0 @I175@ INDI
+1 NAME Jean Baptiste /POTIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1735-1745
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE BEF 26 OCT 1803
+2 PLAC Roost-Warendin (59)
+1 FAMS @F52@
+1 NOTE 10e génération prouvée : père de Philippine Joseph Potier, décédé avant le 26/10/1803 (mariage à Roost-Warendin).
+0 @I176@ INDI
+1 NAME Élisabeth /WILLAY/
+1 SEX F
+1 BIRT
+2 DATE ABT 1740-1748
+2 PLAC Roost-Warendin (59)
+1 OCCU Cultivatrice à Roost-Warendin
+1 FAMS @F52@
+1 NOTE 10e génération prouvée : épouse de feu Jean Baptiste Potier, vivante en octobre 1803 à Roost-Warendin.
+0 @I177@ INDI
+1 NAME Pierre Joseph /LEPERS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Leers (59)
+1 DEAT
+2 DATE BEF 2 AUG 1813
+2 PLAC Leers (59)
+1 OCCU Ménager
+1 FAMS @F104@
+1 NOTE Prénom corrigé de « Jean Joseph » en Pierre Joseph grâce au mariage du 07/11/1752 à Leers (acte 3808) et au baptême de son fils Louis Joseph (10/12/1753). Veuf de Marie Joseph de Millescams (†04/11/1751), remarié à 42 ans avec Marie Françoi
+0 @I178@ INDI
+1 NAME Marie Françoise /LEPOUTRE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1720
+2 PLAC Zwevegem / Queveghem (Belgique)
+1 DEAT
+2 DATE BEF 2 AUG 1813
+2 PLAC Leers (59)
+1 OCCU Servante puis ménagère
+1 FAMC @F16@
+1 FAMS @F104@
+1 NOTE Native de Zwevegem (Queveghem, Flandre-Occidentale), fille de feus Philippe Lepoutre et Marie Françoise Wacque. Mariée à 32 ans le 07/11/1752 à Leers avec Pierre Joseph Lepers.
+0 @I179@ INDI
+1 NAME Dominique Joseph /POUTIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE BEF 8 MAY 1808
+2 PLAC Wattrelos (59)
+1 FAMS @F22@
+1 NOTE 10e génération prouvée (plus ancien ancêtre confirmé côté maternel, né vers 1700) : père de Jean Baptiste Joseph Poutier (~1730-1808) et de Marie Béatrix Joseph Pontier (baptisée le 31/10/1740 à Wattrelos).
+0 @I180@ INDI
+1 NAME Marie Michelle /MARESCAUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE BEF 8 MAY 1808
+2 PLAC Wattrelos (59)
+1 FAMS @F22@
+1 NOTE 10e génération prouvée : épouse de Dominique Joseph Poutier (confirmée lettre par lettre sur le décès 1808 de son fils et sur le baptême 1740 de sa fille Marie Béatrix Joseph).
+0 @I181@ INDI
+1 NAME Thomas (Jean dit Thomas) /BEAUJEAN/
+1 SEX M
+1 BIRT
+2 DATE 18 MAY 1866
+2 PLAC Palisse, hameau d'Aumont (19)
+1 DEAT
+2 DATE 28 AUG 1920
+2 PLAC Aumont, Palisse (19)
+1 OCCU Menuisier puis meunier (1920)
+1 FAMC @F89@
+1 FAMS @F66@
+1 NOTE Né le 18/05/1866 à Palisse (acte n° 8 du 19/05 ; marge Thomas, corps Jean ; déclaré né le 01/05/1866 sur son acte de décès). Fils de François Beaujean et Catherine Dousteyssier. Marié le 20/02/1892 à Lamazière-Basse avec Antoinette Vincent 
+0 @I182@ INDI
+1 NAME Antoinette /VINCENT/
+1 SEX F
+1 BIRT
+2 DATE 13 MAR 1871
+2 PLAC Lamazière-Basse, La Forêt (19)
+1 DEAT
+2 DATE 24 JUN 1958
+2 PLAC Palisse (19)
+1 OCCU Cultivatrice
+1 FAMC @F20@
+1 FAMS @F66@
+1 NOTE Née le 13/03/1871 à La Forêt (Lamazière-Basse, acte n° 11). Mention marginale de décès à Palisse le 24/06/1958. Mariée le 20/02/1892 avec Thomas Beaujean.
+0 @I183@ INDI
+1 NAME François /BEAUJEAN/
+1 SEX M
+1 BIRT
+2 DATE 25 APR 1829
+2 PLAC Maussac, Laplagne (19)
+1 OCCU Cultivateur, colon
+1 FAMC @F26@
+1 FAMS @F89@
+1 NOTE Né le 25/04/1829 à Laplagne (Maussac, acte n° 4). Marié le 08/10/1857 à Lamazière-Basse avec Catherine Dousteyssier (contrat Me Dellestable le 07/10/1857).
+0 @I184@ INDI
+1 NAME Catherine /DOUSTEYSSIER/
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1839
+2 PLAC Palisse (19)
+1 OCCU Cultivatrice
+1 FAMC @F5@
+1 FAMS @F89@
+1 NOTE Née le 08/04/1839 à Palisse, fille de François Dousteyssier et feue Marie Reymonde. Mariée le 08/10/1857 à Lamazière-Basse avec François Beaujean.
+0 @I185@ INDI
+1 NAME Martial /VINCENT/
+1 SEX M
+1 BIRT
+2 DATE ABT 1828
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur
+1 FAMS @F20@
+1 NOTE Âgé de 42 ans en mars 1871 à la naissance de sa fille Antoinette Vincent. Mariage avec Marie Breuil indexé en TD le 11/03/1853 à Lamazière-Basse.
+0 @I186@ INDI
+1 NAME Marie /BREUIL/
+1 SEX F
+1 BIRT
+2 DATE ABT 1830
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivatrice
+1 FAMS @F20@
+1 NOTE Épouse de Martial Vincent, mère d'Antoinette Vincent (acte de naissance 13/03/1871, Lamazière-Basse).
+0 @I187@ INDI
+1 NAME Étienne /BEAUJEAN/
+1 SEX M
+1 BIRT
+2 DATE ABT 1796
+2 PLAC Corrèze (19)
+1 OCCU Cultivateur
+1 FAMS @F26@
+1 NOTE Âgé de 33 ans en avril 1829 à la naissance de son fils François Beaujean à Laplagne (Maussac). Présent et consentant au mariage de 1857.
+0 @I188@ INDI
+1 NAME Antoinette (Toinette) /CHEMINADE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1798
+2 PLAC Corrèze (19)
+1 FAMS @F26@
+1 NOTE Épouse d'Étienne Beaujean. Écrite « Toinette Cheminad » en 1829 (témoin Joseph Cheminad, 60 ans, propriétaire à Laplagne).
+0 @I189@ INDI
+1 NAME François /DOUSTEYSSIER/
+1 SEX M
+1 BIRT
+2 DATE 27 MAY 1811
+2 PLAC Sérandon (19)
+1 OCCU Cultivateur, colon
+1 FAMC @F18@
+1 FAMS @F5@
+1 NOTE Dit « second du nom », né le 27/05/1811, fils de feu Jean Dousteyssier et feue Marguerite Monange. Marié le 26/01/1837 à Palisse avec Marie Reymonde.
+0 @I190@ INDI
+1 NAME Marie /REYMONDE/
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1819
+2 PLAC Palisse, hameau d'Aumont (19)
+1 DEAT
+2 DATE 29 DEC 1850
+2 PLAC Palisse, hameau d'Aumont (19)
+1 FAMC @F142@
+1 FAMS @F5@
+1 NOTE Née le 01/01/1819 à Aumont (Palisse, acte n° 1). Mariée le 26/01/1837 à Palisse avec François Dousteyssier. Décédée le 29/12/1850 à Aumont (acte n° 17).
+0 @I191@ INDI
+1 NAME Jean /DOUSTEYSSIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1777
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 26 FEB 1822
+2 PLAC Sérandon, Mouroux (19)
+1 OCCU Propriétaire cultivateur
+1 FAMS @F18@
+1 NOTE Décédé le 26/02/1822 à Mouroux (Sérandon, acte n° 6) à 45 ans, natif de Neuvic. Double contrat de mariage du 18 floréal an IX (08/05/1801) devant Me Rigal jeune avec Marguerite Monange (dot 1 400 F + 400 F).
+0 @I192@ INDI
+1 NAME Marguerite /MONANGE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1780
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE 9 OCT 1834
+2 PLAC Corrèze (19)
+1 FAMS @F18@
+1 NOTE Épouse de Jean Dousteyssier (contrat de mariage du 08/05/1801, Me Rigal jeune). Décédée le 09/10/1834 selon l'acte de mariage de son fils François en 1837.
+0 @I193@ INDI
+1 NAME Antoine /REYMONDE/
+1 SEX M
+1 BIRT
+2 DATE 6 NOV 1797
+2 PLAC Palisse, hameau d'Aumont (19)
+1 DEAT
+2 DATE 28 SEP 1832
+2 PLAC Palisse, hameau d'Aumont (19)
+1 OCCU Cultivateur
+1 FAMC @F169@
+1 FAMS @F142@
+1 NOTE Né le 16 brumaire an VI (06/11/1797) à Aumont (Palisse). Marié le 14/11/1815 à Palisse avec Catherine Daubec. Décédé le 28/09/1832 à Aumont à 35 ans (acte n° 14).
+0 @I194@ INDI
+1 NAME Catherine /DAUBEC/
+1 SEX F
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Neuvic, Nouillac (19)
+1 FAMC @F27@
+1 FAMS @F142@
+1 NOTE Née à Nouillac (Neuvic) vers 1795 (20 ans en novembre 1815). Mariée le 14/11/1815 à Palisse avec Antoine Reymonde ; présente et consentante au mariage de sa fille Marie en 1837.
+0 @I195@ INDI
+1 NAME Pierre /REYMONDE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Palisse (19)
+1 DEAT
+2 DATE BEF 14 NOV 1815
+1 FAMS @F169@
+1 NOTE Père défunt d'Antoine Reymonde au mariage du 14/11/1815 à Palisse.
+0 @I196@ INDI
+1 NAME Marie /FAUGERAS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1768
+2 PLAC Palisse (19)
+1 DEAT
+2 DATE BEF 14 NOV 1815
+1 FAMS @F169@
+1 NOTE Mère défunte d'Antoine Reymonde au mariage du 14/11/1815 à Palisse.
+0 @I197@ INDI
+1 NAME François /DAUBEC/
+1 SEX M
+1 BIRT
+2 DATE ABT 1772
+2 PLAC Corrèze (19)
+1 FAMS @F27@
+1 NOTE Présent et consentant au mariage de sa fille Catherine en 1815 ; déclarant à 60 ans au décès de son gendre Antoine Reymonde en 1832.
+0 @I198@ INDI
+1 NAME Marguerite /VALTOUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1772
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE BEF 14 NOV 1815
+1 FAMS @F27@
+1 NOTE Mère défunte de Catherine Daubec au mariage du 14/11/1815 à Palisse.
+0 @I199@ INDI
+1 NAME Michel /AUBESSARD/
+1 SEX M
+1 BIRT
+2 DATE ABT 1838
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE 25 JAN 1891
+2 PLAC Liginiac, La Chastre (19)
+1 OCCU Cultivateur
+1 FAMC @F42@
+1 FAMS @F149@
+1 NOTE Décédé le 25/01/1891 à Liginiac à 52 ans (acte n° 2), veuf de Françoise Jabiol, fils de feus Jean Aubessard et Anne Desproux.
+0 @I200@ INDI
+1 NAME Françoise /JABIOL/
+1 SEX F
+1 BIRT
+2 DATE ABT 1834
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE 27 JUN 1879
+2 PLAC Liginiac, La Chastre (19)
+1 FAMC @F103@
+1 FAMS @F149@
+1 NOTE Décédée le 27/06/1879 à La Chastre (Liginiac, acte n° 14) à 45 ans, épouse de Michel Aubessard, fille de feu Antoine Jabiol et Marie Cuisinier.
+0 @I201@ INDI
+1 NAME Jean /AUBESSARD/
+1 SEX M
+1 BIRT
+2 DATE ABT 1805
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE BEF 25 JAN 1891
+1 FAMS @F42@
+1 NOTE Père défunt de Michel Aubessard (acte de décès du 25/01/1891 à Liginiac).
+0 @I202@ INDI
+1 NAME Anne /DESPROUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1808
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE BEF 25 JAN 1891
+1 FAMS @F42@
+1 NOTE Mère défunte de Michel Aubessard (acte de décès du 25/01/1891 à Liginiac).
+0 @I203@ INDI
+1 NAME Antoine /JABIOL/
+1 SEX M
+1 BIRT
+2 DATE ABT 1800
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE BEF 27 JUN 1879
+1 FAMS @F103@
+1 NOTE Père défunt de Françoise Jabiol (acte de décès du 27/06/1879 à Liginiac).
+0 @I204@ INDI
+1 NAME Marie /CUISINIER/
+1 SEX F
+1 BIRT
+2 DATE ABT 1805
+2 PLAC Corrèze (19)
+1 FAMS @F103@
+1 NOTE Mère de Françoise Jabiol, cultivatrice vivante à La Chastre en juin 1879.
+0 @I205@ INDI
+1 NAME Pierre /BARRIER/
+1 SEX M
+1 BIRT
+2 DATE 18 MAR 1825
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 27 FEB 1896
+2 PLAC Neuvic (19)
+1 OCCU Propriétaire cultivateur
+1 FAMC @F168@
+1 FAMS @F96@
+1 NOTE Né le 18/03/1825 à Neuvic (acte n° 8). Marié le 29/05/1849 à Chirac-Bellevue avec Marie Loulier (signe « Barrier epoux »). Décédé le 27/02/1896 à Neuvic (acte n° 11).
+0 @I206@ INDI
+1 NAME Marie /LOULIER/
+1 SEX F
+1 BIRT
+2 DATE 14 NOV 1828
+2 PLAC Chirac-Bellevue, Eyboulet (19)
+1 DEAT
+2 DATE 10 JUL 1905
+2 PLAC Neuvic (19)
+1 OCCU Cultivatrice
+1 FAMC @F63@
+1 FAMS @F96@
+1 NOTE Née le 14/11/1828 à Eyboulet (Chirac-Bellevue), fille de Jacques Loulier et Antoinette Beaune. Mariée le 29/05/1849 avec Pierre Barrier. Décédée le 10/07/1905 à Neuvic (acte n° 28, écrite « Soulier » au décès).
+0 @I207@ INDI
+1 NAME Jean /BARRIER/
+1 SEX M
+1 BIRT
+2 DATE 5 SEP 1798
+2 PLAC Sérandon, La Moransane (19)
+1 OCCU Cultivateur
+1 FAMC @F160@
+1 FAMS @F168@
+1 NOTE Né le 19 fructidor an VI (05/09/1798) à La Moransane (Sérandon). Marié le 01/01/1818 à Neuvic (acte n° 1) avec Marie Naudet.
+0 @I208@ INDI
+1 NAME Marie /NAUDET/
+1 SEX F
+1 BIRT
+2 DATE 20 MAR 1802
+2 PLAC Neuvic, Lubersac (19)
+1 DEAT
+2 DATE 10 AUG 1835
+2 PLAC Neuvic (19)
+1 FAMC @F126@
+1 FAMS @F168@
+1 NOTE Née le 29 ventôse an X (20/03/1802) à Lubersac (Neuvic), fille de Pierre Naudet et Marie Anne Perrot. Mariée à 16 ans le 01/01/1818 avec Jean Barrier. Décédée le 10/08/1835 à Neuvic.
+0 @I209@ INDI
+1 NAME Antoine /BARRIER/
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1765
+2 PLAC Sérandon, La Moransane (19)
+1 OCCU Laboureur, cultivateur
+1 FAMC @F10@
+1 FAMS @F160@
+1 NOTE Baptisé le 08/12/1765 à Sérandon (né le même jour). Épouse Antoinette Verdier lors d'un double mariage croisé le 17/09/1783 à Sérandon (avec dispense du 4e degré de consanguinité ; double CM du 15/09/1783 devant Me Delestable). Signe « Barr
+0 @I210@ INDI
+1 NAME Antoinette (Toinette) /VERDIER/
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1764
+2 PLAC Sérandon, Les Boisses (19)
+1 FAMC @F150@
+1 FAMS @F160@
+1 NOTE Née et baptisée le 04/12/1764 aux Boisses (Sérandon), parrain Martial Verdier (oncle paternel), marraine Thoinette Jammot (tante maternelle). Mariée le 17/09/1783 à Sérandon avec Antoine Barrier.
+0 @I211@ INDI
+1 NAME Michel /BARRIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1730
+2 PLAC Sérandon (19)
+1 OCCU Maître menuisier, laboureur
+1 FAMS @F10@
+1 NOTE Veuf en 1res noces de Marguerite Bordes (†21/08/1756 à la Janssonnie, 23 ans). Remarié le 27/02/1758 à Sérandon (dispense du 4e degré d'affinité, CM Me Rigal) avec Élisabeth dite Louise Boy.
+0 @I212@ INDI
+1 NAME Élisabeth dite Louise /BOY/
+1 SEX F
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Sérandon, La Moransane (19)
+1 FAMC @F31@
+1 FAMS @F10@
+1 NOTE Nommée Élise/Izabeau Boy à son mariage (27/02/1758), Loüise Boÿs au baptême de ses fils François (03/12/1763) et Antoine (08/12/1765), et Élizabet Bouix à la sépulture de ce même fils François (02/11/1764, 10 mois), prouvant formellement so
+0 @I213@ INDI
+1 NAME Martial /BOY/
+1 SEX M
+1 BIRT
+2 DATE ABT 1709
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE 21 OCT 1764
+2 PLAC Sérandon, La Moransane (19)
+1 OCCU Laboureur
+1 FAMS @F31@
+1 NOTE Père d'Élisabeth/Louise Boy (mariage 27/02/1758) et de Jeanne Boy (mariage 07/07/1750). Inhumé le 21/10/1764 à Sérandon à environ 55 ans (11e génération prouvée).
+0 @I214@ INDI
+1 NAME Marie /NOUELES/
+1 SEX F
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE BEF 7 JUL 1750
+2 PLAC Sérandon, La Moransane (19)
+1 FAMS @F31@
+1 NOTE Mère d'Élisabeth/Louise Boy (mariage 27/02/1758) ; déjà défunte au mariage de sa fille Jeanne Boy le 07/07/1750 (11e génération prouvée).
+0 @I215@ INDI
+1 NAME François /VERDIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Sérandon, Les Boisses (19)
+1 OCCU Laboureur
+1 FAMC @F120@
+1 FAMS @F150@
+1 NOTE Marié le 26/02/1759 à Sérandon (vue 111) avec Toinette Jammot. Père d'Antoinette Verdier (04/12/1764) et Jean Verdier (24/02/1761).
+0 @I216@ INDI
+1 NAME Antoinette (Toinette) /JAMMOT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Sérandon, Vernèges (19)
+1 FAMC @F129@
+1 FAMS @F150@
+1 NOTE Fille de Jean Jammot et Jeanne Douvisis (Vernèges). Mariée le 26/02/1759 à Sérandon avec François Verdier.
+0 @I217@ INDI
+1 NAME François /VERDIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Sérandon (19)
+1 DEAT
+2 DATE BEF 26 FEB 1759
+1 FAMS @F120@
+1 NOTE Père défunt de François Verdier au mariage du 26/02/1759 à Sérandon (11e génération prouvée).
+0 @I218@ INDI
+1 NAME Marguerite /PAJOT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1708
+2 PLAC Sérandon (19)
+1 FAMS @F120@
+1 NOTE Mère de François Verdier (mariage 26/02/1759) et marraine de son petit-fils Jean Verdier le 24/02/1761 (11e génération prouvée).
+0 @I219@ INDI
+1 NAME Jean /JAMMOT/
+1 SEX M
+1 BIRT
+2 DATE ABT 1708
+2 PLAC Sérandon (19)
+1 FAMS @F129@
+1 NOTE Père de Toinette Jammot (mariage 26/02/1759) et parrain de son petit-fils Jean Verdier le 24/02/1761 (11e génération prouvée).
+0 @I220@ INDI
+1 NAME Jeanne /DOUVISIS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Sérandon (19)
+1 FAMS @F129@
+1 NOTE Mère de Toinette Jammot au mariage du 26/02/1759 à Sérandon (11e génération prouvée).
+0 @I221@ INDI
+1 NAME Pierre /NAUDET/
+1 SEX M
+1 BIRT
+2 DATE ABT 1768
+2 PLAC Neuvic (19)
+1 OCCU Journalier, cultivateur
+1 FAMS @F126@
+1 NOTE Contrat de mariage en octobre ou novembre 1792 (bureau de Neuvic, 181Q/4 vue 33, dot 1 100 livres) avec Marie Anne Perrot.
+0 @I222@ INDI
+1 NAME Marie Anne /PERROT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Neuvic (19)
+1 FAMS @F126@
+1 NOTE Épouse légitime de Pierre Naudet, mère de Marie Naudet (acte de naissance 20/03/1802 à Neuvic).
+0 @I223@ INDI
+1 NAME Jacques /LOULIER/
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1790
+2 PLAC Chirac-Bellevue, Eyboulet (19)
+1 OCCU Cultivateur
+1 FAMC @F71@
+1 FAMS @F63@
+1 NOTE Né le 28/07/1790 et baptisé le 29/07/1790 à Chirac-Bellevue (vue 399). Marié le 15/05/1813 à Chirac-Bellevue avec Antoinette Beaune.
+0 @I224@ INDI
+1 NAME Antoinette (Toinette) /BEAUNE/
+1 SEX F
+1 BIRT
+2 DATE 5 APR 1794
+2 PLAC Chirac-Bellevue, Eyboulet (19)
+1 DEAT
+2 DATE 11 FEB 1849
+2 PLAC Chirac-Bellevue (19)
+1 FAMC @F176@
+1 FAMS @F63@
+1 NOTE Née le 16 germinal an II (05/04/1794) à Eyboulet (Chirac-Bellevue, vue 29), fille de Joseph Beaune et Marie Arsac. Mariée le 15/05/1813 avec Jacques Loulier. Décédée le 11/02/1849 à Chirac-Bellevue.
+0 @I225@ INDI
+1 NAME Barthélemi (Berthon) /LOULIÉ/
+1 SEX M
+1 BIRT
+2 DATE ABT 1732
+2 PLAC Chirac-Bellevue, Chassac-Bas (19)
+1 FAMC @F181@
+1 FAMS @F71@
+1 NOTE Fils de feu Blaise Loulié et Marie Gardet. Marié en 1res noces le 25/02/1754 à Françoise Gouni, puis en 2es noces le 16/02/1764 à Chirac-Bellevue avec Marie Valiergues.
+0 @I226@ INDI
+1 NAME Marie /VALIERGUES/
+1 SEX F
+1 BIRT
+2 DATE 5 FEB 1744
+2 PLAC Chirac-Bellevue, Eyboulet (19)
+1 DEAT
+2 DATE BEF 15 MAY 1813
+2 PLAC Chirac-Bellevue (19)
+1 FAMC @F164@
+1 FAMS @F71@
+1 NOTE Née le 05/02/1744 et baptisée le 06/02/1744 à Eyboulet (Chirac-Bellevue, vue 279), fille d'Antoine Valiergues et Jeanne Moulin. Mariée le 16/02/1764 avec Barthélemi Loulié.
+0 @I227@ INDI
+1 NAME Blaise /LOULIÉ/
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Chirac-Bellevue (19)
+1 DEAT
+2 DATE BEF 16 FEB 1764
+1 FAMS @F181@
+1 NOTE Vivant au 1er mariage de son fils Barthélemi (25/02/1754), défunt avant le 16/02/1764.
+0 @I228@ INDI
+1 NAME Marie /GARDET/
+1 SEX F
+1 BIRT
+2 DATE ABT 1708
+2 PLAC Chirac-Bellevue (19)
+1 FAMS @F181@
+1 NOTE Mère de Barthélemi Loulié (mariages de 1754 et 1764 à Chirac-Bellevue).
+0 @I229@ INDI
+1 NAME Antoine /VALIERGUES/
+1 SEX M
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Chirac-Bellevue (19)
+1 DEAT
+2 DATE 28 MAR 1756
+2 PLAC Chirac-Bellevue, Eyboulet (19)
+1 OCCU Laboureur
+1 FAMS @F164@
+1 NOTE Décédé le 28/03/1756 à Eyboulet (inhumé le 29/03/1756, vue 34), époux de Jeanne Moulin.
+0 @I230@ INDI
+1 NAME Jeanne /MOULIN/
+1 SEX F
+1 BIRT
+2 DATE ABT 1718
+2 PLAC Chirac-Bellevue (19)
+1 FAMS @F164@
+1 NOTE Épouse d'Antoine Valiergues, mère de Marie Valiergues (1744).
+0 @I231@ INDI
+1 NAME Jean Joseph /BEAUNE/
+1 SEX M
+1 BIRT
+2 DATE 20 APR 1749
+2 PLAC Valiergues, Chassagniol (19)
+1 FAMC @F133@
+1 FAMS @F176@
+1 NOTE Baptisé le 20/04/1749 à Valiergues (vue 174), fils de François Beaune et Marie Anne Lestable. Marié le 20/01/1784 à Chirac-Bellevue (vue 314) avec Marie Arsac.
+0 @I232@ INDI
+1 NAME Marie /ARSAC/
+1 SEX F
+1 BIRT
+2 DATE ABT 1760
+2 PLAC Chirac-Bellevue, Eyboulet (19)
+1 FAMC @F114@
+1 FAMS @F176@
+1 NOTE Fille de Pierre Arsac et Catherine Boiliaud (laboureurs à Eyboulet). Mariée le 20/01/1784 à Chirac-Bellevue avec Joseph Beaune. Patronyme Arsac confirmé sur la naissance de sa fille Toinette (05/04/1794).
+0 @I233@ INDI
+1 NAME François /BEAUNE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1720
+2 PLAC Valiergues (19)
+1 DEAT
+2 DATE BEF 20 JAN 1784
+1 FAMS @F133@
+1 NOTE Père de Jean Joseph Beaune (1749) et de 4 autres enfants baptisés à Valiergues entre 1746 et 1760 (Claude, Pierre, Marie, Jean). Défunt avant janvier 1784.
+0 @I234@ INDI
+1 NAME Marie Anne /LESTABLE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1725
+2 PLAC Valiergues (19)
+1 DEAT
+2 DATE BEF 20 JAN 1784
+1 FAMS @F133@
+1 NOTE Qualifiée « demoiselle Marie Anne Dellestable / Lestable » sur les 5 baptêmes de ses enfants à Valiergues (1746-1760), puis transcrite « Marie Belable » au mariage de son fils Joseph en 1784 à Chirac.
+0 @I235@ INDI
+1 NAME Pierre /ARSAC/
+1 SEX M
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Chirac-Bellevue (19)
+1 OCCU Laboureur
+1 FAMS @F114@
+1 NOTE Père de Marie Arsac au mariage du 20/01/1784 à Chirac-Bellevue. Un candidat homonyme est baptisé le 16/12/1747 à Eyboulet (fils de Pierre Arsac de Pellachal/Neuvic et Marie Demichel, mariés le 30/01/1747), à confirmer par son acte de mariag
+0 @I236@ INDI
+1 NAME Catherine /BOILIAUD/
+1 SEX F
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Chirac-Bellevue (19)
+1 FAMS @F114@
+1 NOTE Épouse de Pierre Arsac, mère de Marie Arsac (mariage 20/01/1784 à Chirac-Bellevue).
+0 @I237@ INDI
+1 NAME Jeanne /BEYNETTE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Corrèze (19)
+1 FAMS @F188@
+1 NOTE Mère naturelle de Jacques Beynette (né le 30/06/1821 à Saint-Étienne-la-Geneste), présente et consentante au mariage du 08/01/1842.
+0 @I238@ INDI
+1 NAME Jean /VINCENT/
+1 SEX M
+1 BIRT
+2 DATE ABT 1782
+2 PLAC Corrèze (19)
+1 FAMS @F14@
+1 NOTE Père de Marie/Anne Vincent, présent et consentant au mariage du 08/01/1842.
+0 @I239@ INDI
+1 NAME Marie /LABÉDERIE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1785
+2 PLAC Corrèze (19)
+1 FAMS @F14@
+1 NOTE Mère de Marie/Anne Vincent, présente et consentante au mariage du 08/01/1842.
+0 @I240@ INDI
+1 NAME Antoine /BOURNEIX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 27 FEB 1821
+1 FAMS @F151@
+1 NOTE Père défunt d'Antoine Bourneix au mariage du 27/02/1821 à Lamazière-Basse.
+0 @I241@ INDI
+1 NAME Marie /CAUZOT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1768
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 27 FEB 1821
+1 FAMS @F151@
+1 NOTE Mère défunte d'Antoine Bourneix au mariage du 27/02/1821 à Lamazière-Basse.
+0 @I242@ INDI
+1 NAME Jean /MAMEA/
+1 SEX M
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F163@
+1 NOTE Père de Catherine Mamea au mariage du 27/02/1821 à Lamazière-Basse.
+0 @I243@ INDI
+1 NAME Léonarde /ROUSSEL/
+1 SEX F
+1 BIRT
+2 DATE ABT 1772
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F163@
+1 NOTE Mère de Catherine Mamea au mariage du 27/02/1821 à Lamazière-Basse.
+0 @I244@ INDI
+1 NAME Pierre /MONS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Darnets (19)
+1 FAMC @F41@
+1 FAMS @F174@
+1 NOTE Fils d'Antoine Monds (Sosa 2072) et feue Antoinette Massounie (Sosa 2073), du village de Genestines (Darnets). Marié le 13/02/1727 à Darnets (vue 197, PROUVE HD) avec Marie Bourneix (Sosa 1037). Père d'Antoinette (1729), Léonard l'aîné (173
+0 @I245@ INDI
+1 NAME Marie /BOURNEIX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Lamazière-Basse ou Darnets (19)
+1 DEAT
+2 DATE BEF 28 FEB 1764
+2 PLAC Darnets, Genestines (19)
+1 FAMC @F135@
+1 FAMS @F174@
+1 NOTE Fille de feus Léonard Bourneix (Sosa 2074) et Jeanne Hospital (Sosa 2075), du village du Bourneix (Darnets). Mariée le 13/02/1727 à Darnets (vue 197, PROUVE HD) avec Pierre Monds (Sosa 1036). Décédée avant février 1764.
+0 @I246@ INDI
+1 NAME Jean /JOURGETON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F110@
+1 NOTE Père de Catherine Jourgetou au mariage du 28/02/1764 à Lamazière-Basse (11e génération prouvée).
+0 @I247@ INDI
+1 NAME Jeanne /VERGNE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1712
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F110@
+1 NOTE Mère de Catherine Jourgetou au mariage du 28/02/1764 à Lamazière-Basse (11e génération prouvée).
+0 @I248@ INDI
+1 NAME Antoine /MONDS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1648
+2 PLAC Darnets (19)
+1 DEAT
+2 DATE 5 DEC 1738
+2 PLAC Le Mas / Genestines, Darnets (19)
+1 FAMS @F41@
+1 NOTE Ancêtre le plus ancien prouvé sur acte en Corrèze (12e génération, Sosa 2072). Confirmé père de Pierre Monds (Sosa 1036) au mariage du 13/02/1727 à Darnets (vue 197, époux de défunte Antoinette Massounie) et cité « ayeul paternel » au baptê
+0 @I249@ INDI
+1 NAME Jean /SANDERRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 23 JUN 1828
+2 PLAC Neuvic (19)
+1 OCCU Cabaretier
+1 FAMC @F38@
+1 FAMS @F144@
+1 NOTE Décédé le 23/06/1828 à Neuvic à 58 ans (acte n° 31), cabaretier, époux de Jeanne Bouyge, fils de feus Léonard Sanderre et Thérèse Douchon.
+0 @I250@ INDI
+1 NAME Jeanne /BOUYGE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1769
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE 25 JAN 1833
+2 PLAC Neuvic (19)
+1 FAMS @F144@
+1 NOTE Décédée le 25/01/1833 à Neuvic à 64 ans (acte n° 3), veuve de Jean Sanderre.
+0 @I251@ INDI
+1 NAME Léonard /SANDERRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE BEF 23 JUN 1828
+1 FAMS @F38@
+1 NOTE Père défunt de Jean Sanderre (acte de décès du 23/06/1828 à Neuvic).
+0 @I252@ INDI
+1 NAME Thérèse /DOUCHON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE BEF 23 JUN 1828
+1 FAMS @F38@
+1 NOTE Mère défunte de Jean Sanderre (acte de décès du 23/06/1828 à Neuvic).
+0 @I253@ INDI
+1 NAME Jean /VERVIALLE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1785
+2 PLAC Corrèze (19)
+1 OCCU Cultivateur
+1 FAMS @F117@
+1 NOTE Père de Jeanne Vervialle (naissance 03/04/1813 Chirac-Bellevue ; présent et consentant au mariage de 1845 à Neuvic).
+0 @I254@ INDI
+1 NAME Jeanne /LAVAROCHE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1788
+2 PLAC Corrèze (19)
+1 OCCU Cultivatrice
+1 FAMS @F117@
+1 NOTE Mère de Jeanne Vervialle, présente et consentante au mariage de 1845 à Neuvic.
+0 @I255@ INDI
+1 NAME Georges /MARTINERIE/
+1 SEX M
+1 BIRT
+2 DATE JUL 1829
+2 PLAC Neuvic, Vent-Haut (19)
+1 OCCU Cultivateur
+1 FAMC @F77@
+1 FAMS @F95@
+1 NOTE Né début juillet 1829 au Vent-Haut (acte de notoriété homologué par le tribunal d'Ussel). Marié le 04/02/1856 à Neuvic (acte n° 6) avec Antoinette Damien.
+0 @I256@ INDI
+1 NAME Antoinette /DAMIEN/
+1 SEX F
+1 BIRT
+2 DATE 11 MAR 1839
+2 PLAC Neuvic, Antiges (19)
+1 DEAT
+2 DATE 15 MAR 1875
+2 PLAC Neuvic, Artiges (19)
+1 OCCU Cultivatrice
+1 FAMC @F111@
+1 FAMS @F95@
+1 NOTE Née le 11/03/1839 à Antiges (Neuvic), fille de Jacques Damien et Antoinette Dousteyssier. Mariée le 04/02/1856 avec Georges Martinerie. Décédée le 15/03/1875 à Artiges (acte n° 35).
+0 @I257@ INDI
+1 NAME Pierre /MARTINERIE/
+1 SEX M
+1 BIRT
+2 DATE 23 MAY 1796
+2 PLAC Neuvic, Vent-Haut (19)
+1 DEAT
+2 DATE 22 APR 1845
+2 PLAC Neuvic, Vent-Haut (19)
+1 OCCU Cultivateur
+1 FAMC @F57@
+1 FAMS @F77@
+1 NOTE Né le 4 prairial an IV (23/05/1796) au Vent-Haut, fils de Pierre Martinerie et Marie Bordorie. Marié le 29/06/1815 à Neuvic (acte n° 21) avec Toinette Reymond. Décédé le 22/04/1845 au Vent-Haut à 48 ans.
+0 @I258@ INDI
+1 NAME Antoinette (Toinette) /REYMOND/
+1 SEX F
+1 BIRT
+2 DATE 27 OCT 1795
+2 PLAC Neuvic, Vent-Bas (19)
+1 DEAT
+2 DATE 17 DEC 1847
+2 PLAC Neuvic, Vent-Haut (19)
+1 FAMC @F83@
+1 FAMS @F77@
+1 NOTE Née le 5 brumaire an IV (27/10/1795) au Vent-Bas, fille de Georges Reymond et feue Marguerite Anglard. Mariée le 29/06/1815 avec Pierre Martinerie. Décédée le 17/12/1847 au Vent-Haut à 50 ans.
+0 @I259@ INDI
+1 NAME Pierre /MARTINERIE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1768
+2 PLAC Neuvic (19)
+1 FAMS @F57@
+1 NOTE Père de Pierre Martinerie au mariage du 29/06/1815 à Neuvic.
+0 @I260@ INDI
+1 NAME Marie /BORDORIE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Neuvic (19)
+1 FAMS @F57@
+1 NOTE Mère de Pierre Martinerie au mariage du 29/06/1815 à Neuvic.
+0 @I261@ INDI
+1 NAME Georges /REYMOND/
+1 SEX M
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Neuvic (19)
+1 FAMS @F83@
+1 NOTE Père de Toinette Reymond au mariage du 29/06/1815 à Neuvic.
+0 @I262@ INDI
+1 NAME Marguerite /ANGLARD/
+1 SEX F
+1 BIRT
+2 DATE ABT 1768
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE BEF 29 JUN 1815
+1 FAMS @F83@
+1 NOTE Mère défunte de Toinette Reymond au mariage du 29/06/1815 à Neuvic.
+0 @I263@ INDI
+1 NAME Jacques /DAMIEN/
+1 SEX M
+1 BIRT
+2 DATE ABT 1810
+2 PLAC Neuvic (19)
+1 OCCU Propriétaire cultivateur
+1 FAMS @F111@
+1 NOTE Père d'Antoinette Damien, présent et consentant au mariage du 04/02/1856 à Neuvic.
+0 @I264@ INDI
+1 NAME Antoinette /DOUSTEYSSIER/
+1 SEX F
+1 BIRT
+2 DATE ABT 1812
+2 PLAC Neuvic (19)
+1 OCCU Propriétaire cultivatrice
+1 FAMS @F111@
+1 NOTE Mère d'Antoinette Damien, présente et consentante au mariage du 04/02/1856 à Neuvic.
+0 @I265@ INDI
+1 NAME Jean /VALIBUS/
+1 SEX M
+1 BIRT
+2 DATE 11 JUL 1852
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 DEAT
+2 DATE ABT 1923-1929
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur
+1 FAMC @F108@
+1 FAMS @F55@
+1 NOTE Né le 11/07/1852 à Lamazière-Basse, fils de Thomas Valibus et Catherine Seince. Marié le 15/05/1877 à Lamazière-Basse (acte n° 11) avec Marie dite Virginie Dubernard (prouvé vivant à son décès le 13/02/1922). Décès relevé en TD Décès Lamazi
+0 @I266@ INDI
+1 NAME Marie dite Virginie /DUBERNARD/
+1 SEX F
+1 BIRT
+2 DATE 19 APR 1859
+2 PLAC Lamazière-Basse, La Ganne (19)
+1 DEAT
+2 DATE 13 FEB 1922
+2 PLAC Le Bos, Lamazière-Basse (19)
+1 OCCU Cultivatrice
+1 FAMC @F74@
+1 FAMS @F55@
+1 NOTE Née le 19/04/1859 à La Ganne (Lamazière-Basse, acte n° 15, prénom unique Marie), fille de Jean-François Dubernard/Debernard et Marie Bessaud. Mariée le 15/05/1877 à Lamazière-Basse (acte n° 11) avec son petit-cousin Jean Valibus (Sosa 42 ; 
+0 @I267@ INDI
+1 NAME Thomas /VALIBUS/
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1816
+2 PLAC Lamazière-Basse, Pomier (19)
+1 OCCU Cordonnier ambulant puis propriétaire
+1 FAMC @F48@
+1 FAMS @F108@
+1 NOTE Né le 03/03/1816 à Pomier, fils de feus Michel Valibus et Marie Lafont. Marié le 05/05/1846 à Lamazière-Basse (acte n° 9, signe « valibus espoux ») avec Catherine Seince.
+0 @I268@ INDI
+1 NAME Catherine /SEINCE/
+1 SEX F
+1 BIRT
+2 DATE 25 AUG 1824
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 OCCU Cultivatrice, propriétaire
+1 FAMC @F178@
+1 FAMS @F108@
+1 NOTE Née le 25/08/1824 au Bos, fille de François Seince et Anne Souny. Mariée le 05/05/1846 avec Thomas Valibus.
+0 @I269@ INDI
+1 NAME Jean-François /DUBERNARD/
+1 SEX M
+1 BIRT
+2 DATE 26 JUL 1829
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 OCCU Cultivateur, propriétaire
+1 FAMC @F43@
+1 FAMS @F74@
+1 NOTE Né le 26/07/1829 au Bos (acte n° 21), fils de Pierre Dubernard et Gabrielle Since. Marié le 04/12/1853 à Lamazière-Basse (acte n° 20, contrat Me Delestable) avec Marie Bessaud.
+0 @I270@ INDI
+1 NAME Marie /BESSAUD/
+1 SEX F
+1 BIRT
+2 DATE 29 APR 1830
+2 PLAC Lamazière-Basse, La Ganne (19)
+1 OCCU Propriétaire cultivatrice
+1 FAMC @F134@
+1 FAMS @F74@
+1 NOTE Née le 29/04/1830, fille de feu Antoine Bessaud et Catherine Madelrieux. Veuve en 1res noces d'Antoine Bessaud (†26/10/1852), remariée le 04/12/1853 avec Jean-François Dubernard.
+0 @I271@ INDI
+1 NAME Michel /VALIBUS/
+1 SEX M
+1 BIRT
+2 DATE 8 MAY 1771
+2 PLAC Lamazière-Basse, Poumies (19)
+1 DEAT
+2 DATE 25 JAN 1846
+2 PLAC Lamazière-Basse, Pomier (19)
+1 OCCU Cultivateur
+1 FAMC @F154@
+1 FAMS @F48@
+1 NOTE Né le 08/05/1771 à Lamazière-Basse, fils de Michel Valibous et Anne Médarts. Marié le 23/04/1793 à Palisse (vues 77-79) avec Marie Lafons. Décédé le 25/01/1846 à Pomier.
+0 @I272@ INDI
+1 NAME Marie /LAFONT/
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1771
+2 PLAC Palisse, Labrie (19)
+1 DEAT
+2 DATE 29 MAR 1836
+2 PLAC Lamazière-Basse, Pomier (19)
+1 FAMC @F97@
+1 FAMS @F48@
+1 NOTE Née le 04/03/1771 à Palisse, fille de Jean Lafons et feue Marguerite Bayne/Baysse. Mariée le 23/04/1793 à Palisse avec Michel Valibus. Décédée le 29/03/1836 à Pomier.
+0 @I273@ INDI
+1 NAME Michel /VALIBOUS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F154@
+1 NOTE Père de Michel Valibus (mariage du 23/04/1793 à Palisse).
+0 @I274@ INDI
+1 NAME Anne /MÉDARTS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F154@
+1 NOTE Mère de Michel Valibus (mariage du 23/04/1793 à Palisse).
+0 @I275@ INDI
+1 NAME Jean /LAFONS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Palisse (19)
+1 FAMS @F97@
+1 NOTE Père de Marie Lafons (mariage du 23/04/1793 à Palisse).
+0 @I276@ INDI
+1 NAME Marguerite /BAYNE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Palisse (19)
+1 DEAT
+2 DATE BEF 23 APR 1793
+1 FAMS @F97@
+1 NOTE Mère défunte de Marie Lafons (mariage du 23/04/1793 à Palisse).
+0 @I277@ INDI
+1 NAME François /SINCE/
+1 SEX M
+1 BIRT
+2 DATE 15 JUL 1795
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 OCCU Cultivateur
+1 FAMC @F75@
+1 FAMS @F178@
+1 NOTE Né le 27 messidor an III (15/07/1795) au Bos, fils de feu François Since et Françoise Seure (frère de Gabrielle Since Sosa 173 : implexe familial). Marié le 25/04/1815 à Lamazière-Basse avec Anne Souny.
+0 @I278@ INDI
+1 NAME Anne /SOUNY/
+1 SEX F
+1 BIRT
+2 DATE 1 MAR 1797
+2 PLAC Lamazière-Basse, Pomier (19)
+1 OCCU Cultivatrice
+1 FAMC @F44@
+1 FAMS @F178@
+1 NOTE Née le 11 ventôse an V (01/03/1797) à Pomier, fille de François Sounis et feue Marie Fousse. Mariée le 25/04/1815 avec François Since.
+0 @I279@ INDI
+1 NAME Pierre /DUBERNARD/
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1807
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 OCCU Cultivateur
+1 FAMC @F161@
+1 FAMS @F43@
+1 NOTE Né le 01/06/1807 au Bos, fils de François Dubernard et Jeanne Caux. Marié le 08/06/1825 à Lamazière-Basse (acte n° 12) avec Gabrielle Since.
+0 @I280@ INDI
+1 NAME Gabrielle (dite Catherine) /SINCE/
+1 SEX F
+1 BIRT
+2 DATE 25 FEB 1798
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 OCCU Cultivatrice
+1 FAMC @F75@
+1 FAMS @F43@
+1 NOTE Née le 7 ventôse an VI (25/02/1798) au Bos, fille de feu François Since et Françoise Seure (sœur de François Since Sosa 170 : implexe familial). Mariée le 08/06/1825 avec Pierre Dubernard ; écrite Catherine par erreur au mariage de son fils
+0 @I281@ INDI
+1 NAME François /SINCE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1762
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 25 APR 1815
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 FAMS @F75@
+1 NOTE Ancêtre en implexe (Sosa 340 et 346) : père à la fois de François Since (1795) et de Gabrielle Since (1798), faisant de Jean Valibus et Marie Dubernard des petits-cousins issus du village du Bos.
+0 @I282@ INDI
+1 NAME Françoise /SEURE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivatrice
+1 FAMS @F75@
+1 NOTE Ancêtre en implexe (Sosa 341 et 347) : épouse de François Since, mère de Léonarde (1792), François (1795) et Gabrielle Since (1798). Graphie « Seure » tranchée sur le baptême de 1792.
+0 @I283@ INDI
+1 NAME François /SOUNIS/
+1 SEX M
+1 BIRT
+2 DATE 14 JUL 1773
+2 PLAC Lamazière-Basse, Sounières (19)
+1 OCCU Cultivateur
+1 FAMC @F166@
+1 FAMS @F44@
+1 NOTE Né le 14/07/1773 et baptisé le 15/07/1773 à Lamazière-Basse (acte n° 19, parrain François Delbègue son aïeul). Marié le 23 pluviôse an II (11/02/1794) à Palisse avec Marie Fousse.
+0 @I284@ INDI
+1 NAME Marie /FOUSSE/
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1769
+2 PLAC Palisse, Arret / Avril (19)
+1 DEAT
+2 DATE BEF 25 APR 1815
+2 PLAC Lamazière-Basse (19)
+1 FAMC @F84@
+1 FAMS @F44@
+1 NOTE Née et baptisée le 20/07/1769 à Palisse (vue 115), fille d'Antoine Fousse et Toinette Vaillerguet. Mariée le 11/02/1794 à Palisse avec François Sounis.
+0 @I285@ INDI
+1 NAME Jean /SOUNI/
+1 SEX M
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F166@
+1 NOTE Père de François Sounis (baptême 15/07/1773 & mariage 11/02/1794).
+0 @I286@ INDI
+1 NAME Françoise /DELBÈGUE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1745
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 11 FEB 1794
+1 FAMC @F189@
+1 FAMS @F166@
+1 NOTE Mère de François Sounis (1773), fille de François Delbègue (« ayeul » parrain au baptême du 15/07/1773).
+0 @I287@ INDI
+1 NAME François /DELBÈGUE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F189@
+1 NOTE Cité « francois delbegue son ayeul » comme parrain au baptême de son petit-fils François Souni le 15/07/1773 à Lamazière-Basse (11e génération prouvée).
+0 @I288@ INDI
+1 NAME Antoine /FOUSSE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Palisse (19)
+1 DEAT
+2 DATE BEF 11 FEB 1794
+1 FAMS @F84@
+1 NOTE Père de Marie Fousse (baptême 20/07/1769 & mariage 11/02/1794).
+0 @I289@ INDI
+1 NAME Toinette /VAILLERGUET/
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Palisse (19)
+1 DEAT
+2 DATE BEF 11 FEB 1794
+1 FAMS @F84@
+1 NOTE Épouse d'Antoine Fousse, écrite « Toinette Vaillerguet » au baptême de sa fille Marie le 20/07/1769 à Palisse (et « Valieyre » en 1794).
+0 @I290@ INDI
+1 NAME François /DUBERNARD/
+1 SEX M
+1 BIRT
+2 DATE ABT 1778
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur
+1 FAMS @F161@
+1 NOTE Père de Pierre Dubernard, présent et consentant au mariage du 08/06/1825 à Lamazière-Basse.
+0 @I291@ INDI
+1 NAME Jeanne /CAUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1780
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F161@
+1 NOTE Mère de Pierre Dubernard, présente et consentante au mariage du 08/06/1825.
+0 @I292@ INDI
+1 NAME Antoine /BESSAUD/
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1790
+2 PLAC Lamazière-Basse, La Meynie (19)
+1 DEAT
+2 DATE 22 JAN 1841
+2 PLAC Lamazière-Basse (19)
+1 OCCU Cultivateur
+1 FAMC @F8@
+1 FAMS @F134@
+1 NOTE Né le 08/01/1790 à La Meynie (baptisé le 09/01/1790), fils de feu Léger Bessaud et Élisabeth Grataunoux. Marié le 08/02/1816 à Lamazière-Basse avec Catherine Madelrieux. Décédé le 22/01/1841.
+0 @I293@ INDI
+1 NAME Catherine /MADELRIEUX/
+1 SEX F
+1 BIRT
+2 DATE 21 JAN 1795
+2 PLAC Lamazière-Basse, Traux (19)
+1 FAMC @F28@
+1 FAMS @F134@
+1 NOTE Née le 2 pluviôse an III (21/01/1795) à Traux, fille de Bernard Madelrieux et feue Catherine Ratier/Gratier. Mariée le 08/02/1816 avec Antoine Bessaud.
+0 @I294@ INDI
+1 NAME Léger /BESSAUD/
+1 SEX M
+1 BIRT
+2 DATE ABT 1758
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 8 FEB 1816
+1 FAMS @F8@
+1 NOTE Père d'Antoine Bessaud (1790), décédé avant février 1816.
+0 @I295@ INDI
+1 NAME Élisabeth /GRATAUNOUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1762
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F8@
+1 NOTE Mère d'Antoine Bessaud, présente et consentante au mariage du 08/02/1816.
+0 @I296@ INDI
+1 NAME Bernard /MADELRIEUX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1762
+2 PLAC Lamazière-Basse (19)
+1 FAMS @F28@
+1 NOTE Père de Catherine Madelrieux, présent et consentant au mariage du 08/02/1816.
+0 @I297@ INDI
+1 NAME Catherine /RATIER/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Lamazière-Basse (19)
+1 DEAT
+2 DATE BEF 8 FEB 1816
+1 FAMS @F28@
+1 NOTE Mère défunte de Catherine Madelrieux (mariage du 08/02/1816).
+0 @I298@ INDI
+1 NAME Clotilde (dite Adèle) /FICHELLE/
+1 SEX F
+1 BIRT
+2 DATE 11 JUN 1831
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Journalière
+1 FAMC @F92@
+1 FAMS @F121@
+1 NOTE Née le 11/06/1831 à Flines-lez-Raches, fille de feu Louis Fichelle et Rufine Dubus. Mariée le 22/01/1851 à Flines-lez-Raches avec Philippe Joseph Deflandre (écrite Adèle au mariage de son fils Edmond en 1877).
+0 @I299@ INDI
+1 NAME Louis Joseph /DEFLANDRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1790
+2 PLAC Coutiches (59)
+1 OCCU Journalier
+1 FAMC @F47@
+1 FAMS @F139@
+1 NOTE Fils de feu Antoine Joseph Deflandre et Florentine Joseph Pichon. Marié le 07/01/1818 à Coutiches (acte n° 2) avec Augustine Joseph Delemer. Vivant à 60 ans en janvier 1851.
+0 @I300@ INDI
+1 NAME Augustine Joseph /DELEMER/
+1 SEX F
+1 BIRT
+2 DATE 14 MAY 1790
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE 4 AUG 1848
+2 PLAC Coutiches (59)
+1 OCCU Journalière
+1 FAMC @F58@
+1 FAMS @F139@
+1 NOTE Née le 14/05/1790 et baptisée le 15/05/1790 à Coutiches (vue 805), fille de Pierre Philippe Delemer et Marie Élisabeth Baratte. Mariée le 07/01/1818 avec Louis Joseph Deflandre. Décédée le 04/08/1848 à Coutiches (acte n° 84).
+0 @I301@ INDI
+1 NAME Antoine Joseph /DEFLANDRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1752
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE 23 OCT 1794
+2 PLAC Coutiches (59)
+1 FAMC @F37@
+1 FAMS @F47@
+1 NOTE Natif de Coutiches, fils de feu Jean Laurent Deflandre et Marie Scholastique Dupuis. Marié le 30/05/1786 à Coutiches (vues 400-401, signe son acte) avec Florentine Joseph Pichon. Décédé le 2 brumaire an III (23/10/1794) à Coutiches.
+0 @I302@ INDI
+1 NAME Florentine Joseph /PICHON/
+1 SEX F
+1 BIRT
+2 DATE ABT 1761
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE 22 MAY 1824
+2 PLAC Coutiches (59)
+1 FAMC @F21@
+1 FAMS @F47@
+1 NOTE Native de Coutiches (25 ans en mai 1786), fille de Pierre François Pichon et Anne Joachine L'Étienne. Mariée le 30/05/1786 avec Antoine Joseph Deflandre. Décédée le 22/05/1824 à Coutiches (acte n° 112).
+0 @I303@ INDI
+1 NAME Jean Laurent /DEFLANDRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1720
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 30 MAY 1786
+1 FAMS @F37@
+1 NOTE Père défunt d'Antoine Joseph Deflandre au mariage du 30/05/1786 à Coutiches (11e génération prouvée).
+0 @I304@ INDI
+1 NAME Marie Scholastique /DUPUIS/
+1 SEX F
+1 BIRT
+2 DATE ABT 1725
+2 PLAC Coutiches (59)
+1 FAMS @F37@
+1 NOTE Mère d'Antoine Joseph Deflandre au mariage du 30/05/1786 à Coutiches (11e génération prouvée).
+0 @I305@ INDI
+1 NAME Pierre François /PICHON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1730
+2 PLAC Coutiches (59)
+1 FAMC @F147@
+1 FAMS @F21@
+1 NOTE Fils de Jean Michel Pichon et feue Marie Catherine Deregnaucourt. Marié le 23/01/1759 à Coutiches (vues 960-961) avec Anne Joachine L'Étienne. Signe les actes familiaux de Coutiches (11e génération prouvée).
+0 @I306@ INDI
+1 NAME Anne Joachine /L'ÉTIENNE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1727
+2 PLAC Coutiches (59)
+1 FAMC @F33@
+1 FAMS @F21@
+1 NOTE Fille de feu Antoine Alexis L'Estienne et Marie Brigitte de Deuxvilles. Mariée le 23/01/1759 à Coutiches avec Pierre François Pichon (11e génération prouvée).
+0 @I307@ INDI
+1 NAME Jean Michel /PICHON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Coutiches (59)
+1 OCCU Ménager
+1 FAMS @F147@
+1 NOTE Père de Pierre François Pichon (mariage 23/01/1759), François Michel (†1757) et Antoine Joseph (†1760) (12e génération prouvée).
+0 @I308@ INDI
+1 NAME Marie Catherine /DEREGNAUCOURT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1702
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 12 MAY 1757
+1 FAMS @F147@
+1 NOTE Épouse de Jean Michel Pichon, déjà défunte au décès de son fils François Michel le 12/05/1757 (12e génération prouvée).
+0 @I309@ INDI
+1 NAME Antoine Alexis /L'ESTIENNE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1698
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 23 JAN 1759
+1 FAMC @F152@
+1 FAMS @F33@
+1 NOTE Fils de feu Pierre L'Estienne et Catherine Verdière. Marié le 06/04/1723 à Coutiches (GG8, vue 9 droite) avec Marie Brigitte de Deuxvilles (12e génération prouvée).
+0 @I310@ INDI
+1 NAME Marie Brigitte /DE DEUXVILLES/
+1 SEX F
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Coutiches (59)
+1 FAMC @F101@
+1 FAMS @F33@
+1 NOTE Fille de Michel de Deuxvilles et Marie Thérèse d'Hainaut. Mariée le 06/04/1723 à Coutiches avec Antoine Alexis L'Estienne (12e génération prouvée).
+0 @I311@ INDI
+1 NAME Pierre /L'ESTIENNE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 6 APR 1723
+1 FAMS @F152@
+1 NOTE Père défunt d'Antoine Alexis L'Estienne au mariage du 06/04/1723 à Coutiches (13e génération prouvée sur acte original).
+0 @I312@ INDI
+1 NAME Catherine /VERDIÈRE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1672
+2 PLAC Coutiches (59)
+1 FAMS @F152@
+1 NOTE Mère d'Antoine Alexis L'Estienne au mariage du 06/04/1723 à Coutiches (13e génération prouvée).
+0 @I313@ INDI
+1 NAME Michel /DE DEUXVILLES/
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 PLAC Coutiches (59)
+1 FAMS @F101@
+1 NOTE Père de Marie Brigitte de Deuxvilles au mariage du 06/04/1723 à Coutiches (13e génération prouvée).
+0 @I314@ INDI
+1 NAME Marie Thérèse /D'HAINAUT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1672
+2 PLAC Coutiches (59)
+1 FAMS @F101@
+1 NOTE Mère de Marie Brigitte de Deuxvilles au mariage du 06/04/1723 à Coutiches (13e génération prouvée).
+0 @I315@ INDI
+1 NAME Pierre Philippe /DELEMER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1754
+2 PLAC Nord (59)
+1 DEAT
+2 DATE 6 JUN 1799
+2 PLAC Coutiches (59)
+1 OCCU Journalier
+1 FAMS @F58@
+1 NOTE Décédé le 18 prairial an VII (06/06/1799) à Coutiches à 45 ans, époux d'Élisabeth Baratte, père d'Augustine Joseph Delemer (1790).
+0 @I316@ INDI
+1 NAME Marie Élisabeth /BARATTE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1756
+2 PLAC Coutiches (59)
+1 OCCU Journalière
+1 FAMS @F58@
+1 NOTE Épouse de Pierre Philippe Delemer, vivante à Coutiches au mariage de sa fille Augustine en janvier 1818.
+0 @I317@ INDI
+1 NAME Louis /FICHELLE/
+1 SEX M
+1 BIRT
+2 DATE 26 JAN 1804
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE 13 JUN 1849
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Journalier
+1 FAMC @F102@
+1 FAMS @F92@
+1 NOTE Né le 5 pluviôse an XII (26/01/1804) à Flines-lez-Raches, fils de Louis Fichelle et Bernardine Despinoy. Marié le 08/03/1825 à Râches (acte n° 13) avec Rufine Joseph Dubus. Décédé le 13/06/1849 à Flines (acte n° 167, deux jours après son fr
+0 @I318@ INDI
+1 NAME Rufine Joseph /DUBUS/
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1799
+2 PLAC Râches (59)
+1 OCCU Fileuse puis journalière
+1 FAMC @F182@
+1 FAMS @F92@
+1 NOTE Née le 6 pluviôse an VII (25/01/1799) à Râches, fille de Jean Baptiste Dubus et Marie Joseph Lorrain. Mariée le 08/03/1825 à Râches avec Louis Fichelle. Présente au mariage de sa fille Clotilde en 1851.
+0 @I319@ INDI
+1 NAME Louis /FICHELLE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1773
+2 PLAC Nord (59)
+1 DEAT
+2 DATE 13 JAN 1860
+2 PLAC Flines-lez-Raches, Grand Rue (59)
+1 OCCU Cabaretier puis journalier
+1 FAMC @F86@
+1 FAMS @F102@
+1 NOTE Fils de feus Jean Baptiste Fichelle et Marie Thérèse Delhaye (d'Auchy-lez-Orchies). Marié le 7 thermidor an V (25/07/1797) à Flines-lez-Raches avec Bernardine Despinoy. Décédé le 13/01/1860 à Flines-lez-Raches (acte n° 5).
+0 @I320@ INDI
+1 NAME Bernardine Joseph /DESPINOY/
+1 SEX F
+1 BIRT
+2 DATE 23 OCT 1774
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE 26 JUL 1835
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Cabaretière puis journalière
+1 FAMC @F24@
+1 FAMS @F102@
+1 NOTE Fille de Paul François Despinoy (marchand de lin) et Marie Agnès Derousselle. Baptisée le 23/10/1774 à Flines (vues 1490-1491, après une sœur aînée homonyme baptisée le 12/11/1773 vue 1421 avec les mêmes parrain et marraine). Mariée le 25/0
+0 @I321@ INDI
+1 NAME Jean Baptiste /FICHELLE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Auchy-lez-Orchies (59)
+1 DEAT
+2 DATE BEF 25 JUL 1797
+1 FAMS @F86@
+1 NOTE Père défunt de Louis Fichelle (mariage 25/07/1797 et décès 13/01/1860, tous deux décédés à Auchy).
+0 @I322@ INDI
+1 NAME Marie Thérèse /DELHAYE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1745
+2 PLAC Auchy-lez-Orchies (59)
+1 FAMS @F86@
+1 NOTE Mère de Louis Fichelle, décédée à Auchy-lez-Orchies selon l'acte de décès de 1860.
+0 @I323@ INDI
+1 NAME Paul François /DESPINOY/
+1 SEX M
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Marchand de lin, journalier
+1 FAMS @F24@
+1 NOTE Marchand de lin à Flines-lez-Raches (baptêmes 1773/1774), père de Bernardine Despinoy.
+0 @I324@ INDI
+1 NAME Marie Agnès /DEROUSSELLE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1745
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Journalière
+1 FAMS @F24@
+1 NOTE Épouse de Paul François Despinoy, mère de Bernardine Despinoy.
+0 @I325@ INDI
+1 NAME Jean Baptiste /DUBUS/
+1 SEX M
+1 BIRT
+2 DATE 1 JUL 1764
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE 13 MAR 1833
+2 PLAC Râches (59)
+1 FAMC @F99@
+1 FAMS @F182@
+1 NOTE Né et baptisé le 01/07/1764 à Coutiches (vue 182 droite, après un frère homonyme mort à 5 jours en oct. 1762), fils d'Antoine Joseph Dubus et Dorothée Briquet. Marié le 27/11/1792 à Flines-lez-Raches avec Marie Josèphe Lorrain. Décédé le 13
+0 @I326@ INDI
+1 NAME Marie Joseph /LORRAIN/
+1 SEX F
+1 BIRT
+2 DATE ABT 1766
+2 PLAC Flines-lez-Raches (59)
+1 DEAT
+2 DATE 7 OCT 1857
+2 PLAC Râches, Bois de Râches (59)
+1 FAMC @F49@
+1 FAMS @F182@
+1 NOTE Native de Flines-lez-Raches, fille de Maximilien Lorrain et Marie Esther Annico/Hanicot. Mariée le 27/11/1792 à Flines-lez-Raches avec Jean Baptiste Dubus. Décédée à 91 ans le 07/10/1857 à Râches (acte n° 85).
+0 @I327@ INDI
+1 NAME Antoine Joseph /DUBUS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1736
+2 PLAC Coutiches (59)
+1 OCCU Ménager
+1 FAMC @F127@
+1 FAMS @F99@
+1 NOTE Âgé de 26 ans à son mariage le 19/01/1762 à Coutiches (vues 8-9, dispense du 3e degré de consanguinité par l'évêque d'Arras) avec Dorothée Briquet. Fils de feus Pierre Joseph Dubus et Marie Catherine Deregnaucourt (11e génération prouvée).
+0 @I328@ INDI
+1 NAME Dorothée /BRIQUET/
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 27 NOV 1792
+2 PLAC Coutiches (59)
+1 FAMC @F153@
+1 FAMS @F99@
+1 NOTE Âgée de 22 ans à son mariage le 19/01/1762 à Coutiches, fille de Jean Baptiste Briquet et Dorothée Malisse (11e génération prouvée).
+0 @I329@ INDI
+1 NAME Pierre Joseph /DUBUS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 19 JAN 1762
+1 OCCU Ménager
+1 FAMS @F127@
+1 NOTE Père défunt d'Antoine Joseph Dubus au mariage du 19/01/1762 à Coutiches (12e génération prouvée).
+0 @I330@ INDI
+1 NAME Marie Catherine /DEREGNAUCOURT/
+1 SEX F
+1 BIRT
+2 DATE ABT 1708
+2 PLAC Coutiches (59)
+1 DEAT
+2 DATE BEF 19 JAN 1762
+1 FAMS @F127@
+1 NOTE Mère défunte d'Antoine Joseph Dubus au mariage du 19/01/1762 à Coutiches (témoin son frère Jean Pierre Deregnaucourt ; 12e génération prouvée).
+0 @I331@ INDI
+1 NAME Jean Baptiste /BRIQUET/
+1 SEX M
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Coutiches (59)
+1 OCCU Ménager
+1 FAMS @F153@
+1 NOTE Père de Dorothée Briquet au mariage du 19/01/1762 à Coutiches (12e génération prouvée).
+0 @I332@ INDI
+1 NAME Dorothée /MALISSE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1712
+2 PLAC Coutiches (59)
+1 FAMS @F153@
+1 NOTE Mère de Dorothée Briquet au mariage du 19/01/1762 à Coutiches (12e génération prouvée).
+0 @I333@ INDI
+1 NAME Maximilien /LORRAIN/
+1 SEX M
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Flines-lez-Raches (59)
+1 OCCU Tisserand
+1 FAMS @F49@
+1 NOTE Tisserand à Flines-lez-Raches (confirmé sur la sépulture de sa fille Ernestine en octobre 1774), père de Marie Joseph Lorrain.
+0 @I334@ INDI
+1 NAME Marie Esther /ANNICO/
+1 SEX F
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Flines-lez-Raches (59)
+1 FAMS @F49@
+1 NOTE Épouse de Maximilien Lorrain, mère de Marie Joseph Lorrain.
+0 @I335@ INDI
+1 NAME Mathias /BOCQUET/
+1 SEX M
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE BEF 19 DEC 1801
+1 FAMS @F19@
+1 NOTE Père défunt de Parfait Constant Bocquet au mariage du 19/12/1801.
+0 @I336@ INDI
+1 NAME Élisabeth /PAUL/
+1 SEX F
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE BEF 19 DEC 1801
+1 FAMS @F19@
+1 NOTE Mère défunte de Parfait Constant Bocquet au mariage du 19/12/1801.
+0 @I337@ INDI
+1 NAME Jean Baptiste /AUTEM/
+1 SEX M
+1 BIRT
+2 DATE ABT 1708
+2 PLAC Flines-lez-Mortagne (59)
+1 FAMS @F72@
+1 NOTE Père de Pierre Joseph Autem (baptême 07/07/1737 Flines-lez-Mortagne ; 11e génération prouvée).
+0 @I338@ INDI
+1 NAME Marie Jeanne /CHOQUET/
+1 SEX F
+1 BIRT
+2 DATE ABT 1710
+2 PLAC Flines-lez-Mortagne (59)
+1 FAMS @F72@
+1 NOTE Mère de Pierre Joseph Autem (prénom Marie Jeanne confirmé sur le baptême du 07/07/1737, corrigeant « Marie Reine » du décès de 1813 ; 11e génération prouvée).
+0 @I339@ INDI
+1 NAME Antoine Joseph /BROUILLIARD/
+1 SEX M
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Nord (59)
+1 DEAT
+2 DATE BEF 11 AUG 1827
+1 FAMS @F100@
+1 NOTE Père défunt de Marie Joseph Brouillard (décès 11/08/1827 à Bruille-Saint-Amand ; 11e génération prouvée).
+0 @I340@ INDI
+1 NAME Marie Florence /FRENEAUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1718
+2 PLAC Nord (59)
+1 DEAT
+2 DATE BEF 11 AUG 1827
+1 FAMS @F100@
+1 NOTE Mère défunte de Marie Joseph Brouillard (décès 11/08/1827 à Bruille-Saint-Amand ; 11e génération prouvée).
+0 @I341@ INDI
+1 NAME Jean Baptiste /WAMELLE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1788
+2 PLAC Pas-de-Calais (62)
+1 OCCU Bûcheron
+1 FAMS @F143@
+1 NOTE Âgé de 72 ans en octobre 1860, bûcheron à Cambrin, présent et consentant au mariage de son fils Édouard Joseph.
+0 @I342@ INDI
+1 NAME Augustine /LENGLEN/
+1 SEX F
+1 BIRT
+2 DATE ABT 1790
+2 PLAC Pas-de-Calais (62)
+1 DEAT
+2 DATE 17 MAY 1845
+2 PLAC Cambrin (62)
+1 FAMS @F143@
+1 NOTE Épouse de Jean Baptiste Wamelle, décédée à Cambrin le 17/05/1845.
+0 @I343@ INDI
+1 NAME Cyr Louis Napoléon /DELECOUR/
+1 SEX M
+1 BIRT
+2 DATE ABT 1805
+2 PLAC Erquinghem-sur-la-Lys (59)
+1 DEAT
+2 DATE 12 JUN 1857
+2 PLAC Erquinghem-sur-la-Lys, rue de la Lys (59)
+1 OCCU Journalier
+1 FAMC @F6@
+1 FAMS @F40@
+1 NOTE Décédé le 12/06/1857 à Erquinghem-sur-la-Lys à 52 ans (acte n° 33), veuf de Catherine Cécile Herlem, époux en 2es noces de Clémentine Joseph Marle, fils de feus François Louis Delecour et Scholastique Marsy.
+0 @I344@ INDI
+1 NAME Clémentine Joseph /MARLE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1803
+2 PLAC Nord (59)
+1 OCCU Bobineuse, ménagère
+1 FAMS @F40@
+1 NOTE Âgée de 57 ans en octobre 1860, présente et consentante au mariage de sa fille Susanne Eulalie.
+0 @I345@ INDI
+1 NAME François Louis /DELECOUR/
+1 SEX M
+1 BIRT
+2 DATE ABT 1775
+2 PLAC Nord (59)
+1 DEAT
+2 DATE BEF 12 JUN 1857
+1 FAMS @F6@
+1 NOTE Père défunt de Cyr Louis Napoléon Delecour (décès 12/06/1857 à Erquinghem-sur-la-Lys).
+0 @I346@ INDI
+1 NAME Scholastique /MARSY/
+1 SEX F
+1 BIRT
+2 DATE ABT 1778
+2 PLAC Nord (59)
+1 DEAT
+2 DATE BEF 12 JUN 1857
+1 FAMS @F6@
+1 NOTE Mère défunte de Cyr Louis Napoléon Delecour (décès 12/06/1857 à Erquinghem-sur-la-Lys).
+0 @I347@ INDI
+1 NAME Martin Joseph /DEDEURWAERDER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1760
+2 PLAC Flandre-Occidentale (Belgique)
+1 DEAT
+2 DATE BEF 7 AUG 1849
+1 FAMS @F180@
+1 NOTE Père défunt de Pierre Joseph Dedeurwaerder (décès 07/08/1849 à Wattrelos).
+0 @I348@ INDI
+1 NAME Anne Marie /VANDEPUTTE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1762
+2 PLAC Flandre-Occidentale (Belgique)
+1 DEAT
+2 DATE BEF 7 AUG 1849
+1 FAMS @F180@
+1 NOTE Mère défunte de Pierre Joseph Dedeurwaerder (décès 07/08/1849 à Wattrelos).
+0 @I349@ INDI
+1 NAME Antoine François /DUTRIEU/
+1 SEX M
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Saint-Léger (Belgique)
+1 OCCU Journalier
+1 FAMS @F146@
+1 NOTE Père de Marie Anne Joseph Dutrieu (décès 02/08/1849 à Wattrelos).
+0 @I350@ INDI
+1 NAME Rosalie Joseph /LEZY/
+1 SEX F
+1 BIRT
+2 DATE ABT 1772
+2 PLAC Saint-Léger (Belgique)
+1 OCCU Journalière
+1 FAMS @F146@
+1 NOTE Mère de Marie Anne Joseph Dutrieu (décès 02/08/1849 à Wattrelos).
+0 @I351@ INDI
+1 NAME Philippe /LEPOUTRE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1690
+2 PLAC Flandre-Occidentale (Belgique)
+1 DEAT
+2 DATE BEF 7 NOV 1752
+1 FAMS @F16@
+1 NOTE Père défunt de Marie Françoise Lepoutre au mariage du 07/11/1752 à Leers (11e génération prouvée).
+0 @I352@ INDI
+1 NAME Marie Françoise /WACQUE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1692
+2 PLAC Flandre-Occidentale (Belgique)
+1 DEAT
+2 DATE BEF 7 NOV 1752
+1 FAMS @F16@
+1 NOTE Mère défunte de Marie Françoise Lepoutre au mariage du 07/11/1752 à Leers (11e génération prouvée).
+0 @I353@ INDI
+1 NAME Antoine Joseph /BOURGOIS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Leers (59)
+1 DEAT
+2 DATE BEF 2 AUG 1765
+1 FAMS @F39@
+1 NOTE Père défunt de Marie Antoinette Bourgois au mariage du 02/08/1765 à Leers.
+0 @I354@ INDI
+1 NAME Antoinette /DELBECQUE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Leers (59)
+1 DEAT
+2 DATE BEF 2 AUG 1765
+1 FAMS @F39@
+1 NOTE Mère défunte de Marie Antoinette Bourgois au mariage du 02/08/1765 à Leers.
+0 @I355@ INDI
+1 NAME Antoine /CUISINIER/
+1 SEX M
+1 BIRT
+2 DATE 31 MAR 1881
+2 PLAC Chirac-Bellevue, Vernéjoux (19)
+1 DEAT
+2 DATE 14 OCT 1960
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cultivateur
+1 FAMC @F29@
+1 FAMS @F159@
+1 NOTE Né le 31/03/1881 à Vernéjoux (Chirac-Bellevue, acte n° 6), fils de Léonard Cuisinier (32 ans) et Marie Lauly (28 ans). Marié le 17/03/1910 à Roche-le-Peyroux (acte n° 1, contrat Me Vallet Liginiac) avec Jeanne Viéban. Gendre recensé chez se
+0 @I356@ INDI
+1 NAME Augustin /CUISINIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1879
+2 PLAC Chirac-Bellevue (19)
+1 DEAT
+2 DATE AFT 1910
+1 OCCU Cultivateur
+1 FAMC @F29@
+1 NOTE Frère aîné d'Antoine Cuisinier (Sosa 22), âgé de 31 ans, cultivateur à Chirac et premier témoin au mariage de son frère le 17/03/1910 à Roche-le-Peyroux.
+0 @I357@ INDI
+1 NAME Adrienne /VIÉBAN/
+1 SEX F
+1 BIRT
+2 DATE 1898
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE AFT 1931
+1 FAMC @F130@
+1 NOTE Fille de François-Martial Viéban et Claire Chassagnoux, sœur cadette de Jeanne Viéban (recensée au bourg de Roche-le-Peyroux en 1911). En 1931 (maison 8), vit au bourg avec son époux Antoine Vialle (né en 1896 à Saint-Bonnet-Avalouze, chauf
+0 @I358@ INDI
+1 NAME Marie Adèle /VIÉBAN/
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1902
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE 24 NOV 1971
+2 PLAC Château-Thierry (02)
+1 FAMC @F130@
+1 NOTE Fille de François-Martial Viéban et Claire Chassagnoux, sœur cadette de Jeanne Viéban (recensée au bourg de Roche-le-Peyroux en 1911). Née le 02/11/1902 à Roche-le-Peyroux (19), décédée le 24/11/1971 à Château-Thierry (02, INSEE acte n° 443
+0 @I359@ INDI
+1 NAME Léonard /CUISINIER/
+1 SEX M
+1 BIRT
+2 DATE 3 DEC 1849
+2 PLAC Chirac-Bellevue, Vernéjoux (19)
+1 DEAT
+2 DATE 31 JAN 1907
+2 PLAC Chirac-Bellevue, Vernéjoux (19)
+1 OCCU Cultivateur
+1 FAMC @F122@
+1 FAMS @F29@
+1 NOTE Né le 03/12/1849 à Vernéjoux (Chirac, acte n° 25), fils de Pierre Cuisinier (28 ans) et Antoinette Manzagol, avec pour témoin son grand-père Léonard Cuisinier (54 ans). Marié en 1res noces le 30/09/1876 à Saint-Fréjoux (acte n° 7, contrat M
+0 @I360@ INDI
+1 NAME Marie /LAULY/
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1853
+2 PLAC Ussel, Labbe (19)
+1 DEAT
+2 DATE 7 DEC 1886
+2 PLAC Chirac-Bellevue, Vernéjoux (19)
+1 OCCU Cultivatrice
+1 FAMC @F85@
+1 FAMS @F29@
+1 NOTE Née le 01/01/1853 au hameau de Labbe (Ussel, acte n° 1), fille du métayer Pierre Lauly (31 ans) et de Marguerite Auzarie. Domiciliée à Arsac-Haut (Saint-Fréjoux) lors de son mariage le 30/09/1876 avec Léonard Cuisinier (acte n° 7). Décédée 
+0 @I361@ INDI
+1 NAME François-Martial /VIÉBAN/
+1 SEX M
+1 BIRT
+2 DATE 25 JAN 1858
+2 PLAC Roche-le-Peyroux, Les Chaumettes (19)
+1 DEAT
+2 DATE 28 JUL 1936
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cordonnier, cultivateur
+1 FAMC @F32@
+1 FAMS @F130@
+1 NOTE Né le 25/01/1858 à 16h aux Chaumettes (Roche-le-Peyroux, acte n° 1 déclaré le 26/01), fils de Jean Viéban (45 ans) et Antoinette Michoux. Marié le 12/03/1885 à Roche-le-Peyroux (acte n° 1, contrat Me Vallet Liginiac) avec Claire Chassagnoux
+0 @I362@ INDI
+1 NAME Jeanne Clara « Claire » /CHASSAGNOUX/
+1 SEX F
+1 BIRT
+2 DATE 21 SEP 1867
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE 8 AUG 1942
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cultivatrice
+1 FAMC @F116@
+1 FAMS @F130@
+1 NOTE Née le 21/09/1867 au bourg de Roche-le-Peyroux sous les prénoms Jeanne Clara (acte n° 12 ; son mariage de 1885 porte par erreur le 21 décembre par confusion 7bre/Xbre), fille de Jacques Chassagnoux (29 ans) et Marguerite dite Agathe Monange
+0 @I363@ INDI
+1 NAME Pierre /CUISINIER/
+1 SEX M
+1 BIRT
+2 DATE 2 JUN 1821
+2 PLAC Chirac-Bellevue, Vernéjoux (19)
+1 DEAT
+2 DATE BEF 31 JAN 1907
+1 OCCU Propriétaire cultivateur
+1 FAMC @F137@
+1 FAMS @F122@
+1 NOTE Né le 02/06/1821 à Vernéjoux (Chirac), fils majeur de Léonard Cuisinier et Marie Brousse. Marié le 01/03/1848 à Liginiac (acte n° 5) avec Antoinette Manzagol ; sait signer « cuisinier ». Présent au mariage de son fils Léonard le 30/09/1876 
+0 @I364@ INDI
+1 NAME Antoinette /MANZAGOL/
+1 SEX F
+1 BIRT
+2 DATE 18 AUG 1822
+2 PLAC Liginiac, Job (19)
+1 DEAT
+2 DATE 7 DEC 1861
+2 PLAC Chirac-Bellevue, Vernéjoux (19)
+1 OCCU Cultivatrice
+1 FAMC @F56@
+1 FAMS @F122@
+1 NOTE Née le 18/08/1822 au village de Job (Liginiac), fille de François Manzagol et Marie Reymondoux. Mariée le 01/03/1848 à Liginiac (acte n° 5) avec Pierre Cuisinier. Décédée à Vernéjoux (Chirac) le 07/12/1861 (acte n° 17, dite âgée de 45 ans a
+0 @I365@ INDI
+1 NAME Pierre /LAULY/
+1 SEX M
+1 BIRT
+2 DATE ABT 1821
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE BEF 7 DEC 1886
+1 OCCU Métayer, cultivateur
+1 FAMS @F85@
+1 NOTE Métayer âgé de 31 ans à Labbe (Ussel) lors de la naissance de sa fille Marie le 01/01/1853 (sait signer « Lauly »). Cultivateur à Arsac-Haut (Saint-Fréjoux) et présent au mariage de Marie le 30/09/1876 ; décédé avant le 07/12/1886 (acte de 
+0 @I366@ INDI
+1 NAME Marguerite /AUZARIE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE AFT 7 DEC 1886
+1 OCCU Cultivatrice
+1 FAMS @F85@
+1 NOTE Épouse de Pierre Lauly, résidant à Labbe (Ussel) en 1853 puis à Arsac-Haut (Saint-Fréjoux) en 1876. Encore vivante lors du décès de sa fille Marie Lauly le 07/12/1886.
+0 @I367@ INDI
+1 NAME Jean /VIÉBAN/
+1 SEX M
+1 BIRT
+2 DATE 27 JAN 1812
+2 PLAC Neuvic, Pellachal (19)
+1 DEAT
+2 DATE 6 JUL 1881
+2 PLAC Roche-le-Peyroux, Les Chaumettes (19)
+1 OCCU Cultivateur
+1 FAMC @F3@
+1 FAMS @F32@
+1 NOTE Né le 27/01/1812 (fils de François Viéban et feue Marie Barthuel, domiciliés à Pellachal, commune de Neuvic). Marié le 25/06/1847 à Roche-le-Peyroux (vue 77) avec Antoinette Michoux ; installé aux Chaumettes (Roche-le-Peyroux) où il décède 
+0 @I368@ INDI
+1 NAME Antoinette /MICHOUX/
+1 SEX F
+1 BIRT
+2 DATE 15 APR 1825
+2 PLAC Roche-le-Peyroux, Les Chaumettes (19)
+1 DEAT
+2 DATE 24 SEP 1863
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Cultivatrice
+1 FAMC @F53@
+1 FAMS @F32@
+1 NOTE Née le 15/04/1825 aux Chaumettes (Roche-le-Peyroux), fille d'Antoine Michoux et Anne Fraysse. Mariée le 25/06/1847 à Roche-le-Peyroux avec Jean Viéban. Décédée le 24/09/1863 à Roche-le-Peyroux (6 semaines après son père), date certifiée au 
+0 @I369@ INDI
+1 NAME Jacques /CHASSAGNOUX/
+1 SEX M
+1 BIRT
+2 DATE 13 NOV 1838
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE 15 APR 1869
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 OCCU Jardinier, cultivateur
+1 FAMC @F30@
+1 FAMS @F116@
+1 NOTE Né le 13/11/1838 au chef-lieu de Roche-le-Peyroux, fils de Louis Chassagnoux et Marguerite Bourzeix. Libéré après 7 ans de service militaire puis jardinier au château de Pierrefitte (Sarroux), il épouse le 25/04/1866 à Roche (contrat Me Pey
+0 @I370@ INDI
+1 NAME Marguerite « Agathe » /MONANGE/
+1 SEX F
+1 BIRT
+2 DATE 25 JUN 1839
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE 22 NOV 1884
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 OCCU Cultivatrice
+1 FAMC @F59@
+1 FAMS @F116@
+1 NOTE Née le 25/06/1839 au chef-lieu de Roche-le-Peyroux, fille des propriétaires Jean Monange et Marguerite (dite Marie) Bordarie. Mariée le 25/04/1866 à Roche avec Jacques Chassagnoux ; veuve dès 1869, elle décède le 22/11/1884 au bourg de Roch
+0 @I371@ INDI
+1 NAME Léonard /CUISINIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Chirac-Bellevue (19)
+1 DEAT
+2 DATE AFT 4 DEC 1849
+1 OCCU Propriétaire cultivateur
+1 FAMS @F137@
+1 NOTE Propriétaire cultivateur à Vernéjoux (Chirac-Bellevue), présent et consentant au mariage de son fils Pierre le 01/03/1848 à Liginiac, puis témoin âgé de 54 ans (né vers 1795) à la naissance de son petit-fils Léonard le 04/12/1849 à Chirac.
+0 @I372@ INDI
+1 NAME Marie /BROUSSE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1798
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE AFT 1 MAR 1848
+1 OCCU Propriétaire cultivatrice
+1 FAMS @F137@
+1 NOTE Épouse de Léonard Cuisinier, demeurant à Vernéjoux (Chirac-Bellevue), présente et consentante au mariage de son fils Pierre Cuisinier le 01/03/1848 à Liginiac.
+0 @I373@ INDI
+1 NAME François /MANZAGOL/
+1 SEX M
+1 BIRT
+2 DATE ABT 1795
+2 PLAC Liginiac (19)
+1 DEAT
+2 DATE AFT 1 MAR 1848
+1 OCCU Propriétaire cultivateur
+1 FAMS @F56@
+1 NOTE Propriétaire cultivateur au village de Job (Liginiac), présent, consentant et signant « manzagol » au mariage de sa fille Antoinette le 01/03/1848 à Liginiac.
+0 @I374@ INDI
+1 NAME Marie /REYMONDOUX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1798
+2 PLAC Liginiac (19)
+1 DEAT
+2 DATE AFT 1 MAR 1848
+1 OCCU Propriétaire cultivatrice
+1 FAMS @F56@
+1 NOTE Épouse de François Manzagol, demeurant au village de Job (Liginiac), présente et consentante au mariage de sa fille Antoinette le 01/03/1848 à Liginiac.
+0 @I375@ INDI
+1 NAME François /VIÉBAN/
+1 SEX M
+1 BIRT
+2 DATE ABT 1785
+2 PLAC Neuvic (19)
+1 DEAT
+2 DATE BEF 6 JUL 1881
+1 OCCU Cultivateur
+1 FAMS @F3@
+1 NOTE Domicilié à Pellachal (commune de Neuvic), présent et consentant au mariage de son fils Jean Viéban le 25/06/1847 à Roche-le-Peyroux ; défunt lors du décès de Jean en 1881.
+0 @I376@ INDI
+1 NAME Marie /BARTHUEL/
+1 SEX F
+1 BIRT
+2 DATE ABT 1788
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE 5 MAY 1832
+2 PLAC Neuvic, Pellachal (19)
+1 FAMS @F3@
+1 NOTE Épouse de François Viéban (Pellachal, Neuvic), mère de Jean Viéban ; décédée le 05/05/1832 selon l'acte de mariage de son fils (25/06/1847).
+0 @I377@ INDI
+1 NAME Antoine /MICHOUX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1775
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE 13 AUG 1863
+2 PLAC Roche-le-Peyroux, Les Chaumettes (19)
+1 OCCU Cultivateur
+1 FAMS @F53@
+1 NOTE Cultivateur aux Chaumettes (Roche-le-Peyroux), présent au mariage de sa fille Antoinette en 1847. Décédé veuf d'Anne Fraysse le 13/08/1863 aux Chaumettes à l'âge vénérable de 88 ans (acte n° 8, né vers 1775).
+0 @I378@ INDI
+1 NAME Anne /FRAYSSE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1790
+2 PLAC Corrèze (19)
+1 DEAT
+2 DATE BEF 13 AUG 1863
+2 PLAC Roche-le-Peyroux, Les Chaumettes (19)
+1 OCCU Cultivatrice
+1 FAMS @F53@
+1 NOTE Épouse d'Antoine Michoux, cultivatrice aux Chaumettes (Roche-le-Peyroux), présente au mariage de sa fille Antoinette le 25/06/1847 ; décédée avant son époux (13/08/1863).
+0 @I379@ INDI
+1 NAME Louis /CHASSAGNOUX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1810
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE AFT 25 APR 1866
+1 OCCU Cultivateur
+1 FAMS @F30@
+1 NOTE Père de Jacques Chassagnoux, domicilié à Roche-le-Peyroux, présent et consentant au mariage de son fils le 25/04/1866.
+0 @I380@ INDI
+1 NAME Marguerite /BOURZEIX/
+1 SEX F
+1 BIRT
+2 DATE ABT 1812
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE AFT 25 APR 1866
+1 OCCU Cultivatrice
+1 FAMS @F30@
+1 NOTE Épouse de Louis Chassagnoux, présente et consentante au mariage de son fils Jacques le 25/04/1866 à Roche-le-Peyroux.
+0 @I381@ INDI
+1 NAME Jean /MONANGE/
+1 SEX M
+1 BIRT
+2 DATE ABT 1804
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE BEF 22 NOV 1884
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Propriétaire cultivateur
+1 FAMS @F59@
+1 NOTE Propriétaire au chef-lieu de Roche-le-Peyroux, âgé de 63 ans en 1867 (né vers 1804) lorsqu'il est témoin à la naissance de sa petite-fille Claire Chassagnoux ; son gendre Jacques meurt dans sa maison en avril 1869. Décédé avant novembre 188
+0 @I382@ INDI
+1 NAME Marguerite « Marie » /BORDARIE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1808
+2 PLAC Roche-le-Peyroux (19)
+1 DEAT
+2 DATE BEF 22 NOV 1884
+2 PLAC Roche-le-Peyroux (19)
+1 OCCU Propriétaire cultivatrice
+1 FAMS @F59@
+1 NOTE Épouse de Jean Monange, propriétaire au chef-lieu de Roche-le-Peyroux, présente au mariage de sa fille Marguerite/Agathe en 1866 ; décédée avant novembre 1884 (nommée Marie Bordarie sur l'acte de décès de sa fille).
+0 @I383@ INDI
+1 NAME Berthe /BOUIX/
+1 SEX F
+1 BIRT
+2 DATE 28 JUL 1914
+2 PLAC Lamazière-Basse, hameau du Four (19)
+1 FAMC @F46@
+1 NOTE Sœur cadette prouvée de Marcel Bouix. Née le 28/07/1914 au Four, Lamazière-Basse (acte n° 7 du 29/07/1914, 2E/102/14 vue 12), fille d'Antoine Bouix et Marie-Louise Beaujean, déclarée par son grand-père Jean Bouix (59 ans).
+0 @I384@ INDI
+1 NAME Jean Baptiste /AUBESSARD/
+1 SEX M
+1 BIRT
+2 DATE ABT 1890
+2 PLAC Liginiac (19)
+1 DEAT
+2 DATE AFT 1 MAR 1913
+1 OCCU Militaire à Tulle (1913)
+1 FAMC @F123@
+1 NOTE Frère cadet prouvé de Jean Marie Aubessard (Sosa 18), fils de Jacques Aubessard et Marie Barrier. Témoin majeur (23 ans, militaire à Tulle) au mariage de son frère à Liginiac le 01/03/1913 (acte n° 3).
+0 @I385@ INDI
+1 NAME Yvonne /CUISINIER/
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1913
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE 5 DEC 1983
+2 PLAC Ussel (19)
+1 OCCU Cultivatrice
+1 FAMC @F159@
+1 NOTE Sœur cadette prouvée de Marie Augusta Cuisinier (Sosa 11). Née le 18/11/1913 au bourg de Roche-le-Peyroux (acte n° 2, 2E/175/13 vue 3), fille d'Antoine Cuisinier et Jeanne Viéban. Recensée au bourg en 1931. Mentions marginales : mariée le 2
+0 @I386@ INDI
+1 NAME Marie Élise /CUISINIER/
+1 SEX F
+1 BIRT
+2 DATE 14 APR 1919
+2 PLAC Roche-le-Peyroux, Le Bourg (19)
+1 DEAT
+2 DATE AFT 1939
+1 FAMC @F159@
+1 NOTE Sœur cadette prouvée de Marie Augusta Cuisinier (Sosa 11). Née le 14/04/1919 au bourg de Roche-le-Peyroux (acte n° 2, 2E/175/13 vue 25), fille d'Antoine Cuisinier et Jeanne Viéban. Recensée au bourg en 1931 et 1936. Mention marginale : mari
+0 @I387@ INDI
+1 NAME Émile /WAMELLE/
+1 SEX M
+1 BIRT
+2 DATE 30 MAY 1892
+2 PLAC Nieppe, section du Pont (59)
+1 DEAT
+2 DATE 9 NOV 1971
+2 PLAC Douai (59)
+1 OCCU Négociant à Roost-Warendin
+1 FAMC @F87@
+1 NOTE Frère aîné prouvé de Léontine Julienne Wamelle (Sosa 29). Né le 30/05/1892 à 17 h à Nieppe (acte n° 74, 1 Mi EC 431 R 002 vue 491), fils de Jean Baptiste Édouard Joseph Wamelle et Hortense Clémence Muyllaert. Témoin au mariage de sa sœur (0
+0 @I388@ INDI
+1 NAME Marie /REIMONT/
+1 SEX F
+1 BIRT
+2 DATE 9 OCT 1882
+2 PLAC Avelin (59)
+1 DEAT
+2 DATE AFT 21 NOV 1921
+1 OCCU Journalière (1906)
+1 FAMS @F78@
+1 NOTE Deuxième épouse d'Alfred Boquillion (Sosa 56). Née le 09/10/1882 à Avelin (Nord ; rectifie la mention « Lallaing » de 1907), fille de Charles Reimont et Virginie Victorine Cardon. Mariée le 28/07/1906 à Roost-Warendin (acte n° 110, vue 182)
+0 @I389@ INDI
+1 NAME Maurice /BOQUILLION/
+1 SEX M
+1 BIRT
+2 DATE 8 FEB 1907
+2 PLAC Roost-Warendin, section de Warendin (59)
+1 DEAT
+2 DATE AFT 11 OCT 1930
+1 FAMC @F78@
+1 NOTE Demi-frère prouvé d'Henri Edmond Boquillion (Sosa 28). Né le 08/02/1907 à Roost-Warendin (acte n° 20, 3 E 6276 vue 220), fils d'Alfred Boquillion (30 ans, forgeron) et de sa 2e épouse Marie Reimont (24 ans, née à Lallaing). Témoins : Franço
+0 @I390@ INDI
+1 NAME Clotilde Émilie /DEFLANDRE/
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1889
+2 PLAC Roost-Warendin (59)
+1 DEAT
+2 DATE AFT 21 JUL 1923
+1 OCCU Ménagère
+1 FAMS @F11@
+1 NOTE Troisième épouse prouvée d'Alfred Boquillion (Sosa 56). Née le 02/11/1889 à Roost-Warendin, fille d'Edmond Deflandre (mineur retraité) et feue Éléonore Delannoy, veuve en 1res noces de Léon Martin (†15/10/1915). Mariée le 08/04/1922 à Roost
+0 @I391@ INDI
+1 NAME Solange /BOQUILLION/
+1 SEX F
+1 BIRT
+2 DATE 21 JUL 1923
+2 PLAC Roost-Warendin, 27 rue de Râches (59)
+1 DEAT
+2 DATE 28 OCT 2016
+2 PLAC Meaux (77)
+1 FAMC @F11@
+1 NOTE Demi-sœur prouvée d'Henri Edmond Boquillion (Sosa 28). Née le 21/07/1923 à 3 h 30 au 27 rue de Râches à Roost-Warendin (acte n° 89, 3 E 6278 vue 249 droite), fille d'Alfred Boquillion (né le 09/03/1876) et de sa 3e épouse Clotilde Émilie De
+0 @I392@ INDI
+1 NAME Germaine /DESCHAMPS/
+1 SEX F
+1 BIRT
+2 DATE 30 APR 1887
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE AFT 27 MAR 1923
+1 OCCU Piqurière
+1 FAMS @F61@
+1 NOTE Deuxième épouse de Jules Arthur Descamps (Sosa 30, veuf d'Hermance Pottier depuis le 07/12/1922). Née le 30/04/1887 à Wattrelos, fille d'Henri Joseph Deschamps et Henriette Florence Bury. Mariée le 27/03/1923 à Wattrelos (acte n° 53).
+0 @I393@ INDI
+1 NAME Georges /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1882
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE AFT 18 OCT 1929
+1 OCCU Employé de commerce
+1 FAMC @F93@
+1 NOTE Frère aîné prouvé de Jules Arthur Descamps (Sosa 30), fils d'Henri Joseph Descamps et Marie Masquelier. Témoin au mariage de son frère (1911), déclarant au décès de sa belle-sœur Hermance Pottier (07/12/1922, 40 ans, 32 rue Saint-Joseph) et
+0 @I394@ INDI
+1 NAME Henri /DESCAMPS/
+1 SEX M
+1 BIRT
+2 DATE ABT 1883
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE AFT 24 APR 1911
+1 OCCU Employé de commerce
+1 FAMC @F93@
+1 NOTE Frère prouvé de Jules Arthur Descamps (Sosa 30), fils d'Henri Joseph Descamps et Marie Masquelier. Témoin majeur au mariage de son frère le 24/04/1911 à Wattrelos (acte n° 77).
+0 @I395@ INDI
+1 NAME Émile /POTTIER/
+1 SEX M
+1 BIRT
+2 DATE ABT 1883
+2 PLAC Wattrelos (59)
+1 DEAT
+2 DATE AFT 24 APR 1911
+1 OCCU Militaire (1911)
+1 FAMC @F73@
+1 NOTE Frère aîné prouvé d'Hermance Pottier (Sosa 31), fils d'Émile Pottier et Sidonie Joseph Hubaut. Témoin majeur (28 ans, militaire) au mariage de sa sœur le 24/04/1911 à Wattrelos (acte n° 77).
+0 @I396@ INDI
+1 NAME Chloé /BOUIX/
+1 SEX F
+1 BIRT
+2 DATE 4 JAN 2000
+2 PLAC France
+1 FAMC @F171@
+1 NOTE Sœur cadette de Julien Bouix (G0), fille de Laurent Bouix et Coralie Lauféron.
+0 @I397@ INDI
+1 NAME Marc /BOUIX/
+1 SEX M
+1 BIRT
+2 PLAC France
+1 FAMC @F88@
+1 NOTE Frère de Laurent Bouix (Sosa 2), fils de Guy Bouix (1938-2025) et Denise Sanderre.
+0 @I398@ INDI
+1 NAME Philippe /BOUIX/
+1 SEX M
+1 BIRT
+2 PLAC France
+1 FAMC @F88@
+1 NOTE Frère de Laurent Bouix (Sosa 2), fils de Guy Bouix (1938-2025) et Denise Sanderre.
+0 @I399@ INDI
+1 NAME Marie-Anne /LAUFÉRON/
+1 SEX F
+1 BIRT
+2 PLAC France
+1 FAMC @F67@
+1 NOTE Sœur de Coralie Lauféron (Sosa 3), enfant de Jean-Louis Lauféron et Yveline Boquillion.
+0 @I400@ INDI
+1 NAME Sébastien /LAUFÉRON/
+1 SEX M
+1 BIRT
+2 PLAC France
+1 FAMC @F67@
+1 NOTE Frère de Coralie Lauféron (Sosa 3), enfant de Jean-Louis Lauféron et Yveline Boquillion.
+0 @I401@ INDI
+1 NAME Marise /SANDERRE/
+1 SEX F
+1 BIRT
+2 PLAC Corrèze (19)
+1 FAMC @F15@
+1 NOTE Sœur de Denise Sanderre (Sosa 5), fille d'Adolphe Sanderre (1906-1965) et Marie Augusta Cuisinier (1911-1998). Renseignée par Julien.
+0 @I402@ INDI
+1 NAME Suzanne /BOQUILLION/
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1901
+2 PLAC Roost-Warendin, section de Warendin (59)
+1 DEAT
+2 DATE AFT 24 JAN 1928
+1 FAMC @F125@
+1 NOTE Sœur cadette prouvée d'Henri Edmond Boquillion (Sosa 28), fille d'Alfred Boquillion (Sosa 56) et d'Apolline Clotilde Deflandre (Sosa 57). Née le 24/05/1901 à 5 h 30 à Roost-Warendin (acte n° 81, AD59 h2c0ls1qzv7w vue 213 droite ; témoins gr
+0 @I403@ INDI
+1 NAME Antoinette /MASSOUNIE/
+1 SEX F
+1 BIRT
+2 DATE ABT 1665
+2 PLAC Darnets (19)
+1 DEAT
+2 DATE BEF 13 FEB 1727
+2 PLAC Genestines, Darnets (19)
+1 FAMS @F41@
+1 NOTE 12e génération prouvée (Sosa 2073). Épouse d'Antoine Monds (Sosa 2072) et mère de Pierre Monds (Sosa 1036), citée défunte au mariage du 13/02/1727 à Darnets (vue 197, PROUVE HD).
+0 @I404@ INDI
+1 NAME Léonard /BOURNEIX/
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 PLAC Le Bourneix, Darnets (19)
+1 DEAT
+2 DATE BEF 13 FEB 1727
+2 PLAC Le Bourneix, Darnets (19)
+1 FAMS @F135@
+1 NOTE 12e génération prouvée (Sosa 2074). Père de Marie Bourneix (Sosa 1037), époux de Jeanne Hospital (Sosa 2075), cité feu au mariage du 13/02/1727 à Darnets (vue 197, PROUVE HD).
+0 @I405@ INDI
+1 NAME Jeanne /HOSPITAL/
+1 SEX F
+1 BIRT
+2 DATE ABT 1675
+2 PLAC Darnets (19)
+1 DEAT
+2 DATE BEF 13 FEB 1727
+2 PLAC Le Bourneix, Darnets (19)
+1 FAMS @F135@
+1 NOTE 12e génération prouvée (Sosa 2075). Épouse de feu Léonard Bourneix (Sosa 2074) et mère de Marie Bourneix (Sosa 1037), citée défunte au mariage du 13/02/1727 à Darnets (vue 197, PROUVE HD).
+0 @I406@ INDI
+1 NAME Antoinette /MONDS/
+1 SEX F
+1 BIRT
+2 DATE 2 DEC 1729
+2 PLAC Genestines, Darnets (19)
+1 FAMC @F174@
+1 NOTE Fille de Pierre Monds (S1036) et Marie Bourneix (S1037), baptisée le 02/12/1729 à Darnets (vue 204, parrain Jean Garaudi, marraine Antoinette Monjeanel).
+0 @I407@ INDI
+1 NAME Léonard (l'aîné) /MONDS/
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1731
+2 PLAC Genestines, Darnets (19)
+1 FAMC @F174@
+1 NOTE Fils de Pierre Monds (S1036) et Marie Bourneix (S1037), né le 09/03/1731 et baptisé le 10/03/1731 à Darnets (vue 225, parrain Léonard Bourneix). Probablement décédé jeune avant la naissance de son frère homonyme Léonard (S518) en 1739.
+0 @I408@ INDI
+1 NAME Marie /MONDS/
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1733
+2 PLAC Genestines, Darnets (19)
+1 FAMC @F174@
+1 NOTE Fille de Pierre Monds (S1036) et Marie Bourneix (S1037), née le 08/04/1733 et baptisée le 09/04/1733 à Darnets (vue 244, parrain Thomas Bourneix du Four à Lamazière-Basse).
+0 @I409@ INDI
+1 NAME Jean /BOIX/
+1 SEX M
+1 BIRT
+2 DATE 28 JAN 1749
+2 PLAC Le Bos, Lamazière-Basse (19)
+1 FAMC @F109@
+1 NOTE Frère aîné prouvé de Léger Boix (Sosa 258). Né le 28/01/1749 au Bos et baptisé le 29/01/1749 à Lamazière-Basse (EDEP/102/GG/4 vue 179, PROUVE HD), fils de Léger Boix (S516) et Catherine Farnier (S517) ; parrain Jean Farnier du Bos.
+0 @I410@ INDI
+1 NAME Michel /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE BEF 6 JAN 1797
+2 PLAC Bruille-Saint-Amand (59)
+1 FAMS @F118@
+1 NOTE 10e génération patronymique prouvée (Sosa 896). Père de Paul Joseph Boquillion (~1764-1799) et de son frère Maurice Joseph Bocquillion (Sosa 448), domicilié à Notre-Dame-au-Bois (Bruille-Saint-Amand). Prouvé décédé avant le 06/01/1797 par l
+0 @I411@ INDI
+1 NAME Jeanne Joseph /CAMBERLIN/
+1 SEX F
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE BEF 6 JAN 1797
+2 PLAC Bruille-Saint-Amand (59)
+1 FAMS @F118@
+1 NOTE 10e génération prouvée (Sosa 897). Épouse de Michel Boquillon (Sosa 896), mère de Paul Joseph (~1764-1799) et Maurice Joseph Bocquillion (Sosa 448). Prouvée décédée avant le 06/01/1797 sur l'acte de mariage de son fils Paul Joseph (17 nivôs
+0 @I412@ INDI
+1 NAME Paul Joseph /BOQUILLON/
+1 SEX M
+1 BIRT
+2 DATE ABT 1764
+2 PLAC Bruille-Saint-Amand (59)
+1 DEAT
+2 DATE 18 SEP 1799
+2 PLAC Notre-Dame-au-Bois, Bruille-Saint-Amand (59)
+1 OCCU Journalier
+1 FAMC @F118@
+1 NOTE Frère prouvé de Maurice Joseph Bocquillion (Sosa 448), fils de feus Michel Boquillon (S896) et Jeanne Joseph Camberlin (S897). Marié le 06/01/1797 (17 nivôse an V, vue 32 gauche, témoin son frère Maurice Joseph) avec Marie Élisabeth Cambier
+0 @F1@ FAM
+1 HUSB @I72@
+1 WIFE @I73@
+1 MARR
+2 DATE 24 APR 1911
+2 PLAC Wattrelos (59)
+1 CHIL @I69@
+0 @F2@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I28@
+0 @F3@ FAM
+1 HUSB @I375@
+1 WIFE @I376@
+1 CHIL @I367@
+0 @F4@ FAM
+1 HUSB @I76@
+1 WIFE @I77@
+1 MARR
+2 DATE 7 OCT 1868
+2 PLAC Roost-Warendin (59)
+1 CHIL @I74@
+0 @F5@ FAM
+1 HUSB @I189@
+1 WIFE @I190@
+1 MARR
+2 DATE 26 JAN 1837
+2 PLAC Palisse (19)
+1 CHIL @I184@
+0 @F6@ FAM
+1 HUSB @I345@
+1 WIFE @I346@
+1 CHIL @I343@
+0 @F7@ FAM
+1 HUSB @I82@
+1 WIFE @I83@
+1 CHIL @I77@
+1 CHIL @I89@
+1 CHIL @I90@
+0 @F8@ FAM
+1 HUSB @I294@
+1 WIFE @I295@
+1 CHIL @I292@
+0 @F9@ FAM
+1 HUSB @I108@
+1 WIFE @I139@
+1 MARR
+2 DATE 21 MAY 1849
+2 PLAC Wattrelos (59)
+1 CHIL @I106@
+0 @F10@ FAM
+1 HUSB @I211@
+1 WIFE @I212@
+1 MARR
+2 DATE 27 FEB 1758
+2 PLAC Sérandon (19)
+1 CHIL @I209@
+0 @F11@ FAM
+1 HUSB @I74@
+1 WIFE @I390@
+1 MARR
+2 DATE 8 APR 1922
+2 PLAC Roost-Warendin (59)
+1 CHIL @I391@
+0 @F12@ FAM
+1 HUSB @I151@
+1 WIFE @I152@
+1 MARR
+2 PLAC Évregnies (Belgique)
+1 CHIL @I139@
+0 @F13@ FAM
+1 HUSB @I49@
+1 WIFE @I62@
+1 MARR
+2 DATE 11 FEB 1904
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I46@
+1 CHIL @I50@
+0 @F14@ FAM
+1 HUSB @I238@
+1 WIFE @I239@
+1 CHIL @I117@
+0 @F15@ FAM
+1 HUSB @I50@
+1 WIFE @I60@
+1 MARR
+2 DATE 5 JUN 1933
+2 PLAC Roche-le-Peyroux (19)
+1 CHIL @I5@
+1 CHIL @I44@
+1 CHIL @I43@
+1 CHIL @I401@
+0 @F16@ FAM
+1 HUSB @I351@
+1 WIFE @I352@
+1 CHIL @I178@
+0 @F17@ FAM
+1 HUSB @I43@
+1 WIFE @I45@
+1 MARR
+2 PLAC Roche-le-Peyroux (19)
+0 @F18@ FAM
+1 HUSB @I191@
+1 WIFE @I192@
+1 MARR
+2 DATE 8 MAY 1801
+2 PLAC Canton de Neuvic (19)
+1 CHIL @I189@
+0 @F19@ FAM
+1 HUSB @I335@
+1 WIFE @I336@
+1 CHIL @I155@
+0 @F20@ FAM
+1 HUSB @I185@
+1 WIFE @I186@
+1 MARR
+2 DATE 11 MAR 1853
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I182@
+0 @F21@ FAM
+1 HUSB @I305@
+1 WIFE @I306@
+1 MARR
+2 DATE 23 JAN 1759
+2 PLAC Coutiches (59)
+1 CHIL @I302@
+0 @F22@ FAM
+1 HUSB @I179@
+1 WIFE @I180@
+1 MARR
+2 PLAC Wattrelos (59)
+1 CHIL @I167@
+0 @F23@ FAM
+1 HUSB @I110@
+1 WIFE @I111@
+1 MARR
+2 DATE 1 MAR 1913
+2 PLAC Liginiac (19)
+1 CHIL @I66@
+0 @F24@ FAM
+1 HUSB @I323@
+1 WIFE @I324@
+1 CHIL @I320@
+0 @F25@ FAM
+1 HUSB @I153@
+1 WIFE @I154@
+1 MARR
+2 PLAC Bruille-Saint-Amand (59)
+1 CHIL @I80@
+0 @F26@ FAM
+1 HUSB @I187@
+1 WIFE @I188@
+1 CHIL @I183@
+0 @F27@ FAM
+1 HUSB @I197@
+1 WIFE @I198@
+1 CHIL @I194@
+0 @F28@ FAM
+1 HUSB @I296@
+1 WIFE @I297@
+1 CHIL @I293@
+0 @F29@ FAM
+1 HUSB @I359@
+1 WIFE @I360@
+1 MARR
+2 DATE 30 SEP 1876
+2 PLAC Saint-Fréjoux (19)
+1 CHIL @I355@
+1 CHIL @I356@
+0 @F30@ FAM
+1 HUSB @I379@
+1 WIFE @I380@
+1 CHIL @I369@
+0 @F31@ FAM
+1 HUSB @I213@
+1 WIFE @I214@
+1 CHIL @I212@
+0 @F32@ FAM
+1 HUSB @I367@
+1 WIFE @I368@
+1 MARR
+2 DATE 25 JUN 1847
+2 PLAC Roche-le-Peyroux (19)
+1 CHIL @I361@
+0 @F33@ FAM
+1 HUSB @I309@
+1 WIFE @I310@
+1 MARR
+2 DATE 6 APR 1723
+2 PLAC Coutiches (59)
+1 CHIL @I306@
+0 @F34@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I8@
+1 CHIL @I13@
+0 @F35@ FAM
+1 HUSB @I63@
+1 WIFE @I64@
+1 CHIL @I9@
+1 CHIL @I91@
+1 CHIL @I92@
+1 CHIL @I93@
+0 @F36@ FAM
+1 HUSB @I143@
+1 WIFE @I144@
+1 MARR
+2 PLAC Évregnies (Belgique)
+1 CHIL @I136@
+0 @F37@ FAM
+1 HUSB @I303@
+1 WIFE @I304@
+1 CHIL @I301@
+0 @F38@ FAM
+1 HUSB @I251@
+1 WIFE @I252@
+1 CHIL @I249@
+0 @F39@ FAM
+1 HUSB @I353@
+1 WIFE @I354@
+1 CHIL @I168@
+0 @F40@ FAM
+1 HUSB @I343@
+1 WIFE @I344@
+1 CHIL @I132@
+0 @F41@ FAM
+1 HUSB @I248@
+1 WIFE @I403@
+1 CHIL @I244@
+0 @F42@ FAM
+1 HUSB @I201@
+1 WIFE @I202@
+1 CHIL @I199@
+0 @F43@ FAM
+1 HUSB @I279@
+1 WIFE @I280@
+1 MARR
+2 DATE 8 JUN 1825
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I269@
+0 @F44@ FAM
+1 HUSB @I283@
+1 WIFE @I284@
+1 MARR
+2 DATE 11 FEB 1794
+2 PLAC Palisse (19)
+1 CHIL @I278@
+0 @F45@ FAM
+1 HUSB @I80@
+1 WIFE @I81@
+1 CHIL @I76@
+1 CHIL @I87@
+1 CHIL @I88@
+0 @F46@ FAM
+1 HUSB @I54@
+1 WIFE @I55@
+1 MARR
+2 DATE 28 OCT 1911
+2 PLAC Palisse (19)
+1 CHIL @I53@
+1 CHIL @I51@
+1 CHIL @I383@
+0 @F47@ FAM
+1 HUSB @I301@
+1 WIFE @I302@
+1 MARR
+2 DATE 30 MAY 1786
+2 PLAC Coutiches (59)
+1 CHIL @I299@
+0 @F48@ FAM
+1 HUSB @I271@
+1 WIFE @I272@
+1 MARR
+2 DATE 23 APR 1793
+2 PLAC Palisse (19)
+1 CHIL @I267@
+0 @F49@ FAM
+1 HUSB @I333@
+1 WIFE @I334@
+1 CHIL @I326@
+0 @F50@ FAM
+1 HUSB @I125@
+1 WIFE @I126@
+1 MARR
+2 DATE 10 FEB 1784
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I122@
+0 @F51@ FAM
+1 HUSB @I173@
+1 WIFE @I174@
+1 MARR
+2 PLAC Auberchicourt (59)
+1 CHIL @I157@
+0 @F52@ FAM
+1 HUSB @I175@
+1 WIFE @I176@
+1 MARR
+2 PLAC Roost-Warendin (59)
+1 CHIL @I158@
+0 @F53@ FAM
+1 HUSB @I377@
+1 WIFE @I378@
+1 CHIL @I368@
+0 @F54@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I36@
+0 @F55@ FAM
+1 HUSB @I265@
+1 WIFE @I266@
+1 MARR
+2 DATE 15 MAY 1877
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I62@
+0 @F56@ FAM
+1 HUSB @I373@
+1 WIFE @I374@
+1 CHIL @I364@
+0 @F57@ FAM
+1 HUSB @I259@
+1 WIFE @I260@
+1 CHIL @I257@
+0 @F58@ FAM
+1 HUSB @I315@
+1 WIFE @I316@
+1 CHIL @I300@
+0 @F59@ FAM
+1 HUSB @I381@
+1 WIFE @I382@
+1 CHIL @I370@
+0 @F60@ FAM
+1 HUSB @I165@
+1 WIFE @I166@
+1 MARR
+2 PLAC Wattrelos (59)
+1 CHIL @I146@
+0 @F61@ FAM
+1 HUSB @I72@
+1 WIFE @I392@
+1 MARR
+2 DATE 27 MAR 1923
+2 PLAC Wattrelos (59)
+0 @F62@ FAM
+1 HUSB @I137@
+1 WIFE @I138@
+1 MARR
+2 DATE 10 OCT 1848
+2 PLAC Wattrelos (59)
+1 CHIL @I105@
+0 @F63@ FAM
+1 HUSB @I223@
+1 WIFE @I224@
+1 MARR
+2 DATE 15 MAY 1813
+2 PLAC Chirac-Bellevue (19)
+1 CHIL @I206@
+0 @F64@ FAM
+1 HUSB @I20@
+1 WIFE @I21@
+1 CHIL @I18@
+0 @F65@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I24@
+0 @F66@ FAM
+1 HUSB @I181@
+1 WIFE @I182@
+1 MARR
+2 DATE 20 FEB 1892
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I55@
+0 @F67@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+1 CHIL @I399@
+1 CHIL @I400@
+0 @F68@ FAM
+1 HUSB @I133@
+1 WIFE @I134@
+1 MARR
+2 PLAC Nieppe (59)
+1 CHIL @I99@
+0 @F69@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I25@
+0 @F70@ FAM
+1 HUSB @I155@
+1 WIFE @I156@
+1 MARR
+2 DATE 19 DEC 1801
+2 PLAC Bruille-Saint-Amand (59)
+1 CHIL @I81@
+0 @F71@ FAM
+1 HUSB @I225@
+1 WIFE @I226@
+1 MARR
+2 DATE 16 FEB 1764
+2 PLAC Chirac-Bellevue (19)
+1 CHIL @I223@
+0 @F72@ FAM
+1 HUSB @I337@
+1 WIFE @I338@
+1 CHIL @I171@
+0 @F73@ FAM
+1 HUSB @I106@
+1 WIFE @I107@
+1 MARR
+2 DATE 20 JAN 1879
+2 PLAC Wattrelos (59)
+1 CHIL @I73@
+1 CHIL @I395@
+0 @F74@ FAM
+1 HUSB @I269@
+1 WIFE @I270@
+1 MARR
+2 DATE 4 DEC 1853
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I266@
+0 @F75@ FAM
+1 HUSB @I281@
+1 WIFE @I282@
+1 CHIL @I277@
+1 CHIL @I280@
+0 @F76@ FAM
+1 HUSB @I149@
+1 WIFE @I150@
+1 MARR
+2 DATE 2 MAY 1810
+2 PLAC Wattrelos (59)
+1 CHIL @I108@
+0 @F77@ FAM
+1 HUSB @I257@
+1 WIFE @I258@
+1 MARR
+2 DATE 29 JUN 1815
+2 PLAC Neuvic (19)
+1 CHIL @I255@
+0 @F78@ FAM
+1 HUSB @I74@
+1 WIFE @I388@
+1 MARR
+2 DATE 28 JUL 1906
+2 PLAC Roost-Warendin (59)
+1 CHIL @I389@
+0 @F79@ FAM
+1 HUSB @I131@
+1 WIFE @I132@
+1 MARR
+2 DATE 29 OCT 1860
+2 PLAC Erquinghem-sur-la-Lys (59)
+1 CHIL @I98@
+0 @F80@ FAM
+1 HUSB @I53@
+1 WIFE @I66@
+1 CHIL @I4@
+1 CHIL @I52@
+0 @F81@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I6@
+1 CHIL @I94@
+0 @F82@ FAM
+1 HUSB @I78@
+1 WIFE @I79@
+1 MARR
+2 DATE 9 MAY 1877
+2 PLAC Roost-Warendin (59)
+1 CHIL @I75@
+0 @F83@ FAM
+1 HUSB @I261@
+1 WIFE @I262@
+1 CHIL @I258@
+0 @F84@ FAM
+1 HUSB @I288@
+1 WIFE @I289@
+1 CHIL @I284@
+0 @F85@ FAM
+1 HUSB @I365@
+1 WIFE @I366@
+1 CHIL @I360@
+0 @F86@ FAM
+1 HUSB @I321@
+1 WIFE @I322@
+1 CHIL @I319@
+0 @F87@ FAM
+1 HUSB @I98@
+1 WIFE @I99@
+1 MARR
+2 DATE 19 NOV 1887
+2 PLAC Nieppe (59)
+1 CHIL @I71@
+1 CHIL @I100@
+1 CHIL @I101@
+1 CHIL @I102@
+1 CHIL @I103@
+1 CHIL @I387@
+0 @F88@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 CHIL @I397@
+1 CHIL @I398@
+0 @F89@ FAM
+1 HUSB @I183@
+1 WIFE @I184@
+1 MARR
+2 DATE 8 OCT 1857
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I181@
+0 @F90@ FAM
+1 HUSB @I147@
+1 WIFE @I148@
+1 MARR
+2 PLAC Saint-Léger (Belgique)
+1 CHIL @I138@
+0 @F91@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I32@
+0 @F92@ FAM
+1 HUSB @I317@
+1 WIFE @I318@
+1 MARR
+2 DATE 8 MAR 1825
+2 PLAC Râches (59)
+1 CHIL @I298@
+0 @F93@ FAM
+1 HUSB @I104@
+1 WIFE @I105@
+1 MARR
+2 DATE 24 OCT 1881
+2 PLAC Wattrelos (59)
+1 CHIL @I72@
+1 CHIL @I393@
+1 CHIL @I394@
+0 @F94@ FAM
+1 HUSB @I56@
+1 WIFE @I57@
+1 MARR
+2 DATE 25 SEP 1880
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I54@
+0 @F95@ FAM
+1 HUSB @I255@
+1 WIFE @I256@
+1 MARR
+2 DATE 4 FEB 1856
+2 PLAC Neuvic (19)
+1 CHIL @I47@
+0 @F96@ FAM
+1 HUSB @I205@
+1 WIFE @I206@
+1 MARR
+2 DATE 29 MAY 1849
+2 PLAC Chirac-Bellevue (19)
+1 CHIL @I113@
+0 @F97@ FAM
+1 HUSB @I275@
+1 WIFE @I276@
+1 CHIL @I272@
+0 @F98@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 CHIL @I14@
+0 @F99@ FAM
+1 HUSB @I327@
+1 WIFE @I328@
+1 MARR
+2 DATE 19 JAN 1762
+2 PLAC Coutiches (59)
+1 CHIL @I325@
+0 @F100@ FAM
+1 HUSB @I339@
+1 WIFE @I340@
+1 CHIL @I172@
+0 @F101@ FAM
+1 HUSB @I313@
+1 WIFE @I314@
+1 CHIL @I310@
+0 @F102@ FAM
+1 HUSB @I319@
+1 WIFE @I320@
+1 MARR
+2 DATE 25 JUL 1797
+2 PLAC Flines-lez-Raches (59)
+1 CHIL @I317@
+0 @F103@ FAM
+1 HUSB @I203@
+1 WIFE @I204@
+1 CHIL @I200@
+0 @F104@ FAM
+1 HUSB @I177@
+1 WIFE @I178@
+1 MARR
+2 DATE 7 NOV 1752
+2 PLAC Leers (59)
+1 CHIL @I165@
+0 @F105@ FAM
+1 HUSB @I118@
+1 WIFE @I119@
+1 MARR
+2 PLAC Sérandon (19)
+1 CHIL @I115@
+0 @F106@ FAM
+1 HUSB @I167@
+1 WIFE @I168@
+1 MARR
+2 DATE 2 AUG 1765
+2 PLAC Leers (59)
+1 CHIL @I149@
+0 @F107@ FAM
+1 HUSB @I58@
+1 WIFE @I59@
+1 MARR
+2 DATE 19 FEB 1849
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I56@
+0 @F108@ FAM
+1 HUSB @I267@
+1 WIFE @I268@
+1 MARR
+2 DATE 5 MAY 1846
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I265@
+0 @F109@ FAM
+1 HUSB @I127@
+1 WIFE @I128@
+1 MARR
+2 PLAC Lamazière-Basse, Le Bos (19)
+1 CHIL @I125@
+1 CHIL @I409@
+0 @F110@ FAM
+1 HUSB @I246@
+1 WIFE @I247@
+1 CHIL @I130@
+0 @F111@ FAM
+1 HUSB @I263@
+1 WIFE @I264@
+1 CHIL @I256@
+0 @F112@ FAM
+1 HUSB @I135@
+1 WIFE @I136@
+1 MARR
+2 DATE 8 NOV 1847
+2 PLAC Wattrelos (59)
+1 CHIL @I104@
+0 @F113@ FAM
+1 HUSB @I171@
+1 WIFE @I172@
+1 MARR
+2 PLAC Bruille-Saint-Amand (59)
+1 CHIL @I156@
+0 @F114@ FAM
+1 HUSB @I235@
+1 WIFE @I236@
+1 CHIL @I232@
+0 @F115@ FAM
+1 HUSB @I161@
+1 WIFE @I162@
+1 MARR
+2 PLAC Dottignies (Belgique)
+1 CHIL @I142@
+0 @F116@ FAM
+1 HUSB @I369@
+1 WIFE @I370@
+1 MARR
+2 DATE 25 APR 1866
+2 PLAC Roche-le-Peyroux (19)
+1 CHIL @I362@
+0 @F117@ FAM
+1 HUSB @I253@
+1 WIFE @I254@
+1 CHIL @I68@
+0 @F118@ FAM
+1 HUSB @I410@
+1 WIFE @I411@
+1 CHIL @I153@
+1 CHIL @I412@
+0 @F119@ FAM
+1 HUSB @I157@
+1 WIFE @I158@
+1 MARR
+2 DATE 26 OCT 1803
+2 PLAC Roost-Warendin (59)
+1 CHIL @I82@
+0 @F120@ FAM
+1 HUSB @I217@
+1 WIFE @I218@
+1 CHIL @I215@
+0 @F121@ FAM
+1 HUSB @I84@
+1 WIFE @I298@
+1 MARR
+2 DATE 22 JAN 1851
+2 PLAC Flines-lez-Raches (59)
+1 CHIL @I78@
+0 @F122@ FAM
+1 HUSB @I363@
+1 WIFE @I364@
+1 MARR
+2 DATE 1 MAR 1848
+2 PLAC Liginiac (19)
+1 CHIL @I359@
+0 @F123@ FAM
+1 HUSB @I112@
+1 WIFE @I113@
+1 MARR
+2 DATE 14 JAN 1888
+2 PLAC Neuvic (19)
+1 CHIL @I110@
+1 CHIL @I384@
+0 @F124@ FAM
+1 HUSB @I65@
+1 WIFE @I69@
+1 MARR
+2 DATE 24 DEC 1942
+2 PLAC Flers-en-Escrebieux (59)
+1 CHIL @I7@
+0 @F125@ FAM
+1 HUSB @I74@
+1 WIFE @I75@
+1 MARR
+2 DATE 5 DEC 1899
+2 PLAC Roost-Warendin (59)
+1 CHIL @I70@
+1 CHIL @I402@
+0 @F126@ FAM
+1 HUSB @I221@
+1 WIFE @I222@
+1 MARR
+2 DATE OCT 1792
+2 PLAC Neuvic (19)
+1 CHIL @I208@
+0 @F127@ FAM
+1 HUSB @I329@
+1 WIFE @I330@
+1 CHIL @I327@
+0 @F128@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I29@
+0 @F129@ FAM
+1 HUSB @I219@
+1 WIFE @I220@
+1 CHIL @I216@
+0 @F130@ FAM
+1 HUSB @I361@
+1 WIFE @I362@
+1 MARR
+2 DATE 12 MAR 1885
+2 PLAC Roche-le-Peyroux (19)
+1 CHIL @I61@
+1 CHIL @I357@
+1 CHIL @I358@
+0 @F131@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @I20@
+0 @F132@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I33@
+0 @F133@ FAM
+1 HUSB @I233@
+1 WIFE @I234@
+1 CHIL @I231@
+0 @F134@ FAM
+1 HUSB @I292@
+1 WIFE @I293@
+1 MARR
+2 DATE 8 FEB 1816
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I270@
+0 @F135@ FAM
+1 HUSB @I404@
+1 WIFE @I405@
+1 CHIL @I245@
+0 @F136@ FAM
+1 HUSB @I159@
+1 WIFE @I160@
+1 MARR
+2 PLAC Dottignies / Moen (Belgique)
+1 CHIL @I141@
+0 @F137@ FAM
+1 HUSB @I371@
+1 WIFE @I372@
+1 CHIL @I363@
+0 @F138@ FAM
+1 HUSB @I22@
+1 WIFE @I23@
+1 CHIL @I21@
+0 @F139@ FAM
+1 HUSB @I299@
+1 WIFE @I300@
+1 MARR
+2 DATE 7 JAN 1818
+2 PLAC Coutiches (59)
+1 CHIL @I84@
+0 @F140@ FAM
+1 HUSB @I163@
+1 WIFE @I164@
+1 MARR
+2 PLAC Templeuve-en-Dossemer (Belgique)
+1 CHIL @I145@
+0 @F141@ FAM
+1 HUSB @I48@
+1 WIFE @I47@
+1 MARR
+2 DATE 12 APR 1876
+2 PLAC Neuvic (19)
+1 CHIL @I49@
+0 @F142@ FAM
+1 HUSB @I193@
+1 WIFE @I194@
+1 MARR
+2 DATE 14 NOV 1815
+2 PLAC Palisse (19)
+1 CHIL @I190@
+0 @F143@ FAM
+1 HUSB @I341@
+1 WIFE @I342@
+1 CHIL @I131@
+0 @F144@ FAM
+1 HUSB @I249@
+1 WIFE @I250@
+1 CHIL @I67@
+0 @F145@ FAM
+1 HUSB @I14@
+1 WIFE @I12@
+1 CHIL @I10@
+1 CHIL @I15@
+0 @F146@ FAM
+1 HUSB @I349@
+1 WIFE @I350@
+1 CHIL @I148@
+0 @F147@ FAM
+1 HUSB @I307@
+1 WIFE @I308@
+1 CHIL @I305@
+0 @F148@ FAM
+1 HUSB @I109@
+1 WIFE @I140@
+1 MARR
+2 PLAC Estaimpuis (Belgique)
+1 CHIL @I107@
+0 @F149@ FAM
+1 HUSB @I199@
+1 WIFE @I200@
+1 CHIL @I112@
+0 @F150@ FAM
+1 HUSB @I215@
+1 WIFE @I216@
+1 MARR
+2 DATE 26 FEB 1759
+2 PLAC Sérandon (19)
+1 CHIL @I210@
+0 @F151@ FAM
+1 HUSB @I240@
+1 WIFE @I241@
+1 CHIL @I123@
+0 @F152@ FAM
+1 HUSB @I311@
+1 WIFE @I312@
+1 CHIL @I309@
+0 @F153@ FAM
+1 HUSB @I331@
+1 WIFE @I332@
+1 CHIL @I328@
+0 @F154@ FAM
+1 HUSB @I273@
+1 WIFE @I274@
+1 CHIL @I271@
+0 @F155@ FAM
+1 HUSB @I123@
+1 WIFE @I124@
+1 MARR
+2 DATE 27 FEB 1821
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I59@
+0 @F156@ FAM
+1 HUSB @I116@
+1 WIFE @I117@
+1 MARR
+2 DATE 8 JAN 1842
+2 PLAC Roche-le-Peyroux (19)
+1 CHIL @I114@
+0 @F157@ FAM
+1 HUSB @I145@
+1 WIFE @I146@
+1 MARR
+2 DATE 31 OCT 1821
+2 PLAC Wattrelos (59)
+1 CHIL @I137@
+0 @F158@ FAM
+1 HUSB @I169@
+1 WIFE @I170@
+1 MARR
+2 PLAC Leers (59)
+1 CHIL @I150@
+0 @F159@ FAM
+1 HUSB @I355@
+1 WIFE @I61@
+1 MARR
+2 DATE 17 MAR 1910
+2 PLAC Roche-le-Peyroux (19)
+1 CHIL @I60@
+1 CHIL @I385@
+1 CHIL @I386@
+0 @F160@ FAM
+1 HUSB @I209@
+1 WIFE @I210@
+1 MARR
+2 DATE 17 SEP 1783
+2 PLAC Sérandon (19)
+1 CHIL @I207@
+0 @F161@ FAM
+1 HUSB @I290@
+1 WIFE @I291@
+1 CHIL @I279@
+0 @F162@ FAM
+1 HUSB @I67@
+1 WIFE @I68@
+1 MARR
+2 DATE 14 OCT 1845
+2 PLAC Neuvic (19)
+1 CHIL @I48@
+0 @F163@ FAM
+1 HUSB @I242@
+1 WIFE @I243@
+1 CHIL @I124@
+0 @F164@ FAM
+1 HUSB @I229@
+1 WIFE @I230@
+1 CHIL @I226@
+0 @F165@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 CHIL @I16@
+0 @F166@ FAM
+1 HUSB @I285@
+1 WIFE @I286@
+1 CHIL @I283@
+0 @F167@ FAM
+1 HUSB @I85@
+1 WIFE @I86@
+1 CHIL @I79@
+0 @F168@ FAM
+1 HUSB @I207@
+1 WIFE @I208@
+1 MARR
+2 DATE 1 JAN 1818
+2 PLAC Neuvic (19)
+1 CHIL @I205@
+0 @F169@ FAM
+1 HUSB @I195@
+1 WIFE @I196@
+1 CHIL @I193@
+0 @F170@ FAM
+1 HUSB @I95@
+1 WIFE @I96@
+1 CHIL @I23@
+0 @F171@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+1 CHIL @I396@
+0 @F172@ FAM
+1 HUSB @I114@
+1 WIFE @I115@
+1 MARR
+2 DATE 9 FEB 1878
+2 PLAC Liginiac (19)
+1 CHIL @I111@
+0 @F173@ FAM
+1 HUSB @I129@
+1 WIFE @I130@
+1 MARR
+2 DATE 28 FEB 1764
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I126@
+0 @F174@ FAM
+1 HUSB @I244@
+1 WIFE @I245@
+1 MARR
+2 DATE 13 FEB 1727
+2 PLAC Darnets (19)
+1 CHIL @I129@
+1 CHIL @I406@
+1 CHIL @I407@
+1 CHIL @I408@
+0 @F175@ FAM
+1 HUSB @I141@
+1 WIFE @I142@
+1 MARR
+2 DATE 25 JUN 1822
+2 PLAC Wattrelos (59)
+1 CHIL @I135@
+0 @F176@ FAM
+1 HUSB @I231@
+1 WIFE @I232@
+1 MARR
+2 DATE 20 JAN 1784
+2 PLAC Chirac-Bellevue (19)
+1 CHIL @I224@
+0 @F177@ FAM
+1 HUSB @I120@
+1 WIFE @I121@
+1 MARR
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I57@
+0 @F178@ FAM
+1 HUSB @I277@
+1 WIFE @I278@
+1 MARR
+2 DATE 25 APR 1815
+2 PLAC Lamazière-Basse (19)
+1 CHIL @I268@
+0 @F179@ FAM
+1 HUSB @I70@
+1 WIFE @I71@
+1 MARR
+2 DATE 5 APR 1920
+2 PLAC Roost-Warendin (59)
+1 CHIL @I65@
+0 @F180@ FAM
+1 HUSB @I347@
+1 WIFE @I348@
+1 CHIL @I147@
+0 @F181@ FAM
+1 HUSB @I227@
+1 WIFE @I228@
+1 CHIL @I225@
+0 @F182@ FAM
+1 HUSB @I325@
+1 WIFE @I326@
+1 MARR
+2 DATE 27 NOV 1792
+2 PLAC Flines-lez-Raches (59)
+1 CHIL @I318@
+0 @F183@ FAM
+1 HUSB @I38@
+1 CHIL @I37@
+0 @F184@ FAM
+1 HUSB @I41@
+1 CHIL @I39@
+0 @F185@ FAM
+1 HUSB @I42@
+1 CHIL @I40@
+0 @F186@ FAM
+1 HUSB @I97@
+1 CHIL @I35@
+0 @F187@ FAM
+1 WIFE @I122@
+1 CHIL @I58@
+0 @F188@ FAM
+1 WIFE @I237@
+1 CHIL @I116@
+0 @F189@ FAM
+1 HUSB @I287@
+1 CHIL @I286@
+0 TRLR
