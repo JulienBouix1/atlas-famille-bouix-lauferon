@@ -109,7 +109,7 @@ body.locked .header, body.locked .stage, body.locked #sheet, body.locked #mobile
 .header {
   position: fixed; top: 0; left: 0; right: 0; height: 62px; z-index: 200;
   background: var(--surface); border-bottom: 1px solid var(--border);
-  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 14px;
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px;
   padding: 0 20px;
   box-shadow: 0 1px 4px rgba(28,25,23,0.04);
 }
@@ -135,7 +135,7 @@ body.locked .header, body.locked .stage, body.locked #sheet, body.locked #mobile
 .h-tab:not(.active) .tab-pill { background: var(--bg-subtle); color: var(--ink-2); }
 
 .h-actions { display: flex; align-items: center; gap: 8px; justify-self: end; }
-.search-box { position: relative; width: 256px; }
+.search-box { position: relative; width: 220px; }
 .search-input {
   width: 100%; height: 36px; padding: 0 12px 0 34px;
   border: 1px solid var(--border); border-radius: 9px;
@@ -643,10 +643,14 @@ body.sheet-open .tree-dock {
 #mobile-tabbar { display: none; }
 
 /* ===== TABLET / MEDIUM DESKTOP ===== */
+@media (max-width: 1320px) {
+  .h-sub { display: none; }
+  .search-box { width: 195px; }
+}
 @media (max-width: 1080px) {
   .header { grid-template-columns: auto 1fr auto; }
   .h-sub { display: none; }
-  .search-box { width: 185px; }
+  .search-box { width: 175px; }
   .h-tab { padding: 7px 9px; font-size: 12.5px; }
   .branch-key { top: 72px; left: 12px; gap: 3px; padding: 4px; max-width: calc(100vw - 24px); }
   .bk-btn { padding: 4px 8px; font-size: 11.5px; gap: 5px; }
@@ -1044,12 +1048,69 @@ const FAMILY_LOGINS = {
     focusId: 'P_JULIEN',
     allowGedcom: false,
   },
+  'bouix-freres': {
+    scope: 'bouix-freres',
+    name: 'Laurent, Philippe & Marc',
+    title: 'Famille Bouix – Sanderre',
+    printTitle: 'Arbre Généalogique · Famille Bouix – Sanderre (1648–2026)',
+    printSub: 'Lignées Bouix et Sanderre à partir de Laurent, Philippe et Marc Bouix · Sources d\'Archives Départementales vérifiées',
+    fanSub: 'Les branches Bouix et Sanderre à partir de Laurent, Philippe et Marc Bouix (fils de Guy Bouix et Denise Sanderre). Touchez un ancêtre pour ouvrir sa fiche.',
+    branches: ['bouix', 'sanderre'],
+    extraIds: [],
+    treeRoot: 'P_LAURENT',
+    rootGroup: ['P_LAURENT', 'P_PHILIPPE', 'P_MARC'],
+    fanRoot: 'P_LAURENT',
+    fanCenter: ['Laurent · Philippe', 'et Marc', 'BOUIX'],
+    focusId: 'P_LAURENT',
+    genOffset: 1,
+    rootRowLabel: 'Fratrie',
+    allowGedcom: false,
+  },
+  'jeanlouis-yveline': {
+    scope: 'jeanlouis-yveline',
+    name: 'Jean-Louis & Yveline',
+    title: 'Famille Lauféron – Bocquillon',
+    printTitle: 'Arbre Généalogique · Famille Lauféron – Bocquillon (1550–2026)',
+    printSub: 'Lignées Lauféron et Bocquillon (Jean-Louis Lauféron et Yveline Boquillion) · Sources d\'Archives Départementales vérifiées',
+    fanSub: 'Les branches Lauféron et Bocquillon autour de Jean-Louis Lauféron et Yveline Boquillion (parents de Coralie, Marie-Anne et Sébastien). Touchez un ancêtre pour ouvrir sa fiche.',
+    branches: ['lauferon', 'bocquillon'],
+    extraIds: [],
+    treeRoot: 'P_CORALIE',
+    rootGroup: ['P_CORALIE', 'P_MARIE_ANNE', 'P_SEBASTIEN'],
+    fanRoot: 'P_CORALIE',
+    fanCenter: ['Coralie · Marie-Anne', 'et Sébastien', 'LAUFÉRON'],
+    focusId: 'P_CORALIE',
+    genOffset: 1,
+    rootRowLabel: 'Enfants',
+    allowGedcom: false,
+  },
+};
+
+const FAMILY_LOGIN_ALIASES = {
+  'freres-bouix': 'bouix-freres',
+  'bouix freres': 'bouix-freres',
+  'freres bouix': 'bouix-freres',
+  'laurent-philippe-marc': 'bouix-freres',
+  'laurent philippe marc': 'bouix-freres',
+  'jean-louis-yveline': 'jeanlouis-yveline',
+  'jean louis yveline': 'jeanlouis-yveline',
+  'yveline-jeanlouis': 'jeanlouis-yveline',
+  'yveline-jean-louis': 'jeanlouis-yveline',
+  'lauferon-bocquillon': 'jeanlouis-yveline',
+  'boquillon-lauferon': 'jeanlouis-yveline',
+  'bocquillon-lauferon': 'jeanlouis-yveline',
 };
 
 function normLogin(s) {
   return String(s || '').trim().toLowerCase()
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/\s+/g, ' ');
+}
+function resolveFamilyLogin(raw) {
+  const norm = normLogin(raw);
+  if (!norm) return null;
+  const canon = FAMILY_LOGIN_ALIASES[norm] || norm;
+  return FAMILY_LOGINS[canon] ? { key: canon, profile: FAMILY_LOGINS[canon] } : null;
 }
 
 let currentUser = null;
@@ -1068,6 +1129,23 @@ function computeScope(profile) {
 function inScope(id) { return scopePersonIds.has(id); }
 function activeTreeRoot() { return (currentUser && currentUser.treeRoot && inScope(currentUser.treeRoot)) ? currentUser.treeRoot : 'P_JULIEN'; }
 function activeFanRoot() { return (currentUser && currentUser.fanRoot && inScope(currentUser.fanRoot)) ? currentUser.fanRoot : 'P_JULIEN'; }
+function activeRootGroup() {
+  if (currentUser && Array.isArray(currentUser.rootGroup) && currentUser.rootGroup.length > 1) {
+    const ids = currentUser.rootGroup.filter(id => byId.has(id) && inScope(id));
+    if (ids.length > 1) return ids;
+  }
+  return null;
+}
+function getGenLabel(relG, stripTag = false) {
+  let lbl;
+  if (currentUser && currentUser.genOffset) {
+    const shifted = [currentUser.rootRowLabel || 'Fratrie', 'Parents', 'Grands-parents', 'Arrière-grands-parents'];
+    lbl = shifted[relG] || `${relG + 1}e génération`;
+  } else {
+    lbl = GEN_LABEL[relG] || `${relG + 1}e génération`;
+  }
+  return stripTag ? lbl.replace(/\s*\(G\d+\)/, '') : lbl;
+}
 
 function applyAuthenticatedUser(key, profile, persist = true) {
   currentUser = { key, ...profile };
@@ -1110,16 +1188,15 @@ function applyAuthenticatedUser(key, profile, persist = true) {
 function submitFamilyLogin(e) {
   e.preventDefault();
   const raw = document.getElementById('auth-login').value;
-  const norm = normLogin(raw);
-  const profile = FAMILY_LOGINS[norm];
+  const resolved = resolveFamilyLogin(raw);
   const errEl = document.getElementById('auth-err');
-  if (!profile) {
+  if (!resolved) {
     errEl.textContent = "Identifiant non reconnu. Saisissez All, Bouix ou Lauféron.";
     errEl.classList.add('show');
     return false;
   }
   errEl.classList.remove('show');
-  applyAuthenticatedUser(norm, profile, true);
+  applyAuthenticatedUser(resolved.key, resolved.profile, true);
   return false;
 }
 
@@ -1494,13 +1571,15 @@ function renderMobilePedigree() {
     if (!byGen.has(g)) byGen.set(g, []);
     byGen.get(g).push(item);
   });
+  const genOffset = (currentUser && currentUser.genOffset) || 0;
   const genKeys = [...byGen.keys()].sort((a, b) => a - b);
   const dirHtml = genKeys.map(g => {
     const list = byGen.get(g).sort((a, b) => (a.sosa || 999999) - (b.sosa || 999999));
-    const isOpen = g <= 3 ? 'open' : '';
+    const relG = Math.max(0, g - genOffset);
+    const isOpen = relG <= 3 ? 'open' : '';
     return `<details class="mp-gen-details" ${isOpen}>
       <summary class="mp-gen-summary">
-        <span>${esc(GEN_LABEL[g] || `${g + 1}e génération`)}</span>
+        <span>${esc(getGenLabel(relG, false))}</span>
         <span class="pill-sm">${list.length} personne${list.length > 1 ? 's' : ''}</span>
       </summary>
       <div class="mp-gen-body">
@@ -1530,7 +1609,7 @@ function renderMobilePedigree() {
   el.innerHTML = `<div class="mp-shell">
     <div class="mp-crumbs" aria-label="Chemin parcouru">${crumbHtml}</div>
     <div>
-      <div class="mp-sec-label"><span>Parents (touchez pour remonter)</span><span>G${(p.generation ?? 0) + 1}</span></div>
+      <div class="mp-sec-label"><span>Parents (touchez pour remonter)</span><span>G${Math.max(0, (p.generation ?? 0) - genOffset) + 1}</span></div>
       <div class="mp-parents-grid" ${singleParentScope ? 'style="grid-template-columns:1fr"' : ''}>
         ${singleParentScope ? (father ? parCard(father, 'Père') : parCard(mother, 'Mère')) : (parCard(father, 'Père') + parCard(mother, 'Mère'))}
       </div>
@@ -1542,7 +1621,7 @@ function renderMobilePedigree() {
       <div class="mp-focus-pills">
         <span class="pill-sm" style="background:${bm.soft};color:${bm.color}">${p.branch === 'famille' ? bm.label : 'Branche ' + bm.label}</span>
         <span class="pill-sm" style="background:${cf.bg};color:${cf.fg}">${cf.txt}</span>
-        <span class="pill-sm">${esc(GEN_LABEL[p.generation ?? 0] || `G${p.generation}`)}</span>
+        <span class="pill-sm">${esc(getGenLabel(Math.max(0, (p.generation ?? 0) - genOffset), false))}</span>
       </div>
       <h2 class="mp-focus-name">${esc(fullName(p))}</h2>
       <div class="mp-focus-dates">${esc(fmtYears(p))}</div>
@@ -1567,6 +1646,7 @@ function renderMobilePedigree() {
 /* ===== REINGOLD-TILFORD 2D TREE ENGINE ===== */
 function isExpanded(id, gen) { return gen < maxDepth - 1 || manuallyExpanded.has(id); }
 
+const GROUP_GAP = 18;
 function buildLayoutNode(id, gen, seen, slot = 0) {
   if (seen.has(id)) return null;
   const bInfo = activeBranch ? BRANCH_SETS[activeBranch] : null;
@@ -1576,6 +1656,12 @@ function buildLayoutNode(id, gen, seen, slot = 0) {
   const canExpand = allParents.length > 0;
   const expanded = canExpand && isExpanded(id, gen);
   const parentNodes = expanded ? allParents.map((pid, idx) => buildLayoutNode(pid, gen + 1, nextSeen, idx)).filter(Boolean) : [];
+
+  const groupIds = (gen === 0) ? activeRootGroup() : null;
+  if (groupIds) {
+    const groupW = groupIds.length * CARD_W + (groupIds.length - 1) * GROUP_GAP;
+    return { id, gen, slot, sibDir: 1, ownLeft: -groupW / 2, ownRight: groupW / 2, parentNodes, canExpand, expanded, sibs: [], sibsVisible: [], groupIds, wSelf: CARD_W, dx: 0, x: 0, y: 0, contour: null };
+  }
 
   const allowSibs = !bInfo || gen >= 2;
   const sibs = allowSibs ? (siblingsOf.get(id) || []).filter(sid => byId.has(sid) && inScope(sid)) : [];
@@ -1587,7 +1673,7 @@ function buildLayoutNode(id, gen, seen, slot = 0) {
   const ownLeft = -wSelf / 2 - (sibDir === -1 ? sibSpan : 0);
   const ownRight = wSelf / 2 + (sibDir === 1 ? sibSpan : 0);
 
-  return { id, gen, slot, sibDir, ownLeft, ownRight, parentNodes, canExpand, expanded, sibs, sibsVisible, wSelf, dx: 0, x: 0, y: -gen * ROW_H, contour: null };
+  return { id, gen, slot, sibDir, ownLeft, ownRight, parentNodes, canExpand, expanded, sibs, sibsVisible, groupIds: null, wSelf, dx: 0, x: 0, y: -gen * ROW_H, contour: null };
 }
 
 function computeContours(node) {
@@ -1660,8 +1746,43 @@ function renderTree(autoFit = false) {
     svg.appendChild(p);
   }
 
+  function groupCenters(n) {
+    const count = n.groupIds.length;
+    const groupW = count * CARD_W + (count - 1) * GROUP_GAP;
+    const startX = n.x - groupW / 2 + CARD_W / 2;
+    return n.groupIds.map((_, idx) => startX + idx * (CARD_W + GROUP_GAP));
+  }
+
   flatNodes.forEach(n => {
     const hSelf = (n.id === 'P_JULIEN' ? PROBAND_H : CARD_H);
+    if (n.groupIds && n.groupIds.length > 1) {
+      const cxs = groupCenters(n);
+      const childTop = n.y - CARD_H / 2;
+      if (n.parentNodes.length === 2) {
+        const [f, m] = n.parentNodes;
+        const fRight = f.x + CARD_W / 2;
+        const mLeft = m.x - CARD_W / 2;
+        const midX = (f.x + m.x) / 2;
+        const parY = f.y;
+        const midY = (parY + CARD_H / 2 + childTop) / 2;
+        drawPath(`M ${fRight} ${parY} L ${mLeft} ${parY}`, 'marriage');
+        drawPath(`M ${midX} ${parY} L ${midX} ${midY}`);
+        const busL = Math.min(midX, cxs[0]);
+        const busR = Math.max(midX, cxs[cxs.length - 1]);
+        drawPath(`M ${busL} ${midY} L ${busR} ${midY}`);
+        cxs.forEach(cx => drawPath(`M ${cx} ${midY} L ${cx} ${childTop}`));
+      } else if (n.parentNodes.length === 1) {
+        const p = n.parentNodes[0];
+        const parBot = p.y + CARD_H / 2;
+        const midY = (parBot + childTop) / 2;
+        drawPath(`M ${p.x} ${parBot} L ${p.x} ${midY}`);
+        const busL = Math.min(p.x, cxs[0]);
+        const busR = Math.max(p.x, cxs[cxs.length - 1]);
+        drawPath(`M ${busL} ${midY} L ${busR} ${midY}`);
+        cxs.forEach(cx => drawPath(`M ${cx} ${midY} L ${cx} ${childTop}`));
+      }
+      return;
+    }
     if (n.parentNodes.length === 2) {
       const [f, m] = n.parentNodes;
       const fRight = f.x + CARD_W / 2;
@@ -1687,7 +1808,7 @@ function renderTree(autoFit = false) {
     lbl.className = 'gen-row-label';
     lbl.style.left = `${globalLeft}px`;
     lbl.style.top = `${-g * ROW_H}px`;
-    lbl.textContent = (GEN_LABEL[g] || `${g + 1}e génération`).replace(/\s*\(G\d+\)/, '');
+    lbl.textContent = getGenLabel(g, true);
     nodesEl.appendChild(lbl);
   });
 
@@ -1728,6 +1849,14 @@ function renderTree(autoFit = false) {
   }
 
   flatNodes.forEach(n => {
+    if (n.groupIds && n.groupIds.length > 1) {
+      const cxs = groupCenters(n);
+      n.groupIds.forEach((gid, idx) => {
+        const gp = byId.get(gid);
+        if (gp) makeCard(gp, cxs[idx], n.y, CARD_W, CARD_H, false);
+      });
+      return;
+    }
     const p = byId.get(n.id);
     const hSelf = (n.id === 'P_JULIEN' ? PROBAND_H : CARD_H);
     makeCard(p, n.x, n.y, n.wSelf, hSelf, false);
@@ -1948,11 +2077,27 @@ function renderFan(maxGens = 5) {
   let defs = '<defs>';
   let out = '';
 
+  const fanCenter = (currentUser && Array.isArray(currentUser.fanCenter) && currentUser.fanCenter.length) ? currentUser.fanCenter : null;
+  let centerTextHtml;
+  if (fanCenter && fanCenter.length === 3) {
+    const small = rCenter <= 68;
+    const fs1 = small ? 8.2 : 10.2;
+    const fs2 = small ? 8.2 : 10.2;
+    const fs3 = small ? 12.0 : 14.5;
+    const y1 = cy - (small ? 39 : 48);
+    const y2 = cy - (small ? 27 : 33);
+    const y3 = cy - (small ? 11 : 13);
+    centerTextHtml = `<text x="${cx}" y="${y1}" text-anchor="middle" font-family="Inter, sans-serif" font-size="${fs1}" font-weight="600" fill="#504B45">${esc(fanCenter[0])}</text>
+    <text x="${cx}" y="${y2}" text-anchor="middle" font-family="Inter, sans-serif" font-size="${fs2}" font-weight="600" fill="#504B45">${esc(fanCenter[1])}</text>
+    <text x="${cx}" y="${y3}" text-anchor="middle" font-family="Lora, serif" font-size="${fs3}" font-weight="700" fill="#1C1917">${esc(fanCenter[2])}</text>`;
+  } else {
+    centerTextHtml = `<text x="${cx}" y="${cy - 36}" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#504B45">${esc((fanRootP.first_name || '').trim())}</text>
+    <text x="${cx}" y="${cy - 15}" text-anchor="middle" font-family="Lora, serif" font-size="17" font-weight="600" fill="#1C1917">${esc(cleanLastName(fanRootP))}</text>`;
+  }
   out += `<g class="fan-arc" onclick="openSheet('${fanRootId}')">
-    <title>${esc(fullName(fanRootP))} (${esc(fmtYears(fanRootP))})</title>
+    <title>${esc(fanCenter ? fanCenter.join(' ') : fullName(fanRootP))}</title>
     <path d="M ${cx - rCenter} ${cy} A ${rCenter} ${rCenter} 0 0 1 ${cx + rCenter} ${cy} Z" fill="#FFFBF2" stroke="${fanBm.color}" stroke-width="2"/>
-    <text x="${cx}" y="${cy - 36}" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="500" fill="#504B45">${esc((fanRootP.first_name || '').trim())}</text>
-    <text x="${cx}" y="${cy - 15}" text-anchor="middle" font-family="Lora, serif" font-size="17" font-weight="600" fill="#1C1917">${esc(cleanLastName(fanRootP))}</text>
+    ${centerTextHtml}
   </g>`;
 
   let rCursor = rCenter;
@@ -2230,7 +2375,7 @@ function openMobileSearch() {
 function closeMobileSearch() { document.getElementById('mobile-search-modal').classList.remove('open'); }
 function renderMobileSearchResults(q) {
   const box = document.getElementById('ms-results');
-  const list = q.trim() ? filterSearchHits(q) : ['P_JULIEN','P_LAURENT','P_CORALIE','P_GUY','P_DENISE_S','P_JEANLOUIS','P_YVELINE','BOU_S8','BOU_S9','SAN_N1921_ADOLPHE','SAN_S11','lauferon_P005','BOC_S14'].filter(id => byId.has(id) && inScope(id)).map(id => byId.get(id));
+  const list = q.trim() ? filterSearchHits(q) : ['P_JULIEN','P_LAURENT','P_PHILIPPE','P_MARC','P_CORALIE','P_MARIE_ANNE','P_SEBASTIEN','P_GUY','P_DENISE_S','P_JEANLOUIS','P_YVELINE','BOU_S8','BOU_S9','SAN_N1921_ADOLPHE','SAN_S11','lauferon_P005','BOC_S14'].filter(id => byId.has(id) && inScope(id)).map(id => byId.get(id));
   box.innerHTML = list.length ? list.map(p => {
     const bm = BRANCH[p.branch] || BRANCH.bouix;
     return `<button type="button" class="mp-row" onclick="closeMobileSearch();jumpToPerson('${p.id}')">
@@ -2310,15 +2455,16 @@ window.addEventListener('resize', () => { if (activeView === 'tree' && (window.i
 
 (function initAuth() {
   const params = new URLSearchParams(window.location.search);
-  const urlLogin = normLogin(params.get('login') || params.get('qui') || params.get('acces') || '');
-  if (urlLogin && FAMILY_LOGINS[urlLogin]) {
-    applyAuthenticatedUser(urlLogin, FAMILY_LOGINS[urlLogin], true);
+  const urlResolved = resolveFamilyLogin(params.get('login') || params.get('qui') || params.get('acces') || '');
+  if (urlResolved) {
+    applyAuthenticatedUser(urlResolved.key, urlResolved.profile, true);
     return;
   }
-  let saved = '';
-  try { saved = normLogin(localStorage.getItem(AUTH_STORAGE_KEY) || ''); } catch (_) {}
-  if (saved && FAMILY_LOGINS[saved]) {
-    applyAuthenticatedUser(saved, FAMILY_LOGINS[saved], false);
+  let savedRaw = '';
+  try { savedRaw = localStorage.getItem(AUTH_STORAGE_KEY) || ''; } catch (_) {}
+  const savedResolved = resolveFamilyLogin(savedRaw);
+  if (savedResolved) {
+    applyAuthenticatedUser(savedResolved.key, savedResolved.profile, false);
     return;
   }
   setTimeout(() => { const inp = document.getElementById('auth-login'); if (inp) inp.focus(); }, 80);
