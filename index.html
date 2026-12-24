@@ -1071,17 +1071,15 @@ const FAMILY_LOGINS = {
     name: 'Jean-Louis & Yveline',
     title: 'Famille Lauféron – Bocquillon',
     printTitle: 'Arbre Généalogique · Famille Lauféron – Bocquillon (1550–2026)',
-    printSub: 'Lignées Lauféron et Bocquillon (Jean-Louis Lauféron et Yveline Boquillion) · Sources d\'Archives Départementales vérifiées',
-    fanSub: 'Les branches Lauféron et Bocquillon autour de Jean-Louis Lauféron et Yveline Boquillion (parents de Coralie, Marie-Anne et Sébastien). Touchez un ancêtre pour ouvrir sa fiche.',
+    printSub: 'Lignées Lauféron et Bocquillon à partir de Julien et Chloé Bouix (Jean-Louis Lauféron et Yveline Boquillion) · Sources d\'Archives Départementales vérifiées',
+    fanSub: 'Les branches Lauféron et Bocquillon autour de Jean-Louis Lauféron et Yveline Boquillion (via Coralie Lauféron, mère de Julien et Chloé). Touchez un ancêtre pour ouvrir sa fiche.',
     branches: ['lauferon', 'bocquillon'],
-    extraIds: [],
-    treeRoot: 'P_CORALIE',
-    rootGroup: ['P_CORALIE', 'P_MARIE_ANNE', 'P_SEBASTIEN'],
+    extraIds: ['P_JULIEN', 'P_CHLOE'],
+    treeRoot: 'P_JULIEN',
+    rootGroup: ['P_JULIEN', 'P_CHLOE'],
     fanRoot: 'P_CORALIE',
-    fanCenter: ['Coralie · Marie-Anne', 'et Sébastien', 'LAUFÉRON'],
-    focusId: 'P_CORALIE',
-    genOffset: 1,
-    rootRowLabel: 'Enfants',
+    focusId: 'P_JULIEN',
+    rootRowLabel: 'Julien & Chloé',
     allowGedcom: false,
   },
 };
@@ -1141,6 +1139,8 @@ function getGenLabel(relG, stripTag = false) {
   if (currentUser && currentUser.genOffset) {
     const shifted = [currentUser.rootRowLabel || 'Fratrie', 'Parents', 'Grands-parents', 'Arrière-grands-parents'];
     lbl = shifted[relG] || `${relG + 1}e génération`;
+  } else if (relG === 0 && currentUser && currentUser.rootRowLabel) {
+    lbl = currentUser.rootRowLabel;
   } else {
     lbl = GEN_LABEL[relG] || `${relG + 1}e génération`;
   }
@@ -1818,7 +1818,7 @@ function renderTree(autoFit = false) {
     minY = Math.min(minY, y - h / 2); maxY = Math.max(maxY, y + h / 2);
   }
 
-  function makeCard(p, x, y, w, h, isSib = false) {
+  function makeCard(p, x, y, w, h, isSib = false, isGroupMember = false) {
     const bm = BRANCH[p.branch] || BRANCH.bouix;
     const arts = artsByPerson.get(p.id) || [];
     const scans = arts.filter(a => a.file || a.image).length;
@@ -1828,7 +1828,8 @@ function renderTree(autoFit = false) {
     const conf = p.confidence || 'HYPOTHESE';
     const nonProuve = conf !== 'PROUVE';
     const cfMeta = CONF_LABEL[conf] || CONF_LABEL.HYPOTHESE;
-    card.className = 'p-card' + (p.id === 'P_JULIEN' ? ' proband' : '') + (isSib ? ' sibling-card' : '') + (scans > 0 ? ' has-acte' : '') + (nonProuve ? ' conf-non-prouve' : '') + (selectedId === p.id ? ' selected' : '');
+    const isProband = !isGroupMember && p.id === 'P_JULIEN';
+    card.className = 'p-card' + (isProband ? ' proband' : '') + (isSib ? ' sibling-card' : '') + (scans > 0 ? ' has-acte' : '') + (nonProuve ? ' conf-non-prouve' : '') + (selectedId === p.id ? ' selected' : '');
     card.dataset.id = p.id;
     card.style.left = `${x - w / 2}px`;
     card.style.top = `${y - h / 2}px`;
@@ -1853,7 +1854,7 @@ function renderTree(autoFit = false) {
       const cxs = groupCenters(n);
       n.groupIds.forEach((gid, idx) => {
         const gp = byId.get(gid);
-        if (gp) makeCard(gp, cxs[idx], n.y, CARD_W, CARD_H, false);
+        if (gp) makeCard(gp, cxs[idx], n.y, CARD_W, CARD_H, false, true);
       });
       return;
     }
@@ -2375,7 +2376,7 @@ function openMobileSearch() {
 function closeMobileSearch() { document.getElementById('mobile-search-modal').classList.remove('open'); }
 function renderMobileSearchResults(q) {
   const box = document.getElementById('ms-results');
-  const list = q.trim() ? filterSearchHits(q) : ['P_JULIEN','P_LAURENT','P_PHILIPPE','P_MARC','P_CORALIE','P_MARIE_ANNE','P_SEBASTIEN','P_GUY','P_DENISE_S','P_JEANLOUIS','P_YVELINE','BOU_S8','BOU_S9','SAN_N1921_ADOLPHE','SAN_S11','lauferon_P005','BOC_S14'].filter(id => byId.has(id) && inScope(id)).map(id => byId.get(id));
+  const list = q.trim() ? filterSearchHits(q) : ['P_JULIEN','P_CHLOE','P_LAURENT','P_PHILIPPE','P_MARC','P_CORALIE','P_MARIE_ANNE','P_SEBASTIEN','P_GUY','P_DENISE_S','P_JEANLOUIS','P_YVELINE','BOU_S8','BOU_S9','SAN_N1921_ADOLPHE','SAN_S11','lauferon_P005','BOC_S14'].filter(id => byId.has(id) && inScope(id)).map(id => byId.get(id));
   box.innerHTML = list.length ? list.map(p => {
     const bm = BRANCH[p.branch] || BRANCH.bouix;
     return `<button type="button" class="mp-row" onclick="closeMobileSearch();jumpToPerson('${p.id}')">
