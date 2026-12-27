@@ -2943,10 +2943,27 @@ function detectRegionTags(p) {
   return tags;
 }
 
+function dateKind(s) {
+  if (!s) return 'none';
+  const t = String(s).trim();
+  const low = t.toLowerCase();
+  if (/^(av\.?|avant)\b/.test(low)) return 'before';
+  if (/^(ap\.?|apr[èe]s)\b/.test(low)) return 'after';
+  if (/^entre\b/.test(low) || /^\d{4}\s*[-–]\s*\d{4}$/.test(t)) return 'between';
+  if (/^(ca|vers)\b/.test(low)) return 'approx';
+  if (/^\d{4}(-\d{2}(-\d{2})?)?$/.test(t)) return 'exact';
+  return 'other';
+}
+
 function lifeSpan(p) {
   const b = yr(p.birth_date);
   const d = yr(p.death_date);
-  if (b && d) return [b, d, true];
+  const dk = dateKind(p.death_date);
+  if (b && d) {
+    if (dk === 'before') return [b, Math.max(b, Math.min(d, b + 75)), false];
+    if (dk === 'after') return [b, Math.min(2026, Math.max(d + 15, b + 68)), false];
+    return [b, d, dk === 'exact'];
+  }
   if (b) return [b, p.living ? 2026 : Math.min(2026, b + 68), false];
   if (d) return [d - 65, d, false];
   return [null, null, false];
@@ -3385,9 +3402,10 @@ function computeAnomalies() {
   RAW.persons.forEach(p => {
     if (!inScope(p.id)) return;
     const b = yr(p.birth_date), d = yr(p.death_date);
+    const bk = dateKind(p.birth_date), dk = dateKind(p.death_date);
     if (b && d) {
-      if (d < b) list.push({ id: p.id, label: fullName(p), msg: `Décès (${d}) avant naissance (${b})`, sev: 'high' });
-      else if (d - b > 105) list.push({ id: p.id, label: fullName(p), msg: `Écart naissance-décès de ${d - b} ans (${b}–${d})`, sev: 'mid' });
+      if (d < b && bk !== 'before') list.push({ id: p.id, label: fullName(p), msg: `Décès (${d}) avant naissance (${b})`, sev: 'high' });
+      else if (d - b > 105 && dk !== 'before' && bk !== 'after') list.push({ id: p.id, label: fullName(p), msg: `Écart naissance-décès de ${d - b} ans (${b}–${d})`, sev: 'mid' });
     }
   });
   RAW.relations.forEach(r => {
@@ -3396,11 +3414,12 @@ function computeAnomalies() {
     const par = byId.get(r.from_id), ch = byId.get(r.to_id);
     if (!par || !ch) return;
     const pb = yr(par.birth_date), pd = yr(par.death_date), cb = yr(ch.birth_date);
-    if (pb && cb) {
-      if (cb < pb) list.push({ id: ch.id, label: fullName(ch), msg: `Né (${cb}) avant parent ${fullName(par)} (${pb})`, sev: 'high' });
-      else if (cb - pb < 14) list.push({ id: par.id, label: fullName(par), msg: `Parent à ${cb - pb} ans pour ${fullName(ch)}`, sev: 'mid' });
+    const pbk = dateKind(par.birth_date), pdk = dateKind(par.death_date), cbk = dateKind(ch.birth_date);
+    if (pb && cb && pbk !== 'before') {
+      if (cb < pb && cbk !== 'before') list.push({ id: ch.id, label: fullName(ch), msg: `Né (${cb}) avant parent ${fullName(par)} (${pb})`, sev: 'high' });
+      else if (cb - pb < 14 && cbk !== 'before') list.push({ id: par.id, label: fullName(par), msg: `Parent à ${cb - pb} ans pour ${fullName(ch)}`, sev: 'mid' });
     }
-    if (pd && cb && par.sex === 'F' && cb > pd) {
+    if (pd && cb && par.sex === 'F' && pdk !== 'after' && cbk !== 'before' && cb > pd) {
       list.push({ id: ch.id, label: fullName(ch), msg: `Né (${cb}) après décès de sa mère (${pd})`, sev: 'high' });
     }
   });
@@ -3422,7 +3441,7 @@ function buildStatsPanel() {
     if (b && b < minY) minY = b;
     if (b && b > maxY) maxY = b;
     if (d && d > maxY) maxY = d;
-    if (b && d && d >= b && d - b <= 105) ages.push(d - b);
+    if (b && d && dateKind(p.birth_date) === 'exact' && dateKind(p.death_date) === 'exact' && d >= b && d - b <= 105) ages.push(d - b);
     const ln = cleanLastName(p);
     if (ln && ln !== '?') surnames.set(ln, (surnames.get(ln) || 0) + 1);
     if (p.confidence !== 'PROUVE') pistes.push(p);
